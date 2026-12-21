@@ -1,0 +1,7 @@
+V15 – HEADER MASCOT FIX
+
+A fejléc régi C. betűjelét a favicon-512.png-ből készült Csőrike-portré váltja fel.
+A javítás a főoldalon, a 404 oldalon, a projektoldalakon és a projekt sablonban is szerepel.
+A közös CSS hivatkozás verziója 15-re frissült a gyorsítótár megkerüléséhez.
+
+Telepítés: a ZIP teljes tartalmát töltsd fel a GitHub repository gyökerébe, a régi fájlok felülírásával, majd Commit changes.
