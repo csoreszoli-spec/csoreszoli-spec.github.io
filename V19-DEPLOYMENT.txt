@@ -1,0 +1,17 @@
+V19 – V4 Bridge evidence gallery
+================================
+
+This package builds on the uploaded V18 Research website.
+
+Changes:
+- Replaced the empty “Képek és teszteredmények” placeholder on projects/v4-bridge/ with a 21-image evidence gallery.
+- Added the selected, cleaned screenshots and satellite-image assets under projects/v4-bridge/assets/evidence/.
+- Added Hungarian, Polish and English captions and explanatory text.
+- Added responsive gallery styling. Each image opens its full-size original in a new tab.
+- Added a publication caution: images are documentation examples and do not independently verify events or conclusions.
+
+Deployment:
+Upload the complete extracted contents to the repository root, preserving folders, then commit.
+Suggested commit: Add V4 Bridge evidence gallery
+
+No Research or X social-preview metadata was intentionally changed.
