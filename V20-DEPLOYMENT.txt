@@ -1,0 +1,18 @@
+V20 – HANGHID PRO EVIDENCE GALLERY
+
+This version is based on V19 and adds four genuine HangHíd Pro interface screenshots to:
+projects/hanghid-pro/assets/evidence/
+
+The HangHíd Pro project page now includes a responsive, clickable four-image gallery with Hungarian, Polish and English captions. The screenshots are cropped to remove phone/browser chrome where present. The visible application interface is retained.
+
+The evidence note explicitly states that screenshots document the UI and do not, by themselves, verify a successful end-to-end live interpreting test.
+
+Deployment:
+1. Extract the ZIP.
+2. Upload the complete extracted contents to the repository root, preserving folders.
+3. Commit with: Add HangHíd Pro interface evidence gallery
+
+Test:
+https://csoreszoli-spec.github.io/projects/hanghid-pro/
+
+Check HU / PL / EN, desktop and mobile layouts, and click each image to open its full-size cropped version.

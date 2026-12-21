@@ -11,3 +11,10 @@
 .evidence-disclaimer{margin-top:22px;color:rgba(220,235,242,.62);font-size:12px;line-height:1.6;max-width:850px}
 @media(max-width:850px){.evidence-gallery{grid-template-columns:repeat(2,minmax(0,1fr))}.evidence-card img{height:180px}}
 @media(max-width:520px){.evidence-gallery{grid-template-columns:1fr}.evidence-card img{height:auto;max-height:300px;object-fit:contain}}
+
+/* HangHíd Pro evidence gallery */
+.hanghid-gallery .evidence-card img{height:320px;object-fit:contain;background:#080e17;padding:8px}
+.hanghid-gallery .evidence-card{height:100%}
+.evidence-disclaimer{margin-top:18px;color:rgba(220,232,242,.68);font-size:13px;line-height:1.65;max-width:900px}
+@media(max-width:850px){.hanghid-gallery .evidence-card img{height:300px}}
+@media(max-width:520px){.hanghid-gallery .evidence-card img{height:auto;max-height:620px;object-fit:contain;padding:6px}}
