@@ -1,0 +1,19 @@
+csorike V14 — Mascot identity update
+
+This package replaces the previous lettermark favicon with image assets derived
+from the exact character image supplied by the user.
+
+Root assets:
+- favicon.ico
+- favicon-16.png
+- favicon-32.png
+- favicon-512.png
+- favicon.svg
+- apple-touch-icon.png
+- og-csorike.png (1200x630 Open Graph image)
+
+All seven project pages and the 404 page use the updated favicon paths.
+The homepage social preview points to the new og-csorike.png.
+
+Deploy by uploading the complete contents of this folder to the repository root,
+allowing overwrite of existing files. Keep the projects/ folder structure.
