@@ -1,11 +1,7 @@
-# csorike — Personal Digital Workshop
+# csorike – Personal Digital Workshop
 
-A multilingual personal portfolio and development journal.
+GitHub Pages site: https://csoreszoli-spec.github.io/
 
-- Static site hosted on GitHub Pages
-- Languages: Hungarian, Polish and English
-- Seven individual project pages with embedded project data
-- Social sharing metadata (Open Graph and Twitter Cards)
-- Custom favicon and 404 page
+V13 maintenance update: refined social metadata, consistent favicon/manifest declarations, and multilingual social sharing copy.
 
-The site is published from the `main` branch, repository root.
+The site is static HTML/CSS/JavaScript and is published from the repository root.

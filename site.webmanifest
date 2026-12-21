@@ -1,0 +1,21 @@
+{
+  "name": "csorike — Personal Digital Workshop",
+  "short_name": "csorike",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#090f18",
+  "theme_color": "#090f18",
+  "icons": [
+    {
+      "src": "/favicon-32.png",
+      "sizes": "32x32",
+      "type": "image/png"
+    },
+    {
+      "src": "/favicon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
