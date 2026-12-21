@@ -1,0 +1,8 @@
+V21 – AI VIDEO SUBTITLER EVIDENCE GALLERY
+
+Upload the complete contents of this folder to the repository root, replacing existing files.
+The AI Video Subtitler project page now includes the demonstration MP4 and seven optimized screenshots.
+Keep the projects/ai-video-subtitler/assets/ folder and all files inside it.
+Commit message: Add AI Video Subtitler demo and evidence gallery
+
+The video is loaded with preload=none to avoid downloading it until the visitor presses play.
