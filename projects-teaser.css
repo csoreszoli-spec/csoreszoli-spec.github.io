@@ -1,0 +1,1 @@
+.home-project-feature-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px}.projects-more{display:flex;justify-content:center;margin-top:30px}.projects-more .button{display:inline-flex;gap:12px;align-items:center}@media(max-width:760px){.home-project-feature-grid{grid-template-columns:1fr}}

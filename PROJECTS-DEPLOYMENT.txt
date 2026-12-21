@@ -1,0 +1,10 @@
+PROJECTS SECTION UPDATE
+
+This package adds a dedicated Projects overview at /projects/ with all eight projects, HU/PL/EN language switching, category filters, project status labels and links to each project page.
+
+The homepage now contains a shorter Projects preview with three featured projects and a link to the full overview. The main Projects navigation item and project-page back links open the dedicated Projects page.
+
+HangHíd Free is explicitly labelled as an incomplete experimental prototype. HangHíd Free and HangHíd Pro are presented as two editions of the same project family. Existing project detail pages and development journals are retained.
+
+Upload the complete contents of this ZIP to the repository root, preserving folders. Do not upload the ZIP file itself.
+Suggested commit: Complete Projects section and add dedicated overview
