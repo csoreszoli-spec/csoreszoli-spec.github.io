@@ -1,0 +1,3 @@
+V16 social preview update
+
+The Open Graph/Twitter preview now uses og-csorike-v16.png, a new 1200x630 image built from the user-provided mascot reference. All HTML pages point to the unique filename to avoid the old X preview image URL cache. Upload the complete contents to the repository root and commit.
