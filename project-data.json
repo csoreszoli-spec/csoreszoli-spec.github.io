@@ -1,0 +1,697 @@
+{
+  "v4-bridge": {
+    "category": "OSINT / V4",
+    "title": "V4 Bridge",
+    "tagline": {
+      "hu": "Egy egyszerű RSS-olvasónak indult…",
+      "pl": "Zaczęło się od prostego czytnika RSS…",
+      "en": "It started as a simple RSS reader…"
+    },
+    "summary": {
+      "hu": "Közép-európai hírekből induló OSINT- és szerkesztőségi munkakörnyezet. A kezdeti hírgyűjtőből fokozatosan többnyelvű kutatási, elemzési és tartalom-előkészítő rendszer lett.",
+      "pl": "Środowisko OSINT i pracy redakcyjnej oparte na wiadomościach z Europy Środkowej. Początkowy agregator wiadomości stopniowo rozwinął się w wielojęzyczny system badań, analiz i przygotowywania treści.",
+      "en": "An OSINT and editorial workspace built around Central European news. What began as a simple news aggregator gradually grew into a multilingual research, analysis and content-preparation system."
+    },
+    "origin": {
+      "hu": "Csak egy helyen szerettem volna látni a V4-es országok friss híreit. Aztán kellett egy összefoglaló, majd posztgenerálás, többnyelvű lokalizáció, forrásellenőrzés és kontextus. Később megjelent a geolokáció, a műholdképek és az archív háttéranyagok kezelése is. Az eredeti, néhány száz soros RSS-ötletből egy jóval összetettebb OSINT-munkakörnyezet nőtt ki.",
+      "pl": "Chciałem po prostu widzieć najnowsze wiadomości z krajów V4 w jednym miejscu. Potem pojawiły się podsumowania, generowanie postów, lokalizacja na kilka języków, weryfikacja źródeł i kontekst. Z czasem doszły geolokalizacja, zdjęcia satelitarne i archiwalne materiały źródłowe. Z pierwotnego pomysłu na czytnik RSS — liczącego zaledwie kilkaset linijek — powstało znacznie bardziej rozbudowane środowisko OSINT.",
+      "en": "I simply wanted to see the latest news from the V4 countries in one place. Then came summaries, post generation, multilingual localisation, source verification and context. Later, geolocation, satellite imagery and archived background material joined the workflow. The original RSS idea, only a few hundred lines long, grew into a much more extensive OSINT workspace."
+    },
+    "features": {
+      "hu": [
+        "V4-hírgyűjtés és forráskezelés",
+        "Többnyelvű szerkesztőségi lokalizáció",
+        "Forrás- és összefoglaló-ellenőrzési szabályok",
+        "Geolokáció és műholdas OSINT-munkafolyamatok",
+        "Archív háttérforrások és választásfigyelés"
+      ],
+      "pl": [
+        "Agregacja wiadomości V4 i obsługa źródeł",
+        "Wielojęzyczna lokalizacja redakcyjna",
+        "Reguły weryfikacji źródeł i podsumowań",
+        "Geolokalizacja i satelitarne procesy OSINT",
+        "Archiwalne materiały kontekstowe i monitoring wyborów"
+      ],
+      "en": [
+        "V4 news aggregation and source handling",
+        "Multilingual editorial localisation",
+        "Source and summary verification rules",
+        "Geolocation and satellite OSINT workflows",
+        "Archived background sources and election monitoring"
+      ]
+    },
+    "status": {
+      "hu": "Aktív fejlesztés",
+      "pl": "Aktywny rozwój",
+      "en": "Active development"
+    },
+    "journal": {
+      "hu": [
+        {
+          "kind": "ORIGIN / 001",
+          "title": "Egy egyszerű RSS-olvasónak indult…",
+          "text": "Az első cél meglehetősen szerény volt: egyetlen felületen látni a Magyarországról, Lengyelországból, Csehországból és Szlovákiából érkező friss híreket. Nem volt mögötte nagy rendszerterv. Egyszerűen kényelmesebb megoldást kerestem annál, mint hogy naponta tucatnyi oldalt külön-külön végignézzek."
+        },
+        {
+          "kind": "EVOLUTION / 002",
+          "title": "A hírekből előbb összefoglalók, aztán saját tartalom lett",
+          "text": "Az RSS-gyűjtés önmagában hamar kevésnek bizonyult. Szükség lett arra, hogy a rendszer röviden összefoglalja a híreket, majd segítsen a közösségi posztok előkészítésében is. Ezzel a projekt túllépett a hírlista szerepén: a gyűjtés mellé feldolgozás és szerkesztési munkafolyamat került."
+        },
+        {
+          "kind": "LOCALISATION / 003",
+          "title": "Négy ország, négy nyelv – nem elég lefordítani",
+          "text": "A V4-es közönségnek szánt tartalomnál kiderült, hogy a szó szerinti fordítás nem elég. A magyar, lengyel, cseh és szlovák szövegnek természetesen, az adott nyelv közegében kell megszólalnia. Ezért a többnyelvű lokalizáció, a forrásokhoz való hűség és a kontextus megőrzése a fejlesztés fontos részévé vált."
+        },
+        {
+          "kind": "RELIABILITY / 004",
+          "title": "A forrás fontosabb, mint a jól hangzó összefoglaló",
+          "text": "A tartalom-előkészítés során külön figyelmet kapott, hogy az összefoglaló ne állítson többet annál, mint amit a forrás alátámaszt. Megjelentek a forráshűséget és a vállalások realitását védő szabályok, valamint a háttérmagyarázó kontextusmodul igénye is."
+        },
+        {
+          "kind": "OSINT / 005",
+          "title": "A hírből helyszín, a helyszínből kutatási feladat lett",
+          "text": "A következő nagy irány a geolokáció és az OSINT-feldolgozás volt. Fontossá vált elkülöníteni a tudósító vagy forrás helyét az esemény tényleges helyszínétől, és a koordinátákat nem szabadott elveszíteni a feldolgozási láncban. A rendszer így már nemcsak azt próbálta megérteni, mi történt, hanem azt is, hol."
+        },
+        {
+          "kind": "SATELLITE / 006",
+          "title": "Műholdképek és hőanomáliák – újabb réteg az elemzésben",
+          "text": "A geolokáció után természetes következő lépés lett a műholdas háttéranyagok bevonása. A fejlesztés során NASA Worldview/GIBS, Copernicus és Sentinel-2, valamint NASA FIRMS-alapú lehetőségek kerültek elő. A képadatok elérhetősége, felbontása és dátumkezelése külön tesztelési terület lett; nem minden réteg és időpont ad használható képet."
+        },
+        {
+          "kind": "ARCHIVE / 007",
+          "title": "A hír nem önmagában áll – háttérforrások és archívum",
+          "text": "Felmerült az archív cikkek háttérforrásként való csatolása, hogy az aktuális hír feldolgozásakor a korábbi fejlemények is kéznél legyenek. A cél egy olyan munkafolyamat, amelyben az új információ és a korábban összegyűjtött kontextus együtt vizsgálható."
+        },
+        {
+          "kind": "CURRENT DIRECTION / 008",
+          "title": "Egyre több modul, de ugyanaz az alapelv",
+          "text": "A projekt az RSS-olvasóból többmodulos V4 OSINT- és szerkesztőségi munkakörnyezetté nőtt. A további fejlesztésnél továbbra is az a legfontosabb, hogy a rendszer ne veszítse el a forrásokat, a koordinátákat és a bizonytalanságokat, és a négy nyelven készült tartalom valóban természetes legyen."
+        }
+      ],
+      "pl": [
+        {
+          "kind": "ORIGIN / 001",
+          "title": "Zaczęło się od prostego czytnika RSS…",
+          "text": "Pierwotny cel był bardzo skromny: widzieć w jednym miejscu najnowsze wiadomości z Węgier, Polski, Czech i Słowacji. Nie było za tym rozbudowanego planu systemu. Chodziło po prostu o wygodniejszy sposób niż codzienne odwiedzanie kilkunastu serwisów osobno."
+        },
+        {
+          "kind": "EVOLUTION / 002",
+          "title": "Od wiadomości do podsumowań, a potem do własnych treści",
+          "text": "Samo zbieranie kanałów RSS szybko przestało wystarczać. Potrzebne stały się krótkie podsumowania, a później także pomoc w przygotowywaniu postów do mediów społecznościowych. Projekt przestał być zwykłą listą wiadomości — do agregacji dołączyło przetwarzanie i redakcyjny workflow."
+        },
+        {
+          "kind": "LOCALISATION / 003",
+          "title": "Cztery kraje, cztery języki — samo tłumaczenie nie wystarczy",
+          "text": "Przy tworzeniu treści dla odbiorców z V4 okazało się, że tłumaczenie dosłowne nie wystarcza. Teksty po węgiersku, polsku, czesku i słowacku muszą brzmieć naturalnie w swoim kontekście. Dlatego wielojęzyczna lokalizacja, wierność źródłom i zachowanie kontekstu stały się ważną częścią projektu."
+        },
+        {
+          "kind": "RELIABILITY / 004",
+          "title": "Źródło jest ważniejsze niż efektowne podsumowanie",
+          "text": "W procesie przygotowywania treści szczególną uwagę poświęcono temu, by podsumowanie nie twierdziło więcej, niż wynika ze źródła. Pojawiły się reguły ochrony wierności źródłom i realizmu deklarowanych możliwości, a także potrzeba modułu wyjaśniającego szerszy kontekst."
+        },
+        {
+          "kind": "OSINT / 005",
+          "title": "Wiadomość prowadzi do miejsca, a miejsce do zadania OSINT",
+          "text": "Kolejnym ważnym kierunkiem stały się geolokalizacja i analiza OSINT. Trzeba było odróżniać lokalizację reportera lub źródła od faktycznego miejsca zdarzenia i pilnować, by współrzędne nie ginęły w procesie przetwarzania. System miał więc rozumieć nie tylko, co się wydarzyło, ale również gdzie."
+        },
+        {
+          "kind": "SATELLITE / 006",
+          "title": "Zdjęcia satelitarne i anomalie cieplne — kolejna warstwa analizy",
+          "text": "Po geolokalizacji naturalnym krokiem było włączenie materiałów satelitarnych. W pracach pojawiły się NASA Worldview/GIBS, Copernicus i Sentinel-2 oraz możliwości oparte na NASA FIRMS. Dostępność danych, rozdzielczość i obsługa dat stały się osobnym obszarem testów — nie każda warstwa i data zapewnia użyteczny obraz."
+        },
+        {
+          "kind": "ARCHIVE / 007",
+          "title": "Wiadomość nie istnieje w próżni — archiwum i źródła kontekstowe",
+          "text": "Pojawił się pomysł dołączania archiwalnych artykułów jako materiałów kontekstowych, aby podczas opracowywania bieżącej wiadomości można było korzystać również z wcześniejszych ustaleń. Celem jest workflow, w którym nowe informacje analizuje się razem z wcześniej zgromadzonym kontekstem."
+        },
+        {
+          "kind": "CURRENT DIRECTION / 008",
+          "title": "Coraz więcej modułów, ale ta sama zasada",
+          "text": "Projekt rozwinął się z czytnika RSS w wielomodułowe środowisko OSINT i pracy redakcyjnej dla V4. W dalszym rozwoju najważniejsze pozostaje to, by system nie gubił źródeł, współrzędnych ani niepewności, a treści w czterech językach brzmiały naprawdę naturalnie."
+        }
+      ],
+      "en": [
+        {
+          "kind": "ORIGIN / 001",
+          "title": "It started as a simple RSS reader…",
+          "text": "The original goal was modest: see fresh news from Hungary, Poland, Czechia and Slovakia in one place. There was no grand system architecture behind it. I simply wanted something more convenient than checking a dozen websites one by one every day."
+        },
+        {
+          "kind": "EVOLUTION / 002",
+          "title": "From news feeds to summaries, then to original content",
+          "text": "RSS aggregation alone soon wasn't enough. I wanted the system to summarise stories, and later to help prepare social media posts as well. The project moved beyond a news list: processing and an editorial workflow became part of it."
+        },
+        {
+          "kind": "LOCALISATION / 003",
+          "title": "Four countries, four languages — translation alone isn't enough",
+          "text": "Creating content for V4 audiences made one thing clear: literal translation doesn't cut it. Hungarian, Polish, Czech and Slovak outputs need to sound natural in their own cultural and linguistic context. Multilingual localisation, source fidelity and preserving context therefore became core parts of the project."
+        },
+        {
+          "kind": "RELIABILITY / 004",
+          "title": "The source matters more than a polished summary",
+          "text": "The content workflow needed safeguards to ensure that a summary never claimed more than its source supported. Rules for source fidelity and realistic descriptions of capabilities emerged, along with the need for a context module that explains unfamiliar technologies, organisations and programmes."
+        },
+        {
+          "kind": "OSINT / 005",
+          "title": "A news story leads to a location, and a location to an OSINT task",
+          "text": "Geolocation and OSINT processing became the next major direction. The workflow needed to distinguish a reporter's or source's location from the actual event location, and to prevent coordinates from disappearing during processing. The system was no longer trying to understand only what happened, but also where."
+        },
+        {
+          "kind": "SATELLITE / 006",
+          "title": "Satellite imagery and thermal anomalies add another analytical layer",
+          "text": "Once geolocation was in place, bringing in satellite context became a natural next step. The work explored NASA Worldview/GIBS, Copernicus and Sentinel-2, as well as NASA FIRMS-based options. Data availability, image resolution and date handling became separate testing areas; not every layer or date provides a usable image."
+        },
+        {
+          "kind": "ARCHIVE / 007",
+          "title": "A story doesn't stand alone — archives and background sources",
+          "text": "The idea emerged to attach archived articles as background sources, making earlier developments available while preparing a current story. The goal is a workflow where new information can be examined alongside context gathered earlier."
+        },
+        {
+          "kind": "CURRENT DIRECTION / 008",
+          "title": "More modules, the same underlying principle",
+          "text": "The project grew from an RSS reader into a multi-module V4 OSINT and editorial workspace. The guiding priorities remain the same: don't lose sources, coordinates or uncertainty, and make the output genuinely natural in all four languages."
+        }
+      ]
+    }
+  },
+  "hanghid-pro": {
+    "category": "LANGUAGE / AUDIO",
+    "title": "HangHíd Pro",
+    "tagline": {
+      "hu": "Egy telefonhívás, amit nem mertem felvenni",
+      "pl": "Telefon, którego nie odważyłem się odebrać",
+      "en": "A phone call I didn't dare to answer"
+    },
+    "summary": {
+      "hu": "Kétirányú, valós idejű tolmácsolási rendszer, amely a beszélgetés természetességét, ritmusát és a megszólalók hangját is figyelembe veszi.",
+      "pl": "Dwukierunkowy system tłumaczenia mowy w czasie rzeczywistym, uwzględniający naturalność rozmowy, jej tempo i charakter głosu rozmówców.",
+      "en": "A two-way, real-time interpreting system designed to account for the natural flow, pace and vocal characteristics of a conversation."
+    },
+    "origin": {
+      "hu": "Egy lengyel barátom fel akart hívni. Láttam a profilképét, de mivel nem beszéltem lengyelül, végül nem vettem fel. Írásban már jól működött a kommunikáció a fordítóeszközök segítségével. Ebből született a kérdés: miért ne lehetne ugyanezt élő beszélgetésben is megoldani?",
+      "pl": "Pewna polska przyjaciółka chciała do mnie zadzwonić. Zobaczyłem jej zdjęcie profilowe, ale ponieważ nie mówiłem po polsku, ostatecznie nie odebrałem. Pisemna komunikacja z pomocą narzędzi tłumaczeniowych działała już całkiem dobrze. Pojawiło się więc pytanie: dlaczego nie przenieść tego na rozmowę na żywo?",
+      "en": "A Polish friend wanted to call me. I saw her profile picture, but because I didn't speak Polish, I eventually didn't answer. Written communication already worked well with translation tools. That raised a question: why not make the same thing work in a live conversation?"
+    },
+    "features": {
+      "hu": [
+        "Beszédfelismerés (STT)",
+        "Gépi fordítás",
+        "Beszédszintézis (TTS)",
+        "Kétirányú társalgó mód",
+        "Beszédtempóhoz és hangjellemzőkhöz igazított kimenet"
+      ],
+      "pl": [
+        "Rozpoznawanie mowy (STT)",
+        "Tłumaczenie maszynowe",
+        "Synteza mowy (TTS)",
+        "Dwukierunkowy tryb rozmowy",
+        "Dopasowanie wypowiedzi do tempa i cech głosu"
+      ],
+      "en": [
+        "Speech recognition (STT)",
+        "Machine translation",
+        "Speech synthesis (TTS)",
+        "Two-way conversation mode",
+        "Output adapted to speech pace and voice characteristics"
+      ]
+    },
+    "status": {
+      "hu": "Folyamatos fejlesztés",
+      "pl": "W trakcie rozwoju",
+      "en": "Under active development"
+    },
+    "journal": {
+      "hu": [
+        {
+          "kind": "ORIGIN / 001",
+          "title": "Egy telefonhívás, amit nem mertem felvenni",
+          "text": "Egy lengyel barátom, Marysia egy nap X-en keresztül fel akart hívni. A profilképét láttam, így tudtam, ki keres, de a hívást végül nem vettem fel: nem beszéltem lengyelül. Utólag kiderült, hogy ő sem gondolta végig, milyen nyelven fogunk beszélni. A helyzet egyszerre volt mulatságos és tanulságos — az írásbeli kommunikáció már működött, a telefonhívás viszont falba ütközött."
+        },
+        {
+          "kind": "CONCEPT / 002",
+          "title": "Ha írásban működik, miért ne működhetne szóban is?",
+          "text": "Ebből született az ötlet: kellene egy olyan eszköz, amely két ember között élőben közvetít, és nem kell hozzá egyiküknek sem megtanulnia a másik nyelvét. Nem egyszerű szövegfordítót szerettem volna, hanem egy olyan társalgási hidat, amely felismeri a beszédet, lefordítja, majd természetes hangon vissza is mondja."
+        },
+        {
+          "kind": "PIPELINE / 003",
+          "title": "A beszédből fordítás, a fordításból beszéd",
+          "text": "A HangHíd Pro alapfolyamata három fő lépésre épült: Azure Speech végzi a beszédfelismerést (STT), a szöveg DeepL-en keresztül kap fordítást, majd az Azure Speech szintetizálja a célnyelvi megszólalást (TTS). A cél az volt, hogy a három külön szolgáltatás egyetlen, a felhasználó számára követhető folyamatként működjön."
+        },
+        {
+          "kind": "CONVERSATION / 004",
+          "title": "Két ember, két nyelv, egy társalgás",
+          "text": "A következő lépés a társalgó mód lett: két kiválasztott nyelv között automatikus, kétirányú tolmácsolás. A rendszernek nem egyetlen mondat fordítására kellett várnia, hanem a beszélgetés váltakozó megszólalásait kellett kezelnie, és a megfelelő nyelven visszaadnia."
+        },
+        {
+          "kind": "VOICE / 005",
+          "title": "Ne csak a szavakat, a beszéd ritmusát is adja vissza",
+          "text": "A természetesebb élményhez beszédtempó-elemzés és adaptív szintézis került a tervbe. A cél, hogy a gépi hang ne legyen feltűnően gyorsabb vagy lassabb a beszélőnél. Kísérleti hangjellemző- és hangmagasság-alapú becslés is készült, amely a szintetizált hang kiválasztását segíti; ez technikai becslés, nem személyazonosság- vagy nemmegállapítás."
+        },
+        {
+          "kind": "MULTILINGUAL / 006",
+          "title": "Nem csak magyarul és lengyelül",
+          "text": "A felület több nyelv kezelésére bővült: magyar, lengyel, angol, német, orosz és ukrán nyelvi beállításokkal. A különböző nyelvekhez külön Azure-hangok és felületi szövegek tartoznak. A cél az volt, hogy a program ne egyetlen párosra épüljön, hanem többféle beszélgetési helyzetben is használható legyen."
+        },
+        {
+          "kind": "ENGINEERING / 007",
+          "title": "A tolmács mögött egy teljes kommunikációs munkafolyamat van",
+          "text": "A fejlesztés során a beszédfelismerés és a szintézis mellett megjelent a szöveges társalgó, a szobák létrehozása és csatlakozása, az üzenetküldés, a hangüzenetek kezelése, a lekérdezési ciklusok és az audiódarabok összefűzése is. Ezek együtt adják a HangHíd Pro működésének gyakorlati alapját."
+        },
+        {
+          "kind": "CURRENT DIRECTION / 008",
+          "title": "A cél változatlan: a nyelvi akadály ne szakítsa félbe a beszélgetést",
+          "text": "A HangHíd Pro egy személyes helyzetből indult, de a fejlesztési cél ennél általánosabb lett: két ember úgy tudjon beszélgetni, hogy a nyelvtudás hiánya ne legyen akadály. A következő fejlesztési körökben a stabil működés, a késleltetés, a beszéd természetessége és a valós beszélgetési helyzetekben végzett tesztelés a legfontosabb."
+        }
+      ],
+      "pl": [
+        {
+          "kind": "ORIGIN / 001",
+          "title": "Telefon, którego nie odważyłem się odebrać",
+          "text": "Pewnego dnia moja polska znajoma Marysia próbowała zadzwonić do mnie przez X. Zobaczyłem jej zdjęcie profilowe, więc wiedziałem, kto dzwoni, ale ostatecznie nie odebrałem — nie mówiłem po polsku. Później okazało się, że ona również nie zastanowiła się, w jakim języku będziemy rozmawiać. Sytuacja była jednocześnie zabawna i pouczająca: komunikacja pisemna działała, ale rozmowa telefoniczna napotkała barierę."
+        },
+        {
+          "kind": "CONCEPT / 002",
+          "title": "Skoro działa na piśmie, dlaczego nie miałoby działać w rozmowie?",
+          "text": "Tak narodził się pomysł narzędzia, które tłumaczyłoby rozmowę na żywo, bez konieczności uczenia się przez którąkolwiek osobę języka drugiej strony. Nie chodziło mi o zwykły translator tekstu, lecz o pomost komunikacyjny: rozpoznawanie mowy, tłumaczenie i odtwarzanie przekładu naturalnym głosem."
+        },
+        {
+          "kind": "PIPELINE / 003",
+          "title": "Od mowy do tłumaczenia, od tłumaczenia do mowy",
+          "text": "Podstawowy przepływ HangHíd Pro składa się z trzech etapów: Azure Speech rozpoznaje mowę (STT), DeepL tłumaczy tekst, a Azure Speech generuje wypowiedź w języku docelowym (TTS). Celem było połączenie trzech oddzielnych usług w jeden spójny proces, prosty z punktu widzenia użytkownika."
+        },
+        {
+          "kind": "CONVERSATION / 004",
+          "title": "Dwie osoby, dwa języki, jedna rozmowa",
+          "text": "Kolejnym krokiem był tryb rozmowy: automatyczne, dwukierunkowe tłumaczenie między dwoma wybranymi językami. System miał obsługiwać naprzemienne wypowiedzi rozmówców, a następnie odtwarzać je w odpowiednim języku — nie tylko tłumaczyć pojedyncze zdania."
+        },
+        {
+          "kind": "VOICE / 005",
+          "title": "Nie tylko słowa — również rytm wypowiedzi",
+          "text": "Aby rozmowa brzmiała bardziej naturalnie, dodano analizę tempa mowy i adaptację syntezy. Chodziło o to, by głos generowany przez system nie mówił wyraźnie szybciej ani wolniej niż rozmówca. Powstał również eksperymentalny moduł szacowania cech głosu i wysokości tonu, pomagający dobrać głos syntezatora; jest to estymacja techniczna, a nie ustalanie tożsamości czy płci osoby."
+        },
+        {
+          "kind": "MULTILINGUAL / 006",
+          "title": "Nie tylko węgierski i polski",
+          "text": "Interfejs rozszerzono o obsługę języka węgierskiego, polskiego, angielskiego, niemieckiego, rosyjskiego i ukraińskiego. Dla poszczególnych języków przewidziano osobne głosy Azure i teksty interfejsu. Założenie było takie, by narzędzie nie ograniczało się do jednej pary językowej."
+        },
+        {
+          "kind": "ENGINEERING / 007",
+          "title": "Za tłumaczem kryje się cały proces komunikacji",
+          "text": "Oprócz rozpoznawania i syntezy mowy rozwijane były także rozmowy tekstowe, tworzenie i dołączanie do pokojów, wysyłanie wiadomości, obsługa wiadomości głosowych, cykliczne pobieranie nowych danych oraz łączenie fragmentów audio. Razem tworzą praktyczną podstawę działania HangHíd Pro."
+        },
+        {
+          "kind": "CURRENT DIRECTION / 008",
+          "title": "Cel pozostaje ten sam: bariera językowa nie powinna przerywać rozmowy",
+          "text": "HangHíd Pro powstał z osobistej sytuacji, ale jego cel stał się szerszy: umożliwić dwóm osobom rozmowę mimo braku wspólnego języka. Kolejne etapy powinny koncentrować się na stabilności, opóźnieniach, naturalności mowy i testach w rzeczywistych warunkach rozmowy."
+        }
+      ],
+      "en": [
+        {
+          "kind": "ORIGIN / 001",
+          "title": "A phone call I didn't dare to answer",
+          "text": "One day, my Polish friend Marysia tried to call me through X. I recognised her profile picture, so I knew who was calling, but I didn't answer — I didn't speak Polish. Later, it turned out she hadn't really thought through what language we would use either. It was both funny and revealing: written communication already worked, but a phone call hit a language barrier."
+        },
+        {
+          "kind": "CONCEPT / 002",
+          "title": "If it works in writing, why not in conversation?",
+          "text": "That sparked the idea for a tool that could interpret a live conversation so neither person would need to learn the other's language first. I didn't want just another text translator. I wanted a conversational bridge that could recognise speech, translate it and speak the result aloud in a natural voice."
+        },
+        {
+          "kind": "PIPELINE / 003",
+          "title": "From speech to translation, from translation to speech",
+          "text": "The core HangHíd Pro pipeline has three main stages: Azure Speech recognises the speaker (STT), DeepL translates the text, and Azure Speech synthesises the result in the target language (TTS). The challenge was to make three separate services feel like one coherent workflow."
+        },
+        {
+          "kind": "CONVERSATION / 004",
+          "title": "Two people, two languages, one conversation",
+          "text": "The next step was conversation mode: automatic, two-way interpreting between two selected languages. Instead of waiting for a single sentence to be submitted, the system needed to handle alternating turns and return each contribution in the other person's language."
+        },
+        {
+          "kind": "VOICE / 005",
+          "title": "Carry the rhythm of speech, not just the words",
+          "text": "To make the experience more natural, speech-rate analysis and adaptive synthesis became part of the design. The aim was to avoid a generated voice sounding noticeably faster or slower than the speaker. An experimental voice-feature and pitch-estimation component was also developed to help select a synthesised voice; this is a technical estimate, not a determination of identity or gender."
+        },
+        {
+          "kind": "MULTILINGUAL / 006",
+          "title": "More than Hungarian and Polish",
+          "text": "The interface expanded to support Hungarian, Polish, English, German, Russian and Ukrainian. Each language has its own Azure voice configuration and interface text. The goal was to make the tool useful beyond a single language pair."
+        },
+        {
+          "kind": "ENGINEERING / 007",
+          "title": "There is a complete communication workflow behind the interpreter",
+          "text": "Beyond speech recognition and synthesis, the project includes text conversations, room creation and joining, message sending, voice-message handling, polling cycles and audio-chunk concatenation. Together, these pieces form the practical communication workflow behind HangHíd Pro."
+        },
+        {
+          "kind": "CURRENT DIRECTION / 008",
+          "title": "The goal remains the same: language should not interrupt a conversation",
+          "text": "HangHíd Pro began with a personal moment, but its purpose grew into something broader: helping two people talk even when they do not share a language. The next development priorities are stability, latency, natural-sounding speech and testing in real conversational situations."
+        }
+      ]
+    }
+  },
+  "ai-video-subtitler": {
+    "category": "VIDEO / LANGUAGE",
+    "title": "AI Video Subtitler",
+    "tagline": {
+      "hu": "Hogy a lengyel barátok a videóimat is értsék",
+      "pl": "Żeby polscy znajomi rozumieli również moje filmy",
+      "en": "So my Polish friends could understand my videos too"
+    },
+    "summary": {
+      "hu": "Videók automatikus átírása, fordítása és feliratozása. A cél, hogy a nyelvi akadályok ne zárják ki a közönséget a tartalomból.",
+      "pl": "Automatyczna transkrypcja, tłumaczenie i tworzenie napisów do filmów. Celem jest usunięcie bariery językowej, która utrudnia odbiorcom dostęp do treści.",
+      "en": "Automatic transcription, translation and subtitling for videos, designed to remove the language barrier between creators and their audiences."
+    },
+    "origin": {
+      "hu": "A lengyel X-közösséggel való kapcsolódás során egyre többen kérdezték, miről szólnak a magyar videóim. Az X automatikus fordítása nem adott elég jó eredményt, ezért saját eszköz fejlesztésébe kezdtem: a beszéd felismerése, fordítása és a felirat elkészítése egyetlen folyamatban.",
+      "pl": "Dzięki kontaktom z polską społecznością na X coraz więcej osób pytało, o czym są moje węgierskie filmy. Automatyczne tłumaczenie na X nie dawało wystarczająco dobrych rezultatów, więc zacząłem tworzyć własne narzędzie, które łączy rozpoznawanie mowy, tłumaczenie i przygotowanie napisów w jednym procesie.",
+      "en": "As I connected with the Polish community on X, more and more people asked what my Hungarian videos were about. X's automatic translation wasn't good enough, so I started building my own tool to bring speech recognition, translation and subtitle creation into one workflow."
+    },
+    "features": {
+      "hu": [
+        "Beszéd felismerése videóból",
+        "Átirat és fordítás készítése",
+        "Időzített feliratok előállítása",
+        "Felirat beégetése vagy külön fájlba mentése"
+      ],
+      "pl": [
+        "Rozpoznawanie mowy z nagrania wideo",
+        "Tworzenie transkrypcji i tłumaczenia",
+        "Generowanie napisów z synchronizacją czasową",
+        "Wypalanie napisów w filmie lub zapis do osobnego pliku"
+      ],
+      "en": [
+        "Speech recognition from video",
+        "Transcript and translation generation",
+        "Time-aligned subtitle creation",
+        "Burned-in subtitles or separate subtitle files"
+      ]
+    },
+    "status": {
+      "hu": "Fejlesztési projekt",
+      "pl": "Projekt w trakcie rozwoju",
+      "en": "Development project"
+    },
+    "journal": {
+      "hu": [
+        {
+          "kind": "ORIGIN / 001",
+          "title": "Egy nyelvi akadályból lett fejlesztési feladat",
+          "text": "A lengyel X-közösséggel való kapcsolódás során egyre többen kérdezték, miről szólnak a magyar videóim. A posztokat sokan értették, a videók viszont már más helyzetet jelentettek: a beszédet nem lehetett olyan egyszerűen követni. Az X automatikus fordítása nem adott elég jó eredményt, így előállt a klasszikus helyzet: ha nincs megfelelő eszköz, az ember előbb-utóbb elkezdi megírni a sajátját."
+        },
+        {
+          "kind": "NEED / 002",
+          "title": "Nem elég lefordítani a szöveget – időzíteni is kell",
+          "text": "Hamar világossá vált, hogy egy videófordító nem állhat meg ott, hogy felismeri a beszédet és visszaadja a szöveget egy másik nyelven. A fordításnak feliratként, a megfelelő időpontban kell megjelennie. A cél ezért egy összefüggő munkafolyamat lett: beszédfelismerés, fordítás, időzített felirat és a videóhoz illesztés."
+        },
+        {
+          "kind": "TRANSCRIPTION / 003",
+          "title": "A videóból először szöveget kell csinálni",
+          "text": "A fejlesztés egyik alapiránya a beszéd automatikus átírása lett. A Whisper került a munkafolyamat középpontjába, de a környezet összeállítása nem volt éppen sétagalopp. A Python-csomagok, a NumPy és a hangfeldolgozáshoz kapcsolódó függőségek külön-külön is tudtak meglepetést okozni. Néha a felirat még el sem készült, de a fejlesztő már kapott egy hosszú hibalistát."
+        },
+        {
+          "kind": "TRANSLATION / 004",
+          "title": "A fordításnak a lengyel közönséghez kell szólnia",
+          "text": "A cél nem pusztán a magyar szavak lengyel megfelelőinek egymás mellé rakása volt. A videó mondanivalójának érthetően és természetesen kellett megjelennie a célnyelven. A fordítási folyamatban a DeepL kapott elsődleges szerepet, Google-alapú tartalék megoldással arra az esetre, ha az első út nem ad eredményt."
+        },
+        {
+          "kind": "SUBTITLE TIMING / 005",
+          "title": "A mondat nem mindig fér bele egyetlen feliratsorba",
+          "text": "A feliratkészítésnél külön problémát jelentett, hogyan kell a szöveget olvasható egységekre bontani. A túl hosszú sor nehezen követhető, a túl sok apró részlet pedig szétszabdalja a beszédet. Ezért előtérbe került a mondatalapú szegmentálás, a kontextusablak és a szó- vagy mondatszintű időzítés kérdése. A jó felirat nemcsak pontos, hanem követhető is."
+        },
+        {
+          "kind": "OUTPUT / 006",
+          "title": "Külön feliratfájl vagy beégetett szöveg?",
+          "text": "Kétféle eredményre is szükség lehet: önálló feliratfájlra, például SRT-re, vagy a videó képébe beégetett feliratra. Ez két eltérő felhasználási mód, ezért a programban is külön kezelendő feladatként jelent meg. A cél az volt, hogy a felhasználó dönthesse el, hogyan szeretné tovább használni a lefordított videót."
+        },
+        {
+          "kind": "ROBUSTNESS / 007",
+          "title": "A függőségek néha külön projektet érdemelnének",
+          "text": "A hangfeldolgozó könyvtárak és a különböző Python-verziók összehangolása önálló hibakeresési feladattá nőtt. NumPy-, SciPy-, librosa-, numba- és Whisper-környezetekkel is akadtak kompatibilitási gondok. Ezek nem látványos funkciók, mégis nélkülük az egész lánc megállhat. A tanulság egyszerű: egy AI-eszköz nemcsak a modellből áll, hanem abból a környezetből is, amelyben megbízhatóan futnia kell."
+        },
+        {
+          "kind": "NEXT / 008",
+          "title": "A cél: kevesebb nyelvi akadály, több érthető videó",
+          "text": "A projekt alapötlete azóta sem változott: a magyar videók legyenek hozzáférhetőbbek azoknak is, akik nem beszélnek magyarul. A fejlesztés különböző részei – átírás, fordítás, időzítés és feliratozás – egyetlen használható folyamattá állnak össze. Nem minden részlet tekinthető lezártnak; a napló éppen ezért a próbálkozásokat és a megoldandó technikai kérdéseket is dokumentálja."
+        }
+      ],
+      "pl": [
+        {
+          "kind": "ORIGIN / 001",
+          "title": "Bariera językowa zamieniła się w zadanie programistyczne",
+          "text": "Dzięki kontaktom z polską społecznością na X coraz więcej osób pytało, o czym są moje węgierskie filmy. Wpisy można było przeczytać i przetłumaczyć, ale z materiałami wideo sprawa wyglądała inaczej — trzeba było jeszcze zrozumieć wypowiedzi. Automatyczne tłumaczenie X nie dawało wystarczająco dobrych rezultatów. W końcu pojawiła się więc myśl: skoro nie ma narzędzia, które robi to tak, jak potrzebuję, może trzeba zbudować własne."
+        },
+        {
+          "kind": "NEED / 002",
+          "title": "Samo tłumaczenie nie wystarczy — potrzebna jest synchronizacja",
+          "text": "Szybko okazało się, że narzędzie do tłumaczenia filmów nie może ograniczać się do rozpoznania mowy i przetłumaczenia tekstu. Napisy muszą pojawiać się we właściwym momencie. Dlatego celem stał się jeden spójny proces: rozpoznawanie mowy, tłumaczenie, przygotowanie napisów z synchronizacją i dopasowanie ich do filmu."
+        },
+        {
+          "kind": "TRANSCRIPTION / 003",
+          "title": "Najpierw trzeba zamienić nagranie na tekst",
+          "text": "Jednym z podstawowych kierunków prac stała się automatyczna transkrypcja mowy. W centrum procesu znalazł się Whisper, ale samo przygotowanie środowiska nie należało do najłatwiejszych zadań. Pakiety Pythona, NumPy i zależności związane z przetwarzaniem dźwięku potrafiły zaskoczyć niezależnie od siebie. Czasem napisy nie były jeszcze gotowe, a lista błędów już zdążyła urosnąć."
+        },
+        {
+          "kind": "TRANSLATION / 004",
+          "title": "Tłumaczenie musi brzmieć naturalnie po polsku",
+          "text": "Nie chodziło o mechaniczne zastąpienie węgierskich słów ich polskimi odpowiednikami. Sens wypowiedzi z filmu powinien być zrozumiały i naturalny dla odbiorcy. W procesie tłumaczenia główną rolę otrzymał DeepL, a Google pełnił funkcję rozwiązania awaryjnego, gdy podstawowa ścieżka nie zwracała wyniku."
+        },
+        {
+          "kind": "SUBTITLE TIMING / 005",
+          "title": "Nie każda wypowiedź mieści się w jednej linijce napisów",
+          "text": "Przy tworzeniu napisów ważne stało się dzielenie tekstu na czytelne fragmenty. Zbyt długie linie trudno śledzić, a zbyt drobny podział rozbija naturalny rytm wypowiedzi. Dlatego pojawiły się zagadnienia segmentacji według zdań, okna kontekstu oraz synchronizacji na poziomie słów lub całych zdań. Dobre napisy muszą być nie tylko poprawne, ale też wygodne w odbiorze."
+        },
+        {
+          "kind": "OUTPUT / 006",
+          "title": "Osobny plik z napisami czy tekst wtopiony w obraz?",
+          "text": "Potrzebne mogą być dwa rodzaje rezultatu: osobny plik napisów, na przykład SRT, albo napisy trwale umieszczone w obrazie filmu. To dwa różne sposoby wykorzystania materiału, dlatego w programie potraktowano je jako odrębne zadania. Chodziło o to, by użytkownik mógł wybrać, jak chce później korzystać z przetłumaczonego nagrania."
+        },
+        {
+          "kind": "ROBUSTNESS / 007",
+          "title": "Czasami same zależności zasługują na osobny projekt",
+          "text": "Dopasowanie bibliotek audio i różnych wersji Pythona stało się osobnym obszarem debugowania. Pojawiały się problemy ze zgodnością środowisk NumPy, SciPy, librosa, numba i Whisper. To nie są efektowne funkcje, ale bez nich cały proces może się zatrzymać. Wniosek jest prosty: narzędzie AI to nie tylko model, lecz także środowisko, w którym musi działać stabilnie."
+        },
+        {
+          "kind": "NEXT / 008",
+          "title": "Mniej barier językowych, więcej zrozumiałych filmów",
+          "text": "Podstawowy pomysł projektu pozostaje ten sam: węgierskie filmy mają być bardziej dostępne również dla osób, które nie znają węgierskiego. Transkrypcja, tłumaczenie, synchronizacja i przygotowanie napisów mają tworzyć jeden praktyczny proces. Nie wszystkie szczegóły można uznać za zamknięte — dlatego dziennik dokumentuje również próby i kwestie techniczne, które nadal wymagają pracy."
+        }
+      ],
+      "en": [
+        {
+          "kind": "ORIGIN / 001",
+          "title": "A language barrier turned into a development task",
+          "text": "As I became more involved with the Polish community on X, more people started asking what my Hungarian videos were about. Posts were easy enough to read and translate; videos were a different matter because the spoken content still had to be understood. X’s automatic translation was not good enough, so the familiar thought followed: if the right tool does not exist, perhaps I should build one."
+        },
+        {
+          "kind": "NEED / 002",
+          "title": "Translation alone is not enough — timing matters",
+          "text": "It soon became clear that a video translation tool could not stop at recognising speech and translating the resulting text. Subtitles also need to appear at the right moment. The goal became a connected workflow: speech recognition, translation, timed subtitle generation and alignment with the video."
+        },
+        {
+          "kind": "TRANSCRIPTION / 003",
+          "title": "First, turn the video into text",
+          "text": "Automatic speech transcription became one of the core directions. Whisper was placed at the centre of the workflow, but getting the software environment ready was far from effortless. Python packages, NumPy and audio-processing dependencies each brought their own surprises. Sometimes the subtitles were not even ready, but the developer already had a rather impressive error log to read."
+        },
+        {
+          "kind": "TRANSLATION / 004",
+          "title": "The translation needs to sound natural in Polish",
+          "text": "The aim was never to replace Hungarian words with Polish equivalents mechanically. The meaning of the spoken content had to come across clearly and naturally to the target audience. DeepL became the primary translation route, with Google as a fallback when the main route did not return a usable result."
+        },
+        {
+          "kind": "SUBTITLE TIMING / 005",
+          "title": "A spoken sentence does not always fit on one subtitle line",
+          "text": "Subtitle creation raised another challenge: splitting text into readable units. Lines that are too long are difficult to follow, while overly frequent breaks disrupt the rhythm of speech. This brought sentence-based segmentation, context windows and word- or sentence-level timing into focus. Good subtitles need to be accurate, but they also need to be comfortable to read."
+        },
+        {
+          "kind": "OUTPUT / 006",
+          "title": "A separate subtitle file or text burned into the video?",
+          "text": "There are two useful ways to deliver the result: a separate subtitle file, such as SRT, or subtitles permanently rendered into the video image. These serve different purposes, so they became separate output tasks in the project. The idea was to let users decide how they want to use the translated video afterwards."
+        },
+        {
+          "kind": "ROBUSTNESS / 007",
+          "title": "Sometimes the dependencies deserve a project of their own",
+          "text": "Making audio libraries and different Python versions work together became a debugging task in its own right. Compatibility issues appeared across NumPy, SciPy, librosa, numba and Whisper environments. These are not the most visible features, but without them the entire pipeline can stop. The lesson: an AI tool is not just a model; it is also the software environment that needs to run it reliably."
+        },
+        {
+          "kind": "NEXT / 008",
+          "title": "Fewer language barriers, more videos people can understand",
+          "text": "The original idea has not changed: make Hungarian videos more accessible to people who do not speak Hungarian. Transcription, translation, timing and subtitle generation are intended to become one practical workflow. Not every detail can be described as finished, which is exactly why the journal records experiments and unresolved technical challenges as well as progress."
+        }
+      ]
+    }
+  },
+  "ai-music-video-studio": {
+    "category": "VIDEO / CREATIVE AI",
+    "title": "AI Music Video Studio",
+    "tagline": {
+      "hu": "Egy dal, egy jó ügy és egy makacs videószerkesztő",
+      "pl": "Piosenka, szczytny cel i uparty edytor wideo",
+      "en": "A song, a good cause and a stubborn video editor"
+    },
+    "summary": {
+      "hu": "Kreatív videókészítési irány, amely a dalszövegből indul ki, és a képi világot, a zenét, valamint a feliratokat próbálja összehangolni.",
+      "pl": "Kierunek kreatywnej produkcji wideo oparty na tekście piosenki, łączący warstwę wizualną, muzykę i napisy.",
+      "en": "A creative video-production direction that starts from song lyrics and aims to bring visuals, music and subtitles together."
+    },
+    "origin": {
+      "hu": "Egy lengyel zenész támogatására készített dal és videó során derült ki, mennyire nehéz a feliratokat pontosan és szépen összehangolni a videóval. A következő próbálkozásnál már az a gondolat foglalkoztatott, hogy a dalszöveg alapján a program maga keressen illő képi anyagokat, és a feliratokat is pontosan szinkronizálja.",
+      "pl": "Podczas przygotowywania utworu i teledysku, które miały wesprzeć polskiego muzyka, okazało się, jak trudno precyzyjnie zsynchronizować napisy z obrazem. Przy kolejnej próbie pojawił się pomysł, by program sam dobierał materiały wizualne na podstawie tekstu piosenki i dokładnie synchronizował napisy.",
+      "en": "While creating a song and video to support a Polish musician, I ran into how difficult it was to synchronise subtitles cleanly with the visuals. The next attempt sparked a bigger idea: a tool that could select suitable visuals from the lyrics and synchronise the subtitles precisely."
+    },
+    "features": {
+      "hu": [
+        "Dalszöveg-alapú jelenet- és képi ötletek",
+        "Képi anyagok illesztése a dal hangulatához",
+        "Feliratok időzítése és szinkronizálása"
+      ],
+      "pl": [
+        "Pomysły na sceny i obrazy na podstawie tekstu piosenki",
+        "Dobór materiałów wizualnych do nastroju utworu",
+        "Synchronizacja i timing napisów"
+      ],
+      "en": [
+        "Scene and visual ideas based on lyrics",
+        "Visual selection matched to the song's mood",
+        "Subtitle timing and synchronisation"
+      ]
+    },
+    "status": {
+      "hu": "Koncepció és fejlesztési irány",
+      "pl": "Koncepcja i kierunek rozwoju",
+      "en": "Concept and development direction"
+    }
+  },
+  "vibecheck-hu": {
+    "category": "COMMUNICATION / ANALYSIS",
+    "title": "VibeCheck-HU",
+    "tagline": {
+      "hu": "Mi van, ha nem mondanak el mindent?",
+      "pl": "A co, jeśli nie mówią wszystkiego?",
+      "en": "What if they're not telling you everything?"
+    },
+    "summary": {
+      "hu": "Kísérleti kommunikációelemző eszköz beszélgetések dinamikájának, érzelmi változásainak és fontos pillanatainak vizsgálatához.",
+      "pl": "Eksperymentalne narzędzie do analizy komunikacji, dynamiki rozmowy, zmian emocjonalnych i istotnych momentów.",
+      "en": "An experimental communication-analysis tool for exploring conversation dynamics, emotional shifts and significant moments."
+    },
+    "origin": {
+      "hu": "Videómegbeszéléseken néha nehéz volt eldönteni, hogy a másik fél mindent elmond-e. Felmerült, lehet-e egy program, amely segít észrevenni a beszélgetés fontos változásait. Az eredeti elképzelés élő kamera-, hang- és szövegelemzést kapcsolt volna össze, de az élő integráció túl nagy feladatnak bizonyult. A kísérlet később rögzített felvételek elemzése felé fordult.",
+      "pl": "Podczas wideorozmów czasem trudno było ocenić, czy druga strona mówi wszystko. Pojawiło się pytanie, czy program mógłby pomóc wychwycić istotne zmiany w rozmowie. Pierwotna koncepcja łączyła analizę obrazu, dźwięku i tekstu na żywo, ale integracja w czasie rzeczywistym okazała się zbyt dużym wyzwaniem. Eksperyment przesunął się więc w stronę analizy nagrań.",
+      "en": "In video meetings, it could be difficult to tell whether the other person was sharing everything. I wondered whether a program could help highlight meaningful changes in a conversation. The original concept combined live camera, audio and text analysis, but real-time integration proved too ambitious. The experiment later shifted towards analysing recorded material."
+    },
+    "features": {
+      "hu": [
+        "Hang- és videóanyagok feldolgozásának prototípusa",
+        "Átirat és beszélgetési dinamika vizsgálata",
+        "Érzelmi változások és fontos részletek kiemelése"
+      ],
+      "pl": [
+        "Prototyp przetwarzania nagrań audio i wideo",
+        "Analiza transkrypcji i dynamiki rozmowy",
+        "Wyróżnianie zmian emocjonalnych i ważnych fragmentów"
+      ],
+      "en": [
+        "Prototype processing of audio and video",
+        "Transcript and conversation-dynamics analysis",
+        "Highlighting emotional shifts and notable moments"
+      ]
+    },
+    "status": {
+      "hu": "Kísérleti / részben prototípus",
+      "pl": "Eksperyment / częściowy prototyp",
+      "en": "Experimental / partial prototype"
+    }
+  },
+  "memetranslator": {
+    "category": "VISION / LANGUAGE",
+    "title": "MemeTranslator",
+    "tagline": {
+      "hu": "Hogy a lengyel barátok is értsék a poént!",
+      "pl": "Żeby polscy znajomi też zrozumieli żart!",
+      "en": "So my Polish friends could get the joke too!"
+    },
+    "summary": {
+      "hu": "Képen lévő szövegek felismerése, fordítása és újratördelése úgy, hogy a mém vizuális szerkezete és humora is megmaradjon.",
+      "pl": "Rozpoznawanie, tłumaczenie i ponowne rozmieszczanie tekstu na obrazach z zachowaniem układu mema i jego humoru.",
+      "en": "Recognising, translating and reflowing text inside images while preserving the meme's visual structure and humour."
+    },
+    "origin": {
+      "hu": "Sok magyar mémet osztottam meg az X-en, de a lengyel barátaim nem értették a képeken lévő szöveget. Olyan eszközt szerettem volna, amely felismeri a feliratokat és beszédbuborékokat, lefordítja őket, eltávolítja az eredeti szöveget, majd a fordítást a megfelelő helyre illeszti. Nem elég a szavakat lefordítani: a poénnak is működnie kell.",
+      "pl": "Publikowałem na X wiele węgierskich memów, ale moi polscy znajomi nie rozumieli tekstów na obrazkach. Chciałem stworzyć narzędzie, które rozpoznaje napisy i dymki, tłumaczy je, usuwa oryginalny tekst, a następnie umieszcza tłumaczenie we właściwym miejscu. Nie wystarczy przetłumaczyć słów — żart również musi działać.",
+      "en": "I shared plenty of Hungarian memes on X, but my Polish friends couldn't understand the text in the images. I wanted a tool that could recognise captions and speech bubbles, translate them, remove the original text and place the translation in the right spot. Translating the words isn't enough — the joke has to work too."
+    },
+    "features": {
+      "hu": [
+        "OCR és képi szövegfelismerés",
+        "Beszédbuborékok és feliratsávok felismerése",
+        "Inpainting az eredeti szöveg eltávolítására",
+        "Fordítás és a szöveg újrarajzolása",
+        "Humor és szarkazmus megőrzésére törekvő lokalizáció"
+      ],
+      "pl": [
+        "OCR i rozpoznawanie tekstu na obrazie",
+        "Wykrywanie dymków i pasków z napisami",
+        "Inpainting do usuwania oryginalnego tekstu",
+        "Tłumaczenie i ponowne renderowanie tekstu",
+        "Lokalizacja z uwzględnieniem humoru i sarkazmu"
+      ],
+      "en": [
+        "OCR and image-text recognition",
+        "Speech-bubble and caption-area detection",
+        "Inpainting to remove original text",
+        "Translation and text re-rendering",
+        "Humour- and sarcasm-aware localisation"
+      ]
+    },
+    "status": {
+      "hu": "Narzędzie eksperymentalne",
+      "pl": "Narzędzie eksperymentalne",
+      "en": "Experimental tool"
+    }
+  },
+  "global-ai-trend-analyzer": {
+    "category": "DATA / MARKETS",
+    "title": "Global AI Trend Analyzer",
+    "tagline": {
+      "hu": "Egy családi XRP-kérdésből született",
+      "pl": "Zaczęło się od rodzinnego pytania o XRP",
+      "en": "Born from a family question about XRP"
+    },
+    "summary": {
+      "hu": "Saját piaci adatfigyelő eszköz, amely árfolyamokat, trendbecsléseket, híreket és jelzéseket rendez egy felületre.",
+      "pl": "Autorskie narzędzie do monitorowania rynku, które gromadzi notowania, szacunki trendów, wiadomości i sygnały w jednym miejscu.",
+      "en": "A personal market-monitoring tool that brings prices, trend estimates, news and signals together in one interface."
+    },
+    "origin": {
+      "hu": "A családban felmerült, hogy mi legyen az örökölt XRP-vel, és hogyan lehetne jobban követni az árfolyam alakulását. Ebből született egy saját adatfigyelő felület, amely több piac adatait, egyszerű trendbecsléseket, híreket és jelzéseket gyűjt össze. Nem kristálygömb és nem garantált előrejelzés, hanem egy gyakorlati kísérlet az információk rendszerezésére.",
+      "pl": "W rodzinie pojawiło się pytanie, co zrobić z odziedziczonym XRP i jak lepiej śledzić zmiany jego kursu. Tak powstał własny panel monitorowania danych, który łączy informacje z różnych rynków, proste szacunki trendów, wiadomości i sygnały. To nie kryształowa kula ani gwarantowana prognoza, lecz praktyczny eksperyment w porządkowaniu informacji.",
+      "en": "A family question came up about what to do with inherited XRP and how to keep a closer eye on its price. That led to a personal monitoring dashboard combining data from several markets, simple trend estimates, news and signals. It isn't a crystal ball or a guaranteed forecast — it's a practical experiment in organising information."
+    },
+    "features": {
+      "hu": [
+        "Kripto-, részvény- és egyéb piaci adatok",
+        "Egyszerű trendbecslések és bizonytalansági sávok",
+        "Hírek és hangulatelemzési jelzések",
+        "Árfolyam- és volumenfigyelés"
+      ],
+      "pl": [
+        "Dane z rynków kryptowalut, akcji i innych aktywów",
+        "Proste szacunki trendów i przedziały niepewności",
+        "Wiadomości i sygnały analizy nastrojów",
+        "Monitorowanie cen i wolumenu"
+      ],
+      "en": [
+        "Crypto, equity and other market data",
+        "Simple trend estimates and uncertainty bands",
+        "News and sentiment signals",
+        "Price and volume monitoring"
+      ]
+    },
+    "status": {
+      "hu": "Személyes elemzőeszköz",
+      "pl": "Osobiste narzędzie analityczne",
+      "en": "Personal analysis tool"
+    }
+  }
+}
