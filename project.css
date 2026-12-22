@@ -47,3 +47,15 @@
 .music-video-inspiration{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(250px,.85fr);align-items:center;margin-top:24px}
 .music-video-inspiration .music-video-meta{padding:clamp(20px,4vw,36px)}
 @media(max-width:720px){.music-video-grid{grid-template-columns:1fr;gap:18px}.music-video-inspiration{grid-template-columns:1fr}.music-video-meta{padding:17px}}
+
+
+/* V24 — MemeTranslator before/after gallery: responsive image sizing */
+.meme-comparison{margin-top:26px}
+.meme-comparison-head{display:flex;justify-content:space-between;gap:16px;margin:0 0 12px;color:#62d9d4;font:600 10px/1.4 'DM Mono',monospace;letter-spacing:.12em}
+.meme-comparison-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;align-items:start}
+.meme-compare-card{min-width:0;margin:0;overflow:hidden;border:1px solid rgba(75,220,220,.2);border-radius:14px;background:rgba(7,24,39,.72)}
+.meme-compare-card img{display:block;width:100%;height:auto;max-height:520px;object-fit:contain;object-position:center;background:#050d16}
+.meme-compare-card figcaption{display:flex;flex-direction:column;gap:5px;padding:13px 15px 16px;color:#9aadb8;font-size:12px;line-height:1.55}
+.meme-compare-card figcaption b{color:#d9e8ef;font-size:13px}
+.evidence .evidence-disclaimer{margin-top:20px}
+@media(max-width:720px){.meme-comparison-grid{grid-template-columns:1fr;gap:16px}.meme-compare-card img{max-height:440px}.meme-comparison-head{font-size:9px}}
