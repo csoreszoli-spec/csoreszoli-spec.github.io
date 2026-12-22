@@ -1,0 +1,8 @@
+V27 TELEPÍTÉS
+
+1. Csomagold ki a ZIP-et.
+2. A csorike_v20_work mappa TELJES TARTALMÁT töltsd fel a GitHub repository gyökerébe.
+3. A meglévő fájlokat frissítsd/felülírd.
+4. A VibeCheck oldalt frissítsd teljes újratöltéssel (Ctrl+F5), mobilon pedig frissítsd az oldalt.
+
+A ZIP a V26 teljes weboldalára épül, a VibeCheck napló- és galériamódosításaival.

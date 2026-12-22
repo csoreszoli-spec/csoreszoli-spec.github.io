@@ -1,0 +1,7 @@
+V27 – VibeCheck-HU lengyel tesztgaléria és naplójavítás
+
+- A VibeCheck oldalon a fenntartott üres dokumentációs helyet hat valódi, felhasználó által készített tesztképernyőkép váltja fel.
+- A galéria HU/PL/EN feliratozású; a képekre kattintva az eredeti méret nyílik meg.
+- A lengyel teszt naplóbejegyzése a helyes FIELD TEST / 003 jelölést kapja; az előző, egyetlen TEST / 002 bejegyzést felváltja a teljes, háromállomásos napló.
+- A kísérőszöveg személyesebb, önironikusabb hangú, de jelzi, hogy egy teszt nem bizonyít pontosságot, és a VibeCheck nem hazugságvizsgáló.
+- A többi projektoldal és asset változatlanul a V26-ból származik.
