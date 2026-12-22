@@ -1,0 +1,7 @@
+V26 – PERSONAL VOICE UPDATE
+- Reworked the three-language story, tagline and summary for all eight project pages.
+- Added three VibeCheck-HU journal milestones, including the Polish-language test with Hungarian analysis.
+- Replaced generic development-journal placeholder copy with a more personal, honest workshop tone.
+- Reworked the home-page hero, project introduction, Lab introduction and About positioning in HU/PL/EN.
+- Preserved existing project galleries, media, assets, approved V4 Bridge and HangHíd Pro journal entries, and all existing project functionality.
+- project.js cache reference updated to v18.

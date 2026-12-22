@@ -49,13 +49,5 @@
 @media(max-width:720px){.music-video-grid{grid-template-columns:1fr;gap:18px}.music-video-inspiration{grid-template-columns:1fr}.music-video-meta{padding:17px}}
 
 
-/* V24 — MemeTranslator before/after gallery: responsive image sizing */
-.meme-comparison{margin-top:26px}
-.meme-comparison-head{display:flex;justify-content:space-between;gap:16px;margin:0 0 12px;color:#62d9d4;font:600 10px/1.4 'DM Mono',monospace;letter-spacing:.12em}
-.meme-comparison-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;align-items:start}
-.meme-compare-card{min-width:0;margin:0;overflow:hidden;border:1px solid rgba(75,220,220,.2);border-radius:14px;background:rgba(7,24,39,.72)}
-.meme-compare-card img{display:block;width:100%;height:auto;max-height:520px;object-fit:contain;object-position:center;background:#050d16}
-.meme-compare-card figcaption{display:flex;flex-direction:column;gap:5px;padding:13px 15px 16px;color:#9aadb8;font-size:12px;line-height:1.55}
-.meme-compare-card figcaption b{color:#d9e8ef;font-size:13px}
-.evidence .evidence-disclaimer{margin-top:20px}
-@media(max-width:720px){.meme-comparison-grid{grid-template-columns:1fr;gap:16px}.meme-compare-card img{max-height:440px}.meme-comparison-head{font-size:9px}}
+/* V24 — MemeTranslator before/after development record */
+.meme-comparison{margin-top:28px}.meme-comparison-head{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:12px;color:#5edbd4;font:600 10px 'DM Mono',monospace;letter-spacing:.13em}.meme-comparison-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.meme-compare-card{margin:0;min-width:0;overflow:hidden;border:1px solid rgba(120,190,210,.2);border-radius:13px;background:rgba(9,20,33,.8)}.meme-compare-card img{display:block;width:100%;height:auto;max-height:620px;object-fit:contain;background:#050a10}.meme-compare-card figcaption{display:flex;flex-direction:column;gap:6px;padding:13px 15px 16px}.meme-compare-card figcaption b{font-size:13px;color:#d9e8ef}.meme-compare-card figcaption span{font-size:12px;line-height:1.55;color:#91a7b3}.meme-comparison .evidence-disclaimer{margin-top:20px}@media(max-width:680px){.meme-comparison-grid{grid-template-columns:1fr}.meme-comparison-head{gap:8px;font-size:9px}.meme-compare-card img{max-height:none}}

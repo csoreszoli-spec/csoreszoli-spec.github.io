@@ -1,0 +1,4 @@
+V26 DEPLOYMENT
+Upload the complete contents of the csorike_v20_work folder to the root of the GitHub Pages repository, replacing existing files.
+Do not upload the enclosing csorike_v20_work folder itself.
+This is a full-site update. Keep the existing folder structure and CNAME file.
