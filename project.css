@@ -34,3 +34,16 @@
 .subtitler-shot figcaption{padding:12px 14px;color:#d9e8ef;font-size:13px;line-height:1.5;}
 .subtitler-note{margin-top:20px;padding:15px 18px;border-left:2px solid #42d7d0;background:rgba(40,150,160,.08);color:var(--muted,#a9b9c9);line-height:1.65;font-size:13px;}
 @media(max-width:680px){.subtitler-gallery{grid-template-columns:1fr;}.video-demo{padding:15px;}.subtitler-shot img{max-height:none;}}
+
+/* V22 — AI Music Video Studio showcase */
+.music-video-section .project-copy{max-width:760px;margin-bottom:28px}
+.music-video-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin:26px 0}
+.music-video-card{min-width:0;overflow:hidden;border:1px solid rgba(120,190,210,.2);border-radius:18px;background:rgba(13,25,39,.72);box-shadow:0 12px 34px rgba(0,0,0,.16)}
+.music-video-frame{position:relative;width:100%;aspect-ratio:16/9;background:#03070d}
+.music-video-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.music-video-meta{padding:20px 21px 22px}
+.music-video-meta h3{margin:10px 0 9px;font-size:clamp(1.05rem,2vw,1.3rem)}
+.music-video-meta p{margin:0;color:var(--muted,#a9b8c8);line-height:1.7}
+.music-video-inspiration{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(250px,.85fr);align-items:center;margin-top:24px}
+.music-video-inspiration .music-video-meta{padding:clamp(20px,4vw,36px)}
+@media(max-width:720px){.music-video-grid{grid-template-columns:1fr;gap:18px}.music-video-inspiration{grid-template-columns:1fr}.music-video-meta{padding:17px}}

@@ -1,0 +1,10 @@
+csorike website — V22
+
+- Added a three-language AI Music Video Studio video showcase.
+- Added the first programme-made video: “Graj, Przemku”.
+- Added the improved second programme-made video: “Októberi szél”.
+- Kept the earlier Filmora-made video in a separate “Original Inspiration” section.
+- Videos are embedded from YouTube using youtube-nocookie.com and lazy loading; no large MP4 files were added to the repository.
+- Updated canonical and social URLs to https://csorike.eu.
+- Added the GitHub Pages CNAME file for csorike.eu.
+- Preserved the existing V21 project pages, galleries, assets and navigation.
