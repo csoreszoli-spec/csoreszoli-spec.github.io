@@ -1,0 +1,7 @@
+Cloudflare Web Analytics patch for csorike.eu
+
+This patch updates only the HTML files. The Cloudflare Web Analytics snippet is inserted immediately before </body> on each page.
+
+Deployment: extract this ZIP into the ROOT of the GitHub Pages repository (csoreszoli-spec.github.io), preserving folders, and allow files to overwrite the existing ones. Do not upload the enclosing ZIP folder. No DNS changes are required.
+
+The patch contains only the 13 HTML files from the V27 site package plus this README.
