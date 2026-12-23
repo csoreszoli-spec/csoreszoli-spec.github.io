@@ -3,3 +3,11 @@
 /* Projects refresh: distinguish the unfinished free interpreter prototype. */
 .project-card.free-project{border-color:#b4a1db33;background:linear-gradient(145deg,#17182a,#0b141f)}
 .project-card.free-project:hover{border-color:#b4a1db88}
+
+/* V4 Research map — Natural Earth country geometry and restrained network overlay */
+.region-map .neighbor-boundary{fill:none;stroke:#668796;stroke-width:.8;stroke-opacity:.34;stroke-dasharray:2 3;vector-effect:non-scaling-stroke}
+.region-map .v4-country{stroke:#42ddd4;stroke-width:1.55;stroke-linejoin:round;stroke-linecap:round;vector-effect:non-scaling-stroke}
+.region-map .v4-pl{fill:#4c8198;fill-opacity:.24}.region-map .v4-cz{fill:#3f9eae;fill-opacity:.24}.region-map .v4-sk{fill:#2d9f9a;fill-opacity:.27}.region-map .v4-hu{fill:#2d8d77;fill-opacity:.28}
+.region-map .network-link{fill:none;stroke:#50eee3;stroke-width:1;stroke-opacity:.78;stroke-dasharray:3 4;vector-effect:non-scaling-stroke}
+.region-map .capital-halo{fill:#45e8df;fill-opacity:.18;stroke:#62fff3;stroke-width:.7}.region-map .capital-dot{fill:#d7fffb;stroke:#35e4d9;stroke-width:1}
+.region-map .capital-label{fill:#8dece5;font:6px 'DM Mono',monospace;letter-spacing:.5px}.region-map .country-label{fill:#e2ffff;font:700 10px 'DM Mono',monospace;letter-spacing:1.2px;paint-order:stroke;stroke:#081722;stroke-width:2px;stroke-linejoin:round}
