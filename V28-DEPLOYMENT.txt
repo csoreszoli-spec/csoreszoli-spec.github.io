@@ -1,0 +1,3 @@
+V28 – VibeCheck-HU development journal and evidence update
+
+The VibeCheck-HU project page now includes the 23 December 2026 development-journal entry in Hungarian, Polish and English, plus four cropped evidence screenshots from the latest test material. The phone status/browser header area has been cropped from the screenshots. Existing site assets and pages are retained.
