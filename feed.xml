@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>csorike — Fejlesztési naplók</title>
+    <link>https://csorike.eu/</link>
+    <description>Értesítések a csorike.eu projektjeinek fejlesztési naplóiban megjelenő új bejegyzésekről.</description>
+    <language>hu</language>
+    <lastBuildDate>Wed, 23 Dec 2026 14:39:00 +0100</lastBuildDate>
+    <atom:link href="https://csorike.eu/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Újrakezdtem. A VibeCheck közben megint kinőtte az eredeti ötletet</title>
+      <link>https://csorike.eu/projects/vibecheck-hu/</link>
+      <guid isPermaLink="true">https://csorike.eu/projects/vibecheck-hu/#field-test-004-2026-12-23</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0100</pubDate>
+      <description>A VibeCheck 1.7.x fejlesztési ágának újabb próbája: egy parlamenti bizottsági meghallgatás részletes elemzése, időbélyeges pontokkal, visszahallgatási javaslatokkal és a felvétel tartalmának külső háttérinformációktól való elkülönítésével. A bejegyzés a jelenlegi korlátokat és a következő fejlesztési irányokat is bemutatja.</description>
+      <category>VibeCheck-HU</category>
+    </item>
+  </channel>
+</rss>

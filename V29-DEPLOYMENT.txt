@@ -1,0 +1,23 @@
+V29 – RSS for development journals + Cloudflare Web Analytics
+
+Base: the supplied V28 archive. Existing pages, project content, gallery assets, captions and ordering are retained.
+
+RSS:
+- Adds /feed.xml at the repository root.
+- The feed currently starts with the dated VibeCheck-HU journal entry from 23 December 2026.
+- The feed is intentionally limited to new/updated development-journal entries, not general site news.
+- Whenever any project journal is expanded, add one new RSS item with the entry date, title, short summary and the relevant project-journal URL as part of that same update.
+- Adds RSS auto-discovery metadata to all 13 HTML files and a visible RSS link to every page with a footer.
+
+Analytics:
+- Restores the user-provided Cloudflare Web Analytics beacon on all 13 HTML files, exactly once per file, using the supplied token.
+
+No VibeCheck gallery images, captions, journal text or gallery order were changed in this RSS/analytics patch.
+
+
+VibeCheck gallery correction (integrated into this same V29 package):
+- The approved 07 overview image is unchanged.
+- The browser chrome is cropped from 08 (questions) and 09 (background/sources).
+- The long 10 report is split into two separate image files and displayed side by side in one gallery card; the full-size link opens the paired composition.
+- The approved gallery order and captions are retained. The previously removed V4 Bridge introductory text is not present on the VibeCheck page.
+- No other project content or working site features were intentionally changed.
