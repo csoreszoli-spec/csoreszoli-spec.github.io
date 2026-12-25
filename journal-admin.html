@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="hu">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="theme-color" content="#080e17">
+  <title>Fejlesztési napló – szerkesztő | csorike</title>
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="stylesheet" href="styles.css?v=15">
+  <link rel="stylesheet" href="journal-admin.css?v=2">
+  <link rel="stylesheet" href="a11y.css">
+<script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1bd8e3344d5b414384cbcbf011b48b8b"}'></script>
+</head>
+<body>
+  <a class="a11y-skip-link" href="#main-content">Ugrás a fő tartalomra</a>
+  <header class="topbar">
+    <a class="brand" href="index.html"><img class="brand-mark" src="favicon-512.png" alt="Csőrike kabala"><span>csorike<small>PERSONAL DIGITAL WORKSHOP</small></span></a>
+    <nav aria-label="Szerkesztő navigáció"><a href="index.html">Vissza a weboldalra</a></nav>
+  </header>
+  <main id="main-content" class="journal-admin" tabindex="-1">
+    <p class="eyebrow">BELSŐ ESZKÖZ / FEJLESZTÉSI NAPLÓ</p>
+    <h1>Új naplóbejegyzés</h1>
+    <p class="admin-lead">Itt előkészítheted a bejegyzést, majd letöltheted az adatfájlt. Ez az első, statikus szerkesztőverzió: nem publikál automatikusan, és nem kér GitHub-hozzáférést.</p>
+    <div class="admin-notice" role="note"><strong>Fontos:</strong> a mentés jelenleg a böngészőben történik, a JSON letöltése pedig biztonsági másolatot ad. A közvetlen GitHub-publikálást később, szerveroldali vagy GitHub Actions-alapú, biztonságos hitelesítéssel kötjük be. Titkos tokent ide soha ne írj be.</div>
+    <form id="journalForm">
+      <div class="form-grid">
+        <label>Projekt<select id="project" required>
+          <option value="vibecheck-hu">VibeCheck-HU</option><option value="v4-bridge">V4 Bridge</option><option value="hanghid-pro">HangHíd Pro</option><option value="hanghid-free">HangHíd</option><option value="memetranslator">MemeTranslator</option><option value="ai-video-subtitler">AI Video Subtitler</option><option value="ai-music-video-studio">AI Music Video Studio</option><option value="global-ai-trend-analyzer">Global AI Trend Analyzer</option>
+        </select></label>
+        <label>Dátum<input id="date" type="date" required></label>
+        <label>Bejegyzés típusa<select id="kind"><option value="DEVELOPMENT">Fejlesztés</option><option value="FIELD TEST">Teszteredmény</option><option value="FIX">Hibajavítás</option><option value="RESEARCH">Kutatás</option><option value="MILESTONE">Mérföldkő</option></select></label>
+        <label>Verzió / azonosító <input id="version" type="text" placeholder="pl. 1.8.0 – opcionális"></label>
+      </div>
+      <p class="admin-language-help">A bejegyzés mindhárom nyelvi változatát itt készítheted el. A cím, összefoglaló és részletes beszámoló mindhárom nyelven kötelező. A fordításokat publikálás előtt ellenőrizd.</p>
+      <fieldset class="journal-language-fields"><legend>Magyar</legend>
+        <label>Cím<input id="title-hu" maxlength="180" required></label>
+        <label>Összefoglaló<textarea id="summary-hu" rows="3" maxlength="500" required></textarea></label>
+        <label>Részletes beszámoló<textarea id="body-hu" rows="8" required></textarea></label>
+        <label>Tesztelés és eredmény<textarea id="testing-hu" rows="3"></textarea></label>
+        <label>Következő lépés<textarea id="next-hu" rows="2"></textarea></label>
+      </fieldset>
+      <fieldset class="journal-language-fields"><legend>Polski</legend>
+        <label>Tytuł<input id="title-pl" maxlength="180" required></label>
+        <label>Podsumowanie<textarea id="summary-pl" rows="3" maxlength="500" required></textarea></label>
+        <label>Szczegółowy opis<textarea id="body-pl" rows="8" required></textarea></label>
+        <label>Testy i wyniki<textarea id="testing-pl" rows="3"></textarea></label>
+        <label>Następny krok<textarea id="next-pl" rows="2"></textarea></label>
+      </fieldset>
+      <fieldset class="journal-language-fields"><legend>English</legend>
+        <label>Title<input id="title-en" maxlength="180" required></label>
+        <label>Summary<textarea id="summary-en" rows="3" maxlength="500" required></textarea></label>
+        <label>Detailed description<textarea id="body-en" rows="8" required></textarea></label>
+        <label>Testing and results<textarea id="testing-en" rows="3"></textarea></label>
+        <label>Next step<textarea id="next-en" rows="2"></textarea></label>
+      </fieldset>
+      <label>Képek és mellékletek URL-jei <textarea id="media" rows="3" placeholder="Egy URL soronként. A fájlokat külön kell feltölteni a repóba."></textarea></label>
+      <div class="admin-actions"><button class="button primary" type="submit">Bejegyzés hozzáadása a piszkozathoz</button><button class="button" id="download" type="button">JSON letöltése</button><button class="button" id="clear" type="button">Piszkozat törlése</button></div>
+    </form>
+    <section class="draft-section" aria-labelledby="draftTitle"><h2 id="draftTitle">Helyi piszkozatok</h2><p id="draftStatus" role="status" aria-live="polite">Még nincs hozzáadott bejegyzés.</p><ol id="draftList"></ol></section>
+    <p class="admin-footnote">A böngésző helyi tárhelye nem helyettesíti a GitHub-mentést. A letöltött JSON-t ellenőrzés után kell a fejlesztési ágba illeszteni.</p>
+  </main>
+  <script src="journal-admin.js?v=2" defer></script>
+  <script src="a11y.js" defer></script>
+</body>
+</html>

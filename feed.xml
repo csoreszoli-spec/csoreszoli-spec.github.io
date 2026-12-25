@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<rss xmlns:ns0="http://www.w3.org/2005/Atom" version="2.0">
   <channel>
     <title>csorike — Fejlesztési naplók</title>
     <link>https://csorike.eu/</link>
     <description>Értesítések a csorike.eu projektjeinek fejlesztési naplóiban megjelenő új bejegyzésekről.</description>
     <language>hu</language>
     <lastBuildDate>Wed, 23 Dec 2026 14:39:00 +0100</lastBuildDate>
-    <atom:link href="https://csorike.eu/feed.xml" rel="self" type="application/rss+xml" />
+    <ns0:link href="https://csorike.eu/feed.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Újrakezdtem. A VibeCheck közben megint kinőtte az eredeti ötletet</title>
       <link>https://csorike.eu/projects/vibecheck-hu/</link>
@@ -14,6 +14,38 @@
       <pubDate>Wed, 23 Dec 2026 00:00:00 +0100</pubDate>
       <description>A VibeCheck 1.7.x fejlesztési ágának újabb próbája: egy parlamenti bizottsági meghallgatás részletes elemzése, időbélyeges pontokkal, visszahallgatási javaslatokkal és a felvétel tartalmának külső háttérinformációktól való elkülönítésével. A bejegyzés a jelenlegi korlátokat és a következő fejlesztési irányokat is bemutatja.</description>
       <category>VibeCheck-HU</category>
+    </item>
+      <item>
+      <title>Három kolléga, néhány rossz szokás és egy alapos fejmosás</title>
+      <link>https://csorike.eu/projects/ai-music-video-studio/#ai-music-video-studio-2026-12-24-1798196294002</link>
+      <guid isPermaLink="true">https://csorike.eu/projects/ai-music-video-studio/#ai-music-video-studio-2026-12-24-1798196294002</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0100</pubDate>
+      <description>HU: Képzeld el úgy, hogy a programban három kolléga dolgozik: egy feliratozó, egy klipválogató és egy vágó. Mindhármuknak volt néhány rossz szokása. Úgyhogy ideje volt egy kis munkahelyi továbbképzésnek! 😄 | PL: Wyobraź sobie, że w programie pracuje trzech współpracowników: osoba odpowiedzialna za napisy, selekcjoner klipów i montażysta. Każdy miał kilka złych nawyków. Czas na małe szkolenie! 😄 | EN: Imagine three colleagues working in the programme: a subtitle specialist, a clip selector and an editor. Each had a few bad habits. Time for some on-the-job training! 😄</description>
+      <category>AI Music Video Studio</category>
+    </item>
+      <item>
+      <title>A nagy költözés (32.0–32.7)</title>
+      <link>https://csorike.eu/projects/v4-bridge/#v4-bridge-2026-12-21-32-0-7</link>
+      <guid isPermaLink="true">https://csorike.eu/projects/v4-bridge/#v4-bridge-2026-12-21-32-0-7</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0100</pubDate>
+      <description>HU: Az 11 ezer soros app.py-ból 339 sor lett: a nagy költözés végén mindenki a helyére került, a felhasználó pedig semmit sem vett észre. | PL: Z potwora o długości 11 tysięcy linii app.py zostało 339: wielka przeprowadzka zakończyła się sukcesem, a użytkownik nawet jej nie zauważył. | EN: The 11,000-line app.py shrank to 339 lines: the big move was complete, and the user never noticed a thing.</description>
+      <category>V4 Bridge</category>
+    </item>
+      <item>
+      <title>A nagy hibavadászat (32.8–32.15)</title>
+      <link>https://csorike.eu/projects/v4-bridge/#v4-bridge-2026-12-22-32-8-15</link>
+      <guid isPermaLink="true">https://csorike.eu/projects/v4-bridge/#v4-bridge-2026-12-22-32-8-15</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0100</pubDate>
+      <description>HU: Egyetlen lengyel cikkből, öt-hat körben és négy nyelven lett Szłapka-saga, 120 új teszt és néhány kellemetlen önleleplezés. | PL: Jeden polski artykuł, pięć–sześć rund i cztery języki: tak powstała saga Szłapki, 120 nowych testów i kilka niezbyt przyjemnych momentów autorefleksji. | EN: One Polish article, five or six rounds and four languages: the Szłapka saga produced 120 new tests and a few uncomfortable moments of self-reflection.</description>
+      <category>V4 Bridge</category>
+    </item>
+      <item>
+      <title>Karácsonyi tűzszünet a Radarban – légiriasztás-figyelés</title>
+      <link>https://csorike.eu/projects/v4-bridge/#v4-bridge-2026-12-24-32-16</link>
+      <guid isPermaLink="true">https://csorike.eu/projects/v4-bridge/#v4-bridge-2026-12-24-32-16</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0100</pubDate>
+      <description>HU: Szenteste, a karácsonyi tűzszünet idején a Radar új légiriasztás-figyelési funkcióval bővült. Ironikus időzítés – vagy inkább előrelátás. Én az utóbbira szavazok. 🎄 | PL: W Wigilię, w czasie świątecznego rozejmu, Radar zyskał funkcję monitorowania alarmów lotniczych. Ironiczny moment – czy raczej przezorność? Ja wybieram tę drugą wersję. 🎄 | EN: On Christmas Eve, during the holiday ceasefire, Radar gained an air-raid alert monitoring feature. Ironic timing – or foresight? I’m voting for the latter. 🎄</description>
+      <category>V4 Bridge</category>
     </item>
   </channel>
 </rss>

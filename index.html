@@ -39,14 +39,15 @@
 <link rel="stylesheet" href="styles.css?v=15">
 <link rel="stylesheet" href="projects-teaser.css?v=1">
 <link rel="alternate" type="application/rss+xml" title="csorike — Fejlesztési naplók" href="feed.xml">
+<link rel="stylesheet" href="a11y.css">
 </head>
-<body>
+<body><a class="a11y-skip-link" href="#main-content">Ugrás a fő tartalomra</a>
 <div class="ambient"></div>
-<header class="topbar"><a class="brand" href="#home"><img class="brand-mark" src="favicon-512.png" alt="Csorike mascot"><span>csorike<small>PERSONAL DIGITAL WORKSHOP</small></span></a>
-<button class="menu-toggle" aria-label="Open menu">☰</button>
-<nav id="nav"><a href="#home" data-i="navHome">Home</a><a href="projects/index.html" data-i="navProjects">Projects</a><a href="research/" data-i="navResearch">Research</a><a href="#lab" data-i="navLab">Lab</a><a href="#about" data-i="navAbout">About</a><a href="#contact" data-i="navContact">Contact</a></nav>
+<header class="topbar"><a tabindex="0" class="brand" href="#home"><img class="brand-mark" src="favicon-512.png" alt="Csorike mascot"><span>csorike<small>PERSONAL DIGITAL WORKSHOP</small></span></a>
+<button class="menu-toggle" type="button" aria-label="Navigációs menü megnyitása" aria-expanded="false" aria-controls="nav">☰</button>
+<nav id="nav" aria-label="Fő navigáció"><a href="#home" data-i="navHome" tabindex="0">Home</a><a href="projects/index.html" data-i="navProjects" tabindex="0">Projects</a><a href="research/" data-i="navResearch" tabindex="0">Research</a><a href="#lab" data-i="navLab" tabindex="0">Lab</a><a href="#about" data-i="navAbout" tabindex="0">About</a><a href="#contact" data-i="navContact" tabindex="0">Contact</a></nav>
 <div class="langs"><button data-lang="hu" class="active">HU</button><button data-lang="pl">PL</button><button data-lang="en">EN</button></div></header>
-<main>
+<main id="main-content" tabindex="-1">
 <section class="hero" id="home"><div class="hero-copy"><div class="eyebrow"><i></i><span data-i="eyebrow">INDEPENDENT DIGITAL WORKSHOP</span></div>
 <h1 data-i="heroTitle">Egy probléma indította el.<br><em>Projekt lett belőle.</em></h1>
 <p class="lead" data-i="heroLead">OSINT, mesterséges intelligencia, digitális kommunikáció és kreatív technológia — valós problémákból születő saját eszközök.</p>
@@ -82,4 +83,5 @@
 <section class="section contact" id="contact"><div class="eyebrow">06 / GET IN TOUCH</div><h2 data-i="contactTitle">Ideas travel.<br><em>Let's connect.</em></h2><p data-i="contactText">Gondolatok, együttműködés, technológia vagy csak egy jó beszélgetés — az ajtó nyitva.</p><a class="button primary" href="https://x.com/csorike1520" target="_blank" rel="noreferrer">Connect on X ↗</a></section>
 </main><footer><a class="brand" href="#home"><img class="brand-mark" src="favicon-512.png" alt="Csorike mascot"><span>csorike<small>PERSONAL DIGITAL WORKSHOP</small></span></a><span>© 2026 csorike · <span data-i="footer">Built from curiosity.</span></span><a class="rss-link" href="feed.xml" title="RSS – Fejlesztési naplók">RSS ↗</a><a href="#home">BACK TO TOP ↑</a></footer>
 <script src="script.js?v=17"></script><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1bd8e3344d5b414384cbcbf011b48b8b"}'></script>
+<script src="a11y.js" defer></script>
 </body></html>

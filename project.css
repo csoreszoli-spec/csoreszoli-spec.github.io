@@ -63,3 +63,24 @@
 .vibecheck-gallery .evidence-card-pair .evidence-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;height:326px;padding:8px;background:#050b12;overflow:hidden}
 .vibecheck-gallery .evidence-card-pair .evidence-pair img{width:100%;height:100%;min-width:0;object-fit:contain;padding:0;background:#050b12}
 @media(max-width:520px){.vibecheck-gallery .evidence-card-pair .evidence-pair{height:360px}}
+
+
+/* Accessible project journal calendar */
+.journal-calendar{margin:24px 0 30px;padding:18px;border:1px solid rgba(100,190,220,.25);border-radius:14px;background:rgba(7,18,31,.58)}
+.journal-calendar-header{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;margin-bottom:16px}
+.journal-calendar-header h3{margin:0;font-size:1.05rem}
+.journal-calendar-controls{display:flex;align-items:center;gap:12px}
+.journal-month-button{min-width:42px;min-height:40px;border:1px solid rgba(100,210,220,.4);border-radius:8px;background:#12344b;color:#f2fbff;font:inherit;cursor:pointer}
+#journalMonthLabel{min-width:145px;text-align:center;font-weight:700;text-transform:capitalize}
+.journal-calendar-grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px}
+.journal-weekday{text-align:center;color:#8fdce6;font:600 .72rem 'DM Mono',monospace;padding:6px 0}
+.journal-calendar-day,.journal-calendar-empty{min-height:42px;display:grid;place-items:center}
+.journal-calendar-day{border:1px solid rgba(130,170,190,.12);border-radius:8px;color:#aabac7;background:rgba(255,255,255,.025)}
+button.journal-calendar-day{font:inherit;font-weight:700;color:#fff;background:#07556b;border:1px solid #50d5d0;cursor:pointer}
+button.journal-calendar-day:hover{background:#08758a}
+.journal-calendar-help{margin:12px 0 0;color:var(--muted,#a9b8c8);font-size:.85rem;line-height:1.6}
+.journal-entry-published{scroll-margin-top:100px}
+.journal-entry-published h4{margin:18px 0 8px;color:#8fdce6;font-size:.95rem}
+.journal-entry-published p{white-space:pre-wrap;line-height:1.75}
+.journal-entry-published:focus{outline:2px solid #50d5d0;outline-offset:6px}
+@media(max-width:520px){.journal-calendar{padding:12px}.journal-calendar-grid{gap:3px}.journal-calendar-day,.journal-calendar-empty{min-height:37px}.journal-calendar-header{align-items:flex-start}}
