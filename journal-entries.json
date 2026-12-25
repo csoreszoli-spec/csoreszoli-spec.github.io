@@ -3,6 +3,42 @@
   "description": "Központi fejlesztési napló-adattár. Új bejegyzéseknél a dátum ISO 8601 formátumú (YYYY-MM-DD). A korábbi, dátum nélküli bejegyzések eredeti formájukban maradnak a projektoldalakon.",
   "entries": [
     {
+      "id": "ai-music-video-studio-2026-12-25-v1-14",
+      "project": "ai-music-video-studio",
+      "date": "2026-12-25",
+      "kind": "DEVELOPMENT",
+      "version": "v1.14",
+      "title": "A főcím végre felöltözött",
+      "summary": "A főcím kilépett az örök fehér betű–fekete körvonal egyenruhából: 20 betűtípus, részletes stílusbeállítások, háttérsávok és előnézet érkezett.",
+      "body": "Eddig a főcím egyetlen ruhában járt: fehér betű, fekete körvonal, középre állítva. Esküvőre, temetésre, karácsonyra, mindenhová ugyanabban. Mostantól van gardróbja.\n\n🎨 Újdonságok\n\n- 20 betűtípus az elegáns kézírástól a képregényes kiabálásig. Mindegyik tud magyarul, lengyelül és csehül, az „ő” helyén tehát nem egy kis négyzet néz vissza rád.\n- Állítható szinte minden: méret, szín, átlátszóság, körvonal, árnyék, hely, hossz és úszás. Aki szeret csúszkákat húzogatni, annak ez a karácsony.\n- Háttér a szöveg mögé: doboz vagy teljes szélességű sáv, hogy a fehér betű a hóesésben is látszódjon.\n- Külön stílusú zárócím: ha a végére már más hangulatban vagyok.\n- Előnézet gomb: nem kell végigvárni egy renderelést, hogy kiderüljön, a neonzöld mégsem volt jó ötlet.\n\n🔧 Javítások\n\n- A feliratozó koffeint kapott. Hajlamos volt átaludni a dal elejét, aztán egyetlen félrehallott szóra magabiztosan rossz helyre tenni az első sort. Most többször is visszahallgatja, amit kihagyott, és összeveti a dalszöveggel.\n- A klipválogató megtanulta, mi az a tél. A karácsonyi dalba korábban becsúszott egy zöldellő nyári hegyoldal, egy vidám iskolai folyosó és egy rajzfilmes vacsora, Jézussal az asztalnál. Az utóbbi tematikailag védhető, de akkor is kivettem.\n- Nincs több álló videó két vastag fekete csík között. Ez egy videóklip, nem kulcslyuk.\n\nJó hülyének lenni!? 🤣\n\nNa, most 20 betűtípus közül választhatok, ezért a főcím beállítása mostantól tovább tart, mint a dal megírása. 🤣",
+      "testing": "A főcím testreszabásához 20, magyar, lengyel és cseh karaktereket támogató betűtípus, részletes megjelenési beállítások, háttérdoboz és teljes szélességű sáv, külön zárócím-stílus, valamint renderelés nélküli előnézet készült. Javult a dalszöveghez igazított feliratfelismerés, a szezonális klipválogatás és az álló videók képarány-kezelése.",
+      "next": "A következő fejlesztések a személyre szabható feliratok és a videónkénti beállítások továbbfejlesztése. A főcím gardróbja már megvan; most már csak ki kell választani, mit vegyen fel. :D",
+      "media": [],
+      "i18n": {
+        "hu": {
+          "title": "A főcím végre felöltözött",
+          "summary": "A főcím kilépett az örök fehér betű–fekete körvonal egyenruhából: 20 betűtípus, részletes stílusbeállítások, háttérsávok és előnézet érkezett.",
+          "body": "Eddig a főcím egyetlen ruhában járt: fehér betű, fekete körvonal, középre állítva. Esküvőre, temetésre, karácsonyra, mindenhová ugyanabban. Mostantól van gardróbja.\n\n🎨 Újdonságok\n\n- 20 betűtípus az elegáns kézírástól a képregényes kiabálásig. Mindegyik tud magyarul, lengyelül és csehül, az „ő” helyén tehát nem egy kis négyzet néz vissza rád.\n- Állítható szinte minden: méret, szín, átlátszóság, körvonal, árnyék, hely, hossz és úszás. Aki szeret csúszkákat húzogatni, annak ez a karácsony.\n- Háttér a szöveg mögé: doboz vagy teljes szélességű sáv, hogy a fehér betű a hóesésben is látszódjon.\n- Külön stílusú zárócím: ha a végére már más hangulatban vagyok.\n- Előnézet gomb: nem kell végigvárni egy renderelést, hogy kiderüljön, a neonzöld mégsem volt jó ötlet.\n\n🔧 Javítások\n\n- A feliratozó koffeint kapott. Hajlamos volt átaludni a dal elejét, aztán egyetlen félrehallott szóra magabiztosan rossz helyre tenni az első sort. Most többször is visszahallgatja, amit kihagyott, és összeveti a dalszöveggel.\n- A klipválogató megtanulta, mi az a tél. A karácsonyi dalba korábban becsúszott egy zöldellő nyári hegyoldal, egy vidám iskolai folyosó és egy rajzfilmes vacsora, Jézussal az asztalnál. Az utóbbi tematikailag védhető, de akkor is kivettem.\n- Nincs több álló videó két vastag fekete csík között. Ez egy videóklip, nem kulcslyuk.\n\nJó hülyének lenni!? 🤣\n\nNa, most 20 betűtípus közül választhatok, ezért a főcím beállítása mostantól tovább tart, mint a dal megírása. 🤣",
+          "testing": "A főcím testreszabásához 20, magyar, lengyel és cseh karaktereket támogató betűtípus, részletes megjelenési beállítások, háttérdoboz és teljes szélességű sáv, külön zárócím-stílus, valamint renderelés nélküli előnézet készült. Javult a dalszöveghez igazított feliratfelismerés, a szezonális klipválogatás és az álló videók képarány-kezelése.",
+          "next": "A következő fejlesztések a személyre szabható feliratok és a videónkénti beállítások továbbfejlesztése. A főcím gardróbja már megvan; most már csak ki kell választani, mit vegyen fel. :D"
+        },
+        "pl": {
+          "title": "Tytuł wreszcie dostał garderobę",
+          "summary": "Tytuł przestał nosić w kółko ten sam zestaw: białe litery z czarnym obrysem. W wersji 1.14 doszło 20 krojów pisma, rozbudowane ustawienia stylu, tła i podgląd bez renderowania.",
+          "body": "Do tej pory tytuł chodził zawsze w tym samym ubraniu: białe litery, czarny obrys, wszystko wyśrodkowane. Na wesele, pogrzeb i Boże Narodzenie — zawsze ten sam zestaw. Teraz wreszcie ma własną garderobę.\n\n🎨 Nowości\n\n- 20 krojów pisma: od eleganckiego pisma odręcznego po komiksowy krzyk. Wszystkie obsługują język węgierski, polski i czeski, więc zamiast „ő” nie pojawi się mały kwadracik.\n- Można regulować niemal wszystko: rozmiar, kolor, przezroczystość, obrys, cień, położenie, długość wyświetlania i przesuwanie. Dla miłośników przeciągania suwaków — prawdziwe święta.\n- Tło pod tekstem: ramka albo pas na całą szerokość, żeby białe litery były widoczne nawet podczas śnieżycy.\n- Osobny styl napisów końcowych — na wypadek, gdy pod koniec mam już inny nastrój.\n- Przycisk podglądu: nie trzeba czekać na cały rendering, żeby odkryć, że neonowa zieleń jednak nie była najlepszym pomysłem.\n\n🔧 Poprawki\n\n- Moduł napisów dostał kofeinę. Wcześniej potrafił przespać początek piosenki, a potem z pełnym przekonaniem umieścić pierwszy wers w złym miejscu na podstawie jednego źle usłyszanego słowa. Teraz kilka razy odsłuchuje pominięty fragment i porównuje go z tekstem piosenki.\n- Selektor klipów nauczył się, czym jest zima. Do świątecznej piosenki trafiało wcześniej zielone letnie zbocze, wesoły szkolny korytarz i kreskówkowa kolacja z Jezusem przy stole. Tematycznie da się to obronić, ale i tak to usunąłem.\n- Koniec z pionowym filmem wciśniętym między dwa grube czarne pasy. To teledysk, nie dziurka od klucza.\n\nCzy fajnie być wariatem!? 🤣\n\nTeraz mam do wyboru 20 krojów pisma, więc ustawianie tytułu zajmuje mi więcej czasu niż napisanie piosenki. 🤣",
+          "testing": "Dodano 20 krojów pisma obsługujących węgierskie, polskie i czeskie znaki, rozbudowane ustawienia wyglądu tytułu, tło w formie ramki lub pełnego pasa, osobny styl napisów końcowych oraz podgląd bez renderowania. Poprawiono dopasowanie napisów do tekstu piosenki, dobór zimowych klipów i obsługę proporcji pionowego wideo.",
+          "next": "Kolejne prace obejmą personalizację napisów i ustawienia dostosowane do konkretnego filmu. Garderoba tytułu już jest — teraz trzeba tylko zdecydować, co ma na siebie włożyć. :D"
+        },
+        "en": {
+          "title": "The title finally got dressed",
+          "summary": "The title is no longer stuck in the same outfit: white text, black outline, centred. Version 1.14 adds 20 fonts, detailed styling controls, background panels and a preview without rendering.",
+          "body": "Until now, the title had only one outfit: white letters, a black outline, centred. Weddings, funerals, Christmas — same outfit for every occasion. Now it finally has a wardrobe.\n\n🎨 What’s new\n\n- 20 fonts, from elegant handwriting to full-on comic-book shouting. Every one supports Hungarian, Polish and Czech, so the letter “ő” won’t turn into a tiny square.\n- Almost everything is adjustable: size, colour, opacity, outline, shadow, position, duration and movement. If you love fiddling with sliders, this is Christmas.\n- Backgrounds behind the text: a box or a full-width band, so white lettering stays visible even in a snowstorm.\n- A separate style for the closing title, in case I’m in a different mood by the end.\n- A preview button: no need to wait for a full render just to discover that neon green was, perhaps, not the best idea.\n\n🔧 Fixes\n\n- The subtitle engine has had a caffeine boost. It used to sleep through the beginning of a song, then confidently place the first line in the wrong spot after mishearing a single word. Now it listens to missed sections several times and checks them against the lyrics.\n- The clip selector has learned what winter is. A Christmas song once featured a lush green summer hillside, a cheerful school corridor and a cartoon dinner with Jesus at the table. The last one was thematically defensible, but I removed it anyway.\n- No more portrait video trapped between two thick black bars. This is a music video, not a keyhole.\n\nIsn’t it fun being a bit ridiculous!? 🤣\n\nNow I can choose from 20 fonts, which means setting the title takes longer than writing the song. 🤣",
+          "testing": "Added 20 fonts with Hungarian, Polish and Czech character support, detailed title styling controls, boxed or full-width backgrounds, a separate closing-title style and a preview that requires no render. Improved lyric-aware subtitle timing, seasonal clip selection and portrait-video aspect-ratio handling.",
+          "next": "Next up: more personalised subtitles and settings tailored to each video. The title has its wardrobe — now I just need to decide what it should wear. :D"
+        }
+      }
+    },
+    {
       "id": "ai-music-video-studio-2026-12-25-v1-12",
       "project": "ai-music-video-studio",
       "date": "2026-12-25",
@@ -39,42 +75,6 @@
       }
     },
     {
-      "id": "v4-bridge-2026-12-24-32-16",
-      "project": "v4-bridge",
-      "date": "2026-12-24",
-      "kind": "DEVELOPMENT",
-      "version": "32.16",
-      "title": "Karácsonyi tűzszünet a Radarban – légiriasztás-figyelés",
-      "summary": "Szenteste, a karácsonyi tűzszünet idején a Radar új légiriasztás-figyelési funkcióval bővült. Ironikus időzítés – vagy inkább előrelátás. Én az utóbbira szavazok. 🎄",
-      "body": "32.16 – A Radarba bekerült a légiriasztás-figyelés. A fejlesztés célja, hogy a rendszer a Radar felületén a légiriadókhoz kapcsolódó információkat is figyelni tudja.\n\nEz a karácsonyi tűzszünet idején került be. Lehetne azt mondani, hogy ironikus az időzítés, de én inkább előrelátásnak nevezném. 🎄",
-      "testing": "A funkció a 32.16-os verzió részeként került be. Ez a bejegyzés a fejlesztés tényét rögzíti; a részletes működési és forrásellenőrzési tesztek eredményét külön kell dokumentálni, ha rendelkezésre állnak.",
-      "next": "A légiriasztás-figyelés működésének és adatforrásainak további ellenőrzése, valamint a Radar többi funkciójával való együttműködés tesztelése.",
-      "media": [],
-      "i18n": {
-        "hu": {
-          "title": "Karácsonyi tűzszünet a Radarban – légiriasztás-figyelés",
-          "summary": "Szenteste, a karácsonyi tűzszünet idején a Radar új légiriasztás-figyelési funkcióval bővült. Ironikus időzítés – vagy inkább előrelátás. Én az utóbbira szavazok. 🎄",
-          "body": "32.16 – A Radarba bekerült a légiriasztás-figyelés. A fejlesztés célja, hogy a rendszer a Radar felületén a légiriadókhoz kapcsolódó információkat is figyelni tudja.\n\nEz a karácsonyi tűzszünet idején került be. Lehetne azt mondani, hogy ironikus az időzítés, de én inkább előrelátásnak nevezném. 🎄",
-          "testing": "A funkció a 32.16-os verzió részeként került be. Ez a bejegyzés a fejlesztés tényét rögzíti; a részletes működési és forrásellenőrzési tesztek eredményét külön kell dokumentálni, ha rendelkezésre állnak.",
-          "next": "A légiriasztás-figyelés működésének és adatforrásainak további ellenőrzése, valamint a Radar többi funkciójával való együttműködés tesztelése."
-        },
-        "pl": {
-          "title": "Świąteczny rozejm w Radarze – monitorowanie alarmów lotniczych",
-          "summary": "W Wigilię, w czasie świątecznego rozejmu, Radar zyskał funkcję monitorowania alarmów lotniczych. Ironiczny moment – czy raczej przezorność? Ja wybieram tę drugą wersję. 🎄",
-          "body": "32.16 – Do Radaru dodano monitorowanie alarmów lotniczych. Celem tej funkcji jest umożliwienie śledzenia w interfejsie Radar informacji związanych z alarmami lotniczymi.\n\nFunkcja trafiła do programu w czasie świątecznego rozejmu. Można by powiedzieć, że to ironiczny moment, ale ja wolę nazwać to przezornością. 🎄",
-          "testing": "Funkcja została dodana w wersji 32.16. Ten wpis dokumentuje sam fakt jej wdrożenia; szczegółowe wyniki testów działania i źródeł danych należy opisać osobno, jeśli będą dostępne.",
-          "next": "Dalsza weryfikacja działania monitorowania alarmów lotniczych i źródeł danych oraz testy współpracy z pozostałymi funkcjami Radaru."
-        },
-        "en": {
-          "title": "A Christmas truce in Radar – air-raid alert monitoring",
-          "summary": "On Christmas Eve, during the holiday ceasefire, Radar gained an air-raid alert monitoring feature. Ironic timing – or foresight? I’m voting for the latter. 🎄",
-          "body": "32.16 – Air-raid alert monitoring was added to Radar. The purpose of the feature is to let the Radar interface monitor information related to air-raid alerts.\n\nIt was added during the Christmas truce. You could call the timing ironic, but I prefer to call it foresight. 🎄",
-          "testing": "The feature was added as part of version 32.16. This entry records the implementation; detailed operational and data-source test results should be documented separately if they become available.",
-          "next": "Continue checking the air-raid alert monitoring behaviour and its data sources, and test how it works alongside the other Radar features."
-        }
-      }
-    },
-    {
       "id": "ai-music-video-studio-2026-12-24-1798196294002",
       "project": "ai-music-video-studio",
       "date": "2026-12-24",
@@ -107,6 +107,42 @@
           "body": "🎤 The subtitle specialist – who sometimes fell asleep on the job\n\nThey missed the start of the song. The first verse went unheard, so subtitles could be delayed by as much as 12 seconds. Now, when singing is detected but no lyrics are found, the programme rewinds and listens to that section again.\n\nThey ended lines too early. The singer took a breath, and the system assumed the line was over. Some subtitles therefore appeared for just one second. Now it waits until the singer has actually finished the line.\n\nThey kept quiet when uncertain. Nothing showed up in the log. Now every processed line is logged, and uncertain results are clearly marked.\n\n🎞️ The clip selector – which sometimes didn't care what it picked\n\nIt used the first video it found, whatever it showed. That's how bacon ended up in a Christmas video. 🥓 Now it checks video tags and rejects clips that don't match the song's topic.\n\nWhen it found nothing suitable, it kept falling back to autumn and coffee videos. Now it continues searching within the song's own theme.\n\nIt ignored the country connected to the song. Now it also looks for locations that fit: Polish places for a Polish song, Hungarian places for a Hungarian one.\n\nMy new topic detector made mistakes too: it interpreted the Polish word “świat” (world) as Christmas and classified a Croatian song as Polish. Those issues have also been fixed.\n\n✂️ The editor – who froze the picture when the video ran out\n\nWhen a clip ended, the picture froze. Now it first chooses a longer clip or switches to another one. If neither is possible, it slows down the available footage instead.\n\nIt used to make every cut the same way. Now it mixes eight types of transitions and makes sure the same one isn't used twice in a row.\n\nIt was slow because it searched for the video's position again for every frame. Now it reads the video sequentially, making this step about eight times faster.",
           "testing": "The fixes target subtitle accuracy, matching footage to the song's topic, smoother editing and faster processing.\n\nThe three colleagues have been given a few new rules. Hopefully, there will be fewer surprises at work from now on.\n\nI still haven't forgotten the Christmas bacon. 😂",
           "next": "In the image tab, the “Finom csúsztatás” effect produces a simple fade. We left that for next time."
+        }
+      }
+    },
+    {
+      "id": "v4-bridge-2026-12-24-32-16",
+      "project": "v4-bridge",
+      "date": "2026-12-24",
+      "kind": "DEVELOPMENT",
+      "version": "32.16",
+      "title": "Karácsonyi tűzszünet a Radarban – légiriasztás-figyelés",
+      "summary": "Szenteste, a karácsonyi tűzszünet idején a Radar új légiriasztás-figyelési funkcióval bővült. Ironikus időzítés – vagy inkább előrelátás. Én az utóbbira szavazok. 🎄",
+      "body": "32.16 – A Radarba bekerült a légiriasztás-figyelés. A fejlesztés célja, hogy a rendszer a Radar felületén a légiriadókhoz kapcsolódó információkat is figyelni tudja.\n\nEz a karácsonyi tűzszünet idején került be. Lehetne azt mondani, hogy ironikus az időzítés, de én inkább előrelátásnak nevezném. 🎄",
+      "testing": "A funkció a 32.16-os verzió részeként került be. Ez a bejegyzés a fejlesztés tényét rögzíti; a részletes működési és forrásellenőrzési tesztek eredményét külön kell dokumentálni, ha rendelkezésre állnak.",
+      "next": "A légiriasztás-figyelés működésének és adatforrásainak további ellenőrzése, valamint a Radar többi funkciójával való együttműködés tesztelése.",
+      "media": [],
+      "i18n": {
+        "hu": {
+          "title": "Karácsonyi tűzszünet a Radarban – légiriasztás-figyelés",
+          "summary": "Szenteste, a karácsonyi tűzszünet idején a Radar új légiriasztás-figyelési funkcióval bővült. Ironikus időzítés – vagy inkább előrelátás. Én az utóbbira szavazok. 🎄",
+          "body": "32.16 – A Radarba bekerült a légiriasztás-figyelés. A fejlesztés célja, hogy a rendszer a Radar felületén a légiriadókhoz kapcsolódó információkat is figyelni tudja.\n\nEz a karácsonyi tűzszünet idején került be. Lehetne azt mondani, hogy ironikus az időzítés, de én inkább előrelátásnak nevezném. 🎄",
+          "testing": "A funkció a 32.16-os verzió részeként került be. Ez a bejegyzés a fejlesztés tényét rögzíti; a részletes működési és forrásellenőrzési tesztek eredményét külön kell dokumentálni, ha rendelkezésre állnak.",
+          "next": "A légiriasztás-figyelés működésének és adatforrásainak további ellenőrzése, valamint a Radar többi funkciójával való együttműködés tesztelése."
+        },
+        "pl": {
+          "title": "Świąteczny rozejm w Radarze – monitorowanie alarmów lotniczych",
+          "summary": "W Wigilię, w czasie świątecznego rozejmu, Radar zyskał funkcję monitorowania alarmów lotniczych. Ironiczny moment – czy raczej przezorność? Ja wybieram tę drugą wersję. 🎄",
+          "body": "32.16 – Do Radaru dodano monitorowanie alarmów lotniczych. Celem tej funkcji jest umożliwienie śledzenia w interfejsie Radar informacji związanych z alarmami lotniczymi.\n\nFunkcja trafiła do programu w czasie świątecznego rozejmu. Można by powiedzieć, że to ironiczny moment, ale ja wolę nazwać to przezornością. 🎄",
+          "testing": "Funkcja została dodana w wersji 32.16. Ten wpis dokumentuje sam fakt jej wdrożenia; szczegółowe wyniki testów działania i źródeł danych należy opisać osobno, jeśli będą dostępne.",
+          "next": "Dalsza weryfikacja działania monitorowania alarmów lotniczych i źródeł danych oraz testy współpracy z pozostałymi funkcjami Radaru."
+        },
+        "en": {
+          "title": "A Christmas truce in Radar – air-raid alert monitoring",
+          "summary": "On Christmas Eve, during the holiday ceasefire, Radar gained an air-raid alert monitoring feature. Ironic timing – or foresight? I’m voting for the latter. 🎄",
+          "body": "32.16 – Air-raid alert monitoring was added to Radar. The purpose of the feature is to let the Radar interface monitor information related to air-raid alerts.\n\nIt was added during the Christmas truce. You could call the timing ironic, but I prefer to call it foresight. 🎄",
+          "testing": "The feature was added as part of version 32.16. This entry records the implementation; detailed operational and data-source test results should be documented separately if they become available.",
+          "next": "Continue checking the air-raid alert monitoring behaviour and its data sources, and test how it works alongside the other Radar features."
         }
       }
     },
