@@ -3,6 +3,78 @@
   "description": "Központi fejlesztési napló-adattár. Új bejegyzéseknél a dátum ISO 8601 formátumú (YYYY-MM-DD). A korábbi, dátum nélküli bejegyzések eredeti formájukban maradnak a projektoldalakon.",
   "entries": [
     {
+      "id": "ai-music-video-studio-2026-12-25-v1-12",
+      "project": "ai-music-video-studio",
+      "date": "2026-12-25",
+      "kind": "DEVELOPMENT",
+      "version": "v1.12",
+      "title": "A program, ami végre tudja, mi az a refrén",
+      "summary": "Karácsonykor, bejgli helyett dalszerkezet-felismerés: a program mostantól érti a [Verse], [Chorus] és [Bridge] jelöléseket, és ezekhez igazítja a klipeket, a képeket és az átmeneteket.",
+      "body": "Karácsony van, a normális emberek ilyenkor bejglit esznek. Én vágóprogramot fejlesztettem.\n\nEddig a program úgy kezelte a dalt, mint én a használati utasítást: látta, hogy van benne valami szögletes zárójelben, aztán nagyvonalúan kidobta. Pedig a [Verse], a [Chorus] és a [Bridge] maga a dal térképe! Mostantól el is olvassa.\n\n🎬 Minden dalrész új klippel indul. A refrén nem egy álmos háztető közepén robban be többé.\n\n⚡ A refrén pörög, a versszak mesél. Rövidebb klipek és ütősebb átmenetek ott, ahol a dal is odacsap.\n\n🔎 Dalrészhez illő képek. Refrénhez nagy, ünnepi jelenetek, versszakhoz meghittebbek.\n\n🔁 Refrén-motívum. Egy pipa, és minden refrén ugyanazzal a klippel nyit, mint a nagyoknál.\n\n🌍 Több nyelven ért. Refrén, zwrotka, sloka: mindegy, felismeri.\n\nA „Finom csúsztatás” eddig annyira finom volt, hogy nem is csúszott. Most már csúszik.",
+      "testing": "A v1.12-es fejlesztésben a dalszerkezeti jelölések felismerése, a dalrészekhez igazított klipkezdés, a dinamikusabb refrénkezelés, a képi hangulat illesztése, az ismétlődő refrénmotívum és a többnyelvű szakaszfelismerés került be. A „Finom csúsztatás” működését is javítottam.",
+      "next": "A következő fejlesztés a feliratok személyre szabása. Jelenleg már van nyitó- és zárófelirat, de ezek még nem szabhatók testre videónként. Egyelőre átemelem a fordító-feliratozó programomból a beállításokat, aztán persze az egészet átírom. Mert miért is állnék meg egy működő megoldásnál? :D",
+      "media": [],
+      "i18n": {
+        "hu": {
+          "title": "A program, ami végre tudja, mi az a refrén",
+          "summary": "Karácsonykor, bejgli helyett dalszerkezet-felismerés: a program mostantól érti a [Verse], [Chorus] és [Bridge] jelöléseket, és ezekhez igazítja a klipeket, a képeket és az átmeneteket.",
+          "body": "Karácsony van, a normális emberek ilyenkor bejglit esznek. Én vágóprogramot fejlesztettem.\n\nEddig a program úgy kezelte a dalt, mint én a használati utasítást: látta, hogy van benne valami szögletes zárójelben, aztán nagyvonalúan kidobta. Pedig a [Verse], a [Chorus] és a [Bridge] maga a dal térképe! Mostantól el is olvassa.\n\n🎬 Minden dalrész új klippel indul. A refrén nem egy álmos háztető közepén robban be többé.\n\n⚡ A refrén pörög, a versszak mesél. Rövidebb klipek és ütősebb átmenetek ott, ahol a dal is odacsap.\n\n🔎 Dalrészhez illő képek. Refrénhez nagy, ünnepi jelenetek, versszakhoz meghittebbek.\n\n🔁 Refrén-motívum. Egy pipa, és minden refrén ugyanazzal a klippel nyit, mint a nagyoknál.\n\n🌍 Több nyelven ért. Refrén, zwrotka, sloka: mindegy, felismeri.\n\nA „Finom csúsztatás” eddig annyira finom volt, hogy nem is csúszott. Most már csúszik.",
+          "testing": "A v1.12-es fejlesztésben a dalszerkezeti jelölések felismerése, a dalrészekhez igazított klipkezdés, a dinamikusabb refrénkezelés, a képi hangulat illesztése, az ismétlődő refrénmotívum és a többnyelvű szakaszfelismerés került be. A „Finom csúsztatás” működését is javítottam.",
+          "next": "A következő fejlesztés a feliratok személyre szabása. Jelenleg már van nyitó- és zárófelirat, de ezek még nem szabhatók testre videónként. Egyelőre átemelem a fordító-feliratozó programomból a beállításokat, aztán persze az egészet átírom. Mert miért is állnék meg egy működő megoldásnál? :D"
+        },
+        "pl": {
+          "title": "Program, który wreszcie wie, czym jest refren",
+          "summary": "W Boże Narodzenie, zamiast jeść makowiec, rozwijałem montażystę wideo. Program wreszcie rozpoznaje strukturę utworu: [Verse], [Chorus] i [Bridge] — i dopasowuje do niej klipy, obrazy oraz przejścia.",
+          "body": "Jest Boże Narodzenie. Normalni ludzie jedzą makowiec. Ja rozwijałem program do montażu wideo.\n\nDo tej pory program traktował strukturę piosenki tak, jak ja instrukcję obsługi: zauważał coś w nawiasach kwadratowych, po czym wielkodusznie to wyrzucał. A przecież [Verse], [Chorus] i [Bridge] to mapa utworu! Teraz wreszcie ją czyta.\n\n🎬 Każda część utworu zaczyna się nowym klipem. Refren nie wybucha już w połowie sennego ujęcia dachu.\n\n⚡ Refren nabiera tempa, zwrotka opowiada historię. Krótsze klipy i mocniejsze przejścia pojawiają się tam, gdzie muzyka też przyspiesza.\n\n🔎 Obrazy dopasowane do części utworu. Refren dostaje wielkie, uroczyste sceny, a zwrotka — bardziej kameralne.\n\n🔁 Motyw refrenu. Jedno zaznaczenie i każdy refren zaczyna się tym samym klipem, jak u zawodowców.\n\n🌍 Rozpoznaje różne języki. Refren, zwrotka, sloka — nieważne, jak to nazwiesz, program rozpozna tę część.\n\nEfekt „Finom csúsztatás” był dotąd tak subtelny, że właściwie wcale nie przesuwał obrazu. Teraz już przesuwa.",
+          "testing": "W wersji 1.12 dodano rozpoznawanie oznaczeń struktury utworu, rozpoczynanie każdej części nowym klipem, dynamiczniejsze traktowanie refrenów, dopasowanie obrazów do nastroju części, powtarzalny motyw refrenu oraz rozpoznawanie nazw sekcji w wielu językach. Poprawiono też działanie efektu „Finom csúsztatás”.",
+          "next": "Następny temat: personalizacja napisów. Program ma już napisy początkowe i końcowe, ale — drobiazg — nie można ich jeszcze dostosować osobno do każdego filmu. Na razie przeniosę ustawienia z mojego programu do tłumaczenia i tworzenia napisów, a potem oczywiście przepiszę to wszystko po swojemu. :D"
+        },
+        "en": {
+          "title": "The program that finally knows what a chorus is",
+          "summary": "It’s Christmas, and while sensible people are eating festive cake, I’ve been teaching my video editor song structure. It now understands [Verse], [Chorus] and [Bridge] — and uses them to guide clips, visuals and transitions.",
+          "body": "It’s Christmas. Normal people are eating festive cake. I’ve been developing a video editor.\n\nUntil now, the program treated a song like I treat an instruction manual: it noticed something in square brackets, then generously threw it away. But [Verse], [Chorus] and [Bridge] are the song’s roadmap! Now it actually reads them.\n\n🎬 Every song section starts with a new clip. The chorus no longer bursts in halfway through a sleepy rooftop shot.\n\n⚡ The chorus gets moving; the verse tells the story. Shorter clips and punchier transitions appear where the music itself hits harder.\n\n🔎 Visuals that fit each section. Big, celebratory scenes for the chorus, more intimate ones for the verses.\n\n🔁 Chorus motif. Tick one box and every chorus opens with the same clip, just like the professionals do it.\n\n🌍 It understands multiple languages. Chorus, zwrotka, sloka — call it what you like, it recognises the section.\n\nThe “Finom csúsztatás” effect used to be so subtle that it didn’t slide at all. Now it actually does.",
+          "testing": "Version 1.12 adds recognition of song-structure tags, fresh clip starts for each section, more dynamic chorus handling, visuals matched to each section’s mood, a recurring chorus motif and multilingual section recognition. The “Finom csúsztatás” effect has also been fixed.",
+          "next": "Next up: customisable subtitles. The program already has opening and closing captions, but — tiny detail — they can’t yet be customised for each individual video. For now, I’m borrowing the settings from my translation-and-subtitling tool. And naturally, I’ll rewrite the whole thing later. :D"
+        }
+      }
+    },
+    {
+      "id": "v4-bridge-2026-12-24-32-16",
+      "project": "v4-bridge",
+      "date": "2026-12-24",
+      "kind": "DEVELOPMENT",
+      "version": "32.16",
+      "title": "Karácsonyi tűzszünet a Radarban – légiriasztás-figyelés",
+      "summary": "Szenteste, a karácsonyi tűzszünet idején a Radar új légiriasztás-figyelési funkcióval bővült. Ironikus időzítés – vagy inkább előrelátás. Én az utóbbira szavazok. 🎄",
+      "body": "32.16 – A Radarba bekerült a légiriasztás-figyelés. A fejlesztés célja, hogy a rendszer a Radar felületén a légiriadókhoz kapcsolódó információkat is figyelni tudja.\n\nEz a karácsonyi tűzszünet idején került be. Lehetne azt mondani, hogy ironikus az időzítés, de én inkább előrelátásnak nevezném. 🎄",
+      "testing": "A funkció a 32.16-os verzió részeként került be. Ez a bejegyzés a fejlesztés tényét rögzíti; a részletes működési és forrásellenőrzési tesztek eredményét külön kell dokumentálni, ha rendelkezésre állnak.",
+      "next": "A légiriasztás-figyelés működésének és adatforrásainak további ellenőrzése, valamint a Radar többi funkciójával való együttműködés tesztelése.",
+      "media": [],
+      "i18n": {
+        "hu": {
+          "title": "Karácsonyi tűzszünet a Radarban – légiriasztás-figyelés",
+          "summary": "Szenteste, a karácsonyi tűzszünet idején a Radar új légiriasztás-figyelési funkcióval bővült. Ironikus időzítés – vagy inkább előrelátás. Én az utóbbira szavazok. 🎄",
+          "body": "32.16 – A Radarba bekerült a légiriasztás-figyelés. A fejlesztés célja, hogy a rendszer a Radar felületén a légiriadókhoz kapcsolódó információkat is figyelni tudja.\n\nEz a karácsonyi tűzszünet idején került be. Lehetne azt mondani, hogy ironikus az időzítés, de én inkább előrelátásnak nevezném. 🎄",
+          "testing": "A funkció a 32.16-os verzió részeként került be. Ez a bejegyzés a fejlesztés tényét rögzíti; a részletes működési és forrásellenőrzési tesztek eredményét külön kell dokumentálni, ha rendelkezésre állnak.",
+          "next": "A légiriasztás-figyelés működésének és adatforrásainak további ellenőrzése, valamint a Radar többi funkciójával való együttműködés tesztelése."
+        },
+        "pl": {
+          "title": "Świąteczny rozejm w Radarze – monitorowanie alarmów lotniczych",
+          "summary": "W Wigilię, w czasie świątecznego rozejmu, Radar zyskał funkcję monitorowania alarmów lotniczych. Ironiczny moment – czy raczej przezorność? Ja wybieram tę drugą wersję. 🎄",
+          "body": "32.16 – Do Radaru dodano monitorowanie alarmów lotniczych. Celem tej funkcji jest umożliwienie śledzenia w interfejsie Radar informacji związanych z alarmami lotniczymi.\n\nFunkcja trafiła do programu w czasie świątecznego rozejmu. Można by powiedzieć, że to ironiczny moment, ale ja wolę nazwać to przezornością. 🎄",
+          "testing": "Funkcja została dodana w wersji 32.16. Ten wpis dokumentuje sam fakt jej wdrożenia; szczegółowe wyniki testów działania i źródeł danych należy opisać osobno, jeśli będą dostępne.",
+          "next": "Dalsza weryfikacja działania monitorowania alarmów lotniczych i źródeł danych oraz testy współpracy z pozostałymi funkcjami Radaru."
+        },
+        "en": {
+          "title": "A Christmas truce in Radar – air-raid alert monitoring",
+          "summary": "On Christmas Eve, during the holiday ceasefire, Radar gained an air-raid alert monitoring feature. Ironic timing – or foresight? I’m voting for the latter. 🎄",
+          "body": "32.16 – Air-raid alert monitoring was added to Radar. The purpose of the feature is to let the Radar interface monitor information related to air-raid alerts.\n\nIt was added during the Christmas truce. You could call the timing ironic, but I prefer to call it foresight. 🎄",
+          "testing": "The feature was added as part of version 32.16. This entry records the implementation; detailed operational and data-source test results should be documented separately if they become available.",
+          "next": "Continue checking the air-raid alert monitoring behaviour and its data sources, and test how it works alongside the other Radar features."
+        }
+      }
+    },
+    {
       "id": "ai-music-video-studio-2026-12-24-1798196294002",
       "project": "ai-music-video-studio",
       "date": "2026-12-24",
@@ -35,42 +107,6 @@
           "body": "🎤 The subtitle specialist – who sometimes fell asleep on the job\n\nThey missed the start of the song. The first verse went unheard, so subtitles could be delayed by as much as 12 seconds. Now, when singing is detected but no lyrics are found, the programme rewinds and listens to that section again.\n\nThey ended lines too early. The singer took a breath, and the system assumed the line was over. Some subtitles therefore appeared for just one second. Now it waits until the singer has actually finished the line.\n\nThey kept quiet when uncertain. Nothing showed up in the log. Now every processed line is logged, and uncertain results are clearly marked.\n\n🎞️ The clip selector – which sometimes didn't care what it picked\n\nIt used the first video it found, whatever it showed. That's how bacon ended up in a Christmas video. 🥓 Now it checks video tags and rejects clips that don't match the song's topic.\n\nWhen it found nothing suitable, it kept falling back to autumn and coffee videos. Now it continues searching within the song's own theme.\n\nIt ignored the country connected to the song. Now it also looks for locations that fit: Polish places for a Polish song, Hungarian places for a Hungarian one.\n\nMy new topic detector made mistakes too: it interpreted the Polish word “świat” (world) as Christmas and classified a Croatian song as Polish. Those issues have also been fixed.\n\n✂️ The editor – who froze the picture when the video ran out\n\nWhen a clip ended, the picture froze. Now it first chooses a longer clip or switches to another one. If neither is possible, it slows down the available footage instead.\n\nIt used to make every cut the same way. Now it mixes eight types of transitions and makes sure the same one isn't used twice in a row.\n\nIt was slow because it searched for the video's position again for every frame. Now it reads the video sequentially, making this step about eight times faster.",
           "testing": "The fixes target subtitle accuracy, matching footage to the song's topic, smoother editing and faster processing.\n\nThe three colleagues have been given a few new rules. Hopefully, there will be fewer surprises at work from now on.\n\nI still haven't forgotten the Christmas bacon. 😂",
           "next": "In the image tab, the “Finom csúsztatás” effect produces a simple fade. We left that for next time."
-        }
-      }
-    },
-    {
-      "id": "v4-bridge-2026-12-21-32-0-7",
-      "project": "v4-bridge",
-      "date": "2026-12-21",
-      "kind": "DEVELOPMENT",
-      "version": "32.0–32.7",
-      "title": "A nagy költözés (32.0–32.7)",
-      "summary": "Az 11 ezer soros app.py-ból 339 sor lett: a nagy költözés végén mindenki a helyére került, a felhasználó pedig semmit sem vett észre.",
-      "body": "Indulásnál az app.py egy 11 ezer soros szörnyeteg volt, egy ház, ahol a konyhában van a fürdőkád, és a hálószobában a kazán.\n\n32.0 – Sötét téma: előbb kifestettük a lakást. Modern, letisztult, hogy nézzen ki valahogy.\n\n32.1–32.4 – Fülenkénti kiköltöztetés: a szerkesztő, a körkép, az archívum, az OSINT és a műhold mind saját szobát kapott a ui/tabs/ alatt.\n\n32.5 – Szerkesztői gombok: a gombok mögötti logika átkerült a szolgáltatásrétegbe. Közben sikerült egy olyan hibát is véteni, ahol a függvény a saját paraméterét nyelte el. Klasszikus „lábon lőttem magam, de legalább elegánsan” pillanat.\n\n32.6 – Eseménykötések: a 45 eseménykötés egy fájlba került. Először 45 helyett 39-et számoltam, mert elfelejtettem, hogy néhány a .then láncokban és máshol bujkál. A számtan nem az erősségem, de a teszt az.\n\n32.7 – Nagytakarítás: az app.py 339 sorra fogyott. Ez -97%, egy fogyókúrás reklám is megirigyelné.\n\nKözben minden lépés után ugyanaz a mantra: 235 komponens, 45 eseménykötés, AZONOS. A felhasználó semmit nem vett észre. Ez volt a cél, és ritka dicsőség, amikor a munka sikere a láthatatlanság.",
-      "testing": "Minden lépés után ellenőriztem: 235 komponens és 45 eseménykötés maradt, változatlanul. Az app.py 11 033 sorról 339 sorra csökkent.",
-      "next": "A modulokra bontás után a valós, többnyelvű tartalmakon végzett tesztelés és a hibák általános szabályokkal történő megelőzése következett.",
-      "media": [],
-      "i18n": {
-        "hu": {
-          "title": "A nagy költözés (32.0–32.7)",
-          "summary": "Az 11 ezer soros app.py-ból 339 sor lett: a nagy költözés végén mindenki a helyére került, a felhasználó pedig semmit sem vett észre.",
-          "body": "Indulásnál az app.py egy 11 ezer soros szörnyeteg volt, egy ház, ahol a konyhában van a fürdőkád, és a hálószobában a kazán.\n\n32.0 – Sötét téma: előbb kifestettük a lakást. Modern, letisztult, hogy nézzen ki valahogy.\n\n32.1–32.4 – Fülenkénti kiköltöztetés: a szerkesztő, a körkép, az archívum, az OSINT és a műhold mind saját szobát kapott a ui/tabs/ alatt.\n\n32.5 – Szerkesztői gombok: a gombok mögötti logika átkerült a szolgáltatásrétegbe. Közben sikerült egy olyan hibát is véteni, ahol a függvény a saját paraméterét nyelte el. Klasszikus „lábon lőttem magam, de legalább elegánsan” pillanat.\n\n32.6 – Eseménykötések: a 45 eseménykötés egy fájlba került. Először 45 helyett 39-et számoltam, mert elfelejtettem, hogy néhány a .then láncokban és máshol bujkál. A számtan nem az erősségem, de a teszt az.\n\n32.7 – Nagytakarítás: az app.py 339 sorra fogyott. Ez -97%, egy fogyókúrás reklám is megirigyelné.\n\nKözben minden lépés után ugyanaz a mantra: 235 komponens, 45 eseménykötés, AZONOS. A felhasználó semmit nem vett észre. Ez volt a cél, és ritka dicsőség, amikor a munka sikere a láthatatlanság.",
-          "testing": "Minden lépés után ellenőriztem: 235 komponens és 45 eseménykötés maradt, változatlanul. Az app.py 11 033 sorról 339 sorra csökkent.",
-          "next": "A költözés után jöhetett az igazi próba: többnyelvű hírek, fordítási hibák és a szabályok alapos újragondolása."
-        },
-        "pl": {
-          "title": "Wielka przeprowadzka (32.0–32.7)",
-          "summary": "Z potwora o długości 11 tysięcy linii app.py zostało 339: wielka przeprowadzka zakończyła się sukcesem, a użytkownik nawet jej nie zauważył.",
-          "body": "Na starcie app.py był potworem liczącym 11 tysięcy linii — jak dom, w którym wanna stoi w kuchni, a kocioł grzewczy w sypialni.\n\n32.0 – Ciemny motyw: najpierw odmalowaliśmy mieszkanie. Nowocześnie i schludnie, żeby przynajmniej jakoś wyglądało.\n\n32.1–32.4 – Wyprowadzka zakładka po zakładce: edytor, przegląd, archiwum, OSINT i moduł satelitarny dostały własne pokoje w katalogu ui/tabs/.\n\n32.5 – Przyciski edytora: logika stojąca za przyciskami trafiła do warstwy usług. Po drodze udało mi się popełnić błąd, przez który funkcja połykała własny parametr. Klasyczne: „postrzeliłem się w stopę, ale przynajmniej elegancko”.\n\n32.6 – Powiązania zdarzeń: 45 powiązań trafiło do jednego pliku. Najpierw naliczyłem 39 zamiast 45, bo zapomniałem, że kilka chowa się w łańcuchach .then i w innych miejscach. Matematyka nie jest moją mocną stroną, ale testowanie już tak.\n\n32.7 – Wielkie porządki: app.py skurczył się do 339 linii. To spadek o 97% — niejedna reklama diety mogłaby pozazdrościć.\n\nPo każdym kroku ta sama mantra: 235 komponentów, 45 powiązań zdarzeń, BEZ ZMIAN. Użytkownik niczego nie zauważył. O to właśnie chodziło. Rzadki luksus: sukces polega na tym, że wykonanej pracy w ogóle nie widać.",
-          "testing": "Po każdym etapie sprawdzałem, czy nadal mamy 235 komponentów i 45 powiązań zdarzeń. app.py zmniejszył się z 11 033 do 339 linii.",
-          "next": "Po przeprowadzce przyszedł czas na prawdziwy test: wielojęzyczne wiadomości, błędy tłumaczeń i gruntowne przemyślenie zasad."
-        },
-        "en": {
-          "title": "The big move (32.0–32.7)",
-          "summary": "The 11,000-line app.py shrank to 339 lines: the big move was complete, and the user never noticed a thing.",
-          "body": "At the start, app.py was an 11,000-line monster — a house where the bathtub is in the kitchen and the boiler is in the bedroom.\n\n32.0 – Dark theme: first, we redecorated the place. Modern and clean, just to make it look presentable.\n\n32.1–32.4 – Moving out one tab at a time: the editor, overview, archive, OSINT and satellite workspace each got their own room under ui/tabs/.\n\n32.5 – Editor buttons: the logic behind the buttons moved into the service layer. Along the way, I managed to introduce a bug where a function swallowed its own parameter. A classic “shot myself in the foot, but at least I did it elegantly” moment.\n\n32.6 – Event bindings: all 45 event bindings moved into one file. At first I counted 39 instead of 45 because I forgot that some were hiding inside .then chains and elsewhere. Maths may not be my strongest subject, but testing is.\n\n32.7 – The big clean-up: app.py slimmed down to 339 lines. That is a 97% reduction — a weight-loss advert would be jealous.\n\nAfter every step, the same mantra: 235 components, 45 event bindings, IDENTICAL. The user noticed nothing. That was the point — and it is a rare kind of glory when the success of the work is that nobody can see it.",
-          "testing": "After every step, I checked that all 235 components and 45 event bindings were still there. app.py went from 11,033 lines to 339.",
-          "next": "After the move came the real test: multilingual news, translation bugs and a thorough rethink of the rules."
         }
       }
     },
@@ -111,38 +147,38 @@
       }
     },
     {
-      "id": "v4-bridge-2026-12-24-32-16",
+      "id": "v4-bridge-2026-12-21-32-0-7",
       "project": "v4-bridge",
-      "date": "2026-12-24",
+      "date": "2026-12-21",
       "kind": "DEVELOPMENT",
-      "version": "32.16",
-      "title": "Karácsonyi tűzszünet a Radarban – légiriasztás-figyelés",
-      "summary": "Szenteste, a karácsonyi tűzszünet idején a Radar új légiriasztás-figyelési funkcióval bővült. Ironikus időzítés – vagy inkább előrelátás. Én az utóbbira szavazok. 🎄",
-      "body": "32.16 – A Radarba bekerült a légiriasztás-figyelés. A fejlesztés célja, hogy a rendszer a Radar felületén a légiriadókhoz kapcsolódó információkat is figyelni tudja.\n\nEz a karácsonyi tűzszünet idején került be. Lehetne azt mondani, hogy ironikus az időzítés, de én inkább előrelátásnak nevezném. 🎄",
-      "testing": "A funkció a 32.16-os verzió részeként került be. Ez a bejegyzés a fejlesztés tényét rögzíti; a részletes működési és forrásellenőrzési tesztek eredményét külön kell dokumentálni, ha rendelkezésre állnak.",
-      "next": "A légiriasztás-figyelés működésének és adatforrásainak további ellenőrzése, valamint a Radar többi funkciójával való együttműködés tesztelése.",
+      "version": "32.0–32.7",
+      "title": "A nagy költözés (32.0–32.7)",
+      "summary": "Az 11 ezer soros app.py-ból 339 sor lett: a nagy költözés végén mindenki a helyére került, a felhasználó pedig semmit sem vett észre.",
+      "body": "Indulásnál az app.py egy 11 ezer soros szörnyeteg volt, egy ház, ahol a konyhában van a fürdőkád, és a hálószobában a kazán.\n\n32.0 – Sötét téma: előbb kifestettük a lakást. Modern, letisztult, hogy nézzen ki valahogy.\n\n32.1–32.4 – Fülenkénti kiköltöztetés: a szerkesztő, a körkép, az archívum, az OSINT és a műhold mind saját szobát kapott a ui/tabs/ alatt.\n\n32.5 – Szerkesztői gombok: a gombok mögötti logika átkerült a szolgáltatásrétegbe. Közben sikerült egy olyan hibát is véteni, ahol a függvény a saját paraméterét nyelte el. Klasszikus „lábon lőttem magam, de legalább elegánsan” pillanat.\n\n32.6 – Eseménykötések: a 45 eseménykötés egy fájlba került. Először 45 helyett 39-et számoltam, mert elfelejtettem, hogy néhány a .then láncokban és máshol bujkál. A számtan nem az erősségem, de a teszt az.\n\n32.7 – Nagytakarítás: az app.py 339 sorra fogyott. Ez -97%, egy fogyókúrás reklám is megirigyelné.\n\nKözben minden lépés után ugyanaz a mantra: 235 komponens, 45 eseménykötés, AZONOS. A felhasználó semmit nem vett észre. Ez volt a cél, és ritka dicsőség, amikor a munka sikere a láthatatlanság.",
+      "testing": "Minden lépés után ellenőriztem: 235 komponens és 45 eseménykötés maradt, változatlanul. Az app.py 11 033 sorról 339 sorra csökkent.",
+      "next": "A modulokra bontás után a valós, többnyelvű tartalmakon végzett tesztelés és a hibák általános szabályokkal történő megelőzése következett.",
       "media": [],
       "i18n": {
         "hu": {
-          "title": "Karácsonyi tűzszünet a Radarban – légiriasztás-figyelés",
-          "summary": "Szenteste, a karácsonyi tűzszünet idején a Radar új légiriasztás-figyelési funkcióval bővült. Ironikus időzítés – vagy inkább előrelátás. Én az utóbbira szavazok. 🎄",
-          "body": "32.16 – A Radarba bekerült a légiriasztás-figyelés. A fejlesztés célja, hogy a rendszer a Radar felületén a légiriadókhoz kapcsolódó információkat is figyelni tudja.\n\nEz a karácsonyi tűzszünet idején került be. Lehetne azt mondani, hogy ironikus az időzítés, de én inkább előrelátásnak nevezném. 🎄",
-          "testing": "A funkció a 32.16-os verzió részeként került be. Ez a bejegyzés a fejlesztés tényét rögzíti; a részletes működési és forrásellenőrzési tesztek eredményét külön kell dokumentálni, ha rendelkezésre állnak.",
-          "next": "A légiriasztás-figyelés működésének és adatforrásainak további ellenőrzése, valamint a Radar többi funkciójával való együttműködés tesztelése."
+          "title": "A nagy költözés (32.0–32.7)",
+          "summary": "Az 11 ezer soros app.py-ból 339 sor lett: a nagy költözés végén mindenki a helyére került, a felhasználó pedig semmit sem vett észre.",
+          "body": "Indulásnál az app.py egy 11 ezer soros szörnyeteg volt, egy ház, ahol a konyhában van a fürdőkád, és a hálószobában a kazán.\n\n32.0 – Sötét téma: előbb kifestettük a lakást. Modern, letisztult, hogy nézzen ki valahogy.\n\n32.1–32.4 – Fülenkénti kiköltöztetés: a szerkesztő, a körkép, az archívum, az OSINT és a műhold mind saját szobát kapott a ui/tabs/ alatt.\n\n32.5 – Szerkesztői gombok: a gombok mögötti logika átkerült a szolgáltatásrétegbe. Közben sikerült egy olyan hibát is véteni, ahol a függvény a saját paraméterét nyelte el. Klasszikus „lábon lőttem magam, de legalább elegánsan” pillanat.\n\n32.6 – Eseménykötések: a 45 eseménykötés egy fájlba került. Először 45 helyett 39-et számoltam, mert elfelejtettem, hogy néhány a .then láncokban és máshol bujkál. A számtan nem az erősségem, de a teszt az.\n\n32.7 – Nagytakarítás: az app.py 339 sorra fogyott. Ez -97%, egy fogyókúrás reklám is megirigyelné.\n\nKözben minden lépés után ugyanaz a mantra: 235 komponens, 45 eseménykötés, AZONOS. A felhasználó semmit nem vett észre. Ez volt a cél, és ritka dicsőség, amikor a munka sikere a láthatatlanság.",
+          "testing": "Minden lépés után ellenőriztem: 235 komponens és 45 eseménykötés maradt, változatlanul. Az app.py 11 033 sorról 339 sorra csökkent.",
+          "next": "A költözés után jöhetett az igazi próba: többnyelvű hírek, fordítási hibák és a szabályok alapos újragondolása."
         },
         "pl": {
-          "title": "Świąteczny rozejm w Radarze – monitorowanie alarmów lotniczych",
-          "summary": "W Wigilię, w czasie świątecznego rozejmu, Radar zyskał funkcję monitorowania alarmów lotniczych. Ironiczny moment – czy raczej przezorność? Ja wybieram tę drugą wersję. 🎄",
-          "body": "32.16 – Do Radaru dodano monitorowanie alarmów lotniczych. Celem tej funkcji jest umożliwienie śledzenia w interfejsie Radar informacji związanych z alarmami lotniczymi.\n\nFunkcja trafiła do programu w czasie świątecznego rozejmu. Można by powiedzieć, że to ironiczny moment, ale ja wolę nazwać to przezornością. 🎄",
-          "testing": "Funkcja została dodana w wersji 32.16. Ten wpis dokumentuje sam fakt jej wdrożenia; szczegółowe wyniki testów działania i źródeł danych należy opisać osobno, jeśli będą dostępne.",
-          "next": "Dalsza weryfikacja działania monitorowania alarmów lotniczych i źródeł danych oraz testy współpracy z pozostałymi funkcjami Radaru."
+          "title": "Wielka przeprowadzka (32.0–32.7)",
+          "summary": "Z potwora o długości 11 tysięcy linii app.py zostało 339: wielka przeprowadzka zakończyła się sukcesem, a użytkownik nawet jej nie zauważył.",
+          "body": "Na starcie app.py był potworem liczącym 11 tysięcy linii — jak dom, w którym wanna stoi w kuchni, a kocioł grzewczy w sypialni.\n\n32.0 – Ciemny motyw: najpierw odmalowaliśmy mieszkanie. Nowocześnie i schludnie, żeby przynajmniej jakoś wyglądało.\n\n32.1–32.4 – Wyprowadzka zakładka po zakładce: edytor, przegląd, archiwum, OSINT i moduł satelitarny dostały własne pokoje w katalogu ui/tabs/.\n\n32.5 – Przyciski edytora: logika stojąca za przyciskami trafiła do warstwy usług. Po drodze udało mi się popełnić błąd, przez który funkcja połykała własny parametr. Klasyczne: „postrzeliłem się w stopę, ale przynajmniej elegancko”.\n\n32.6 – Powiązania zdarzeń: 45 powiązań trafiło do jednego pliku. Najpierw naliczyłem 39 zamiast 45, bo zapomniałem, że kilka chowa się w łańcuchach .then i w innych miejscach. Matematyka nie jest moją mocną stroną, ale testowanie już tak.\n\n32.7 – Wielkie porządki: app.py skurczył się do 339 linii. To spadek o 97% — niejedna reklama diety mogłaby pozazdrościć.\n\nPo każdym kroku ta sama mantra: 235 komponentów, 45 powiązań zdarzeń, BEZ ZMIAN. Użytkownik niczego nie zauważył. O to właśnie chodziło. Rzadki luksus: sukces polega na tym, że wykonanej pracy w ogóle nie widać.",
+          "testing": "Po każdym etapie sprawdzałem, czy nadal mamy 235 komponentów i 45 powiązań zdarzeń. app.py zmniejszył się z 11 033 do 339 linii.",
+          "next": "Po przeprowadzce przyszedł czas na prawdziwy test: wielojęzyczne wiadomości, błędy tłumaczeń i gruntowne przemyślenie zasad."
         },
         "en": {
-          "title": "A Christmas truce in Radar – air-raid alert monitoring",
-          "summary": "On Christmas Eve, during the holiday ceasefire, Radar gained an air-raid alert monitoring feature. Ironic timing – or foresight? I’m voting for the latter. 🎄",
-          "body": "32.16 – Air-raid alert monitoring was added to Radar. The purpose of the feature is to let the Radar interface monitor information related to air-raid alerts.\n\nIt was added during the Christmas truce. You could call the timing ironic, but I prefer to call it foresight. 🎄",
-          "testing": "The feature was added as part of version 32.16. This entry records the implementation; detailed operational and data-source test results should be documented separately if they become available.",
-          "next": "Continue checking the air-raid alert monitoring behaviour and its data sources, and test how it works alongside the other Radar features."
+          "title": "The big move (32.0–32.7)",
+          "summary": "The 11,000-line app.py shrank to 339 lines: the big move was complete, and the user never noticed a thing.",
+          "body": "At the start, app.py was an 11,000-line monster — a house where the bathtub is in the kitchen and the boiler is in the bedroom.\n\n32.0 – Dark theme: first, we redecorated the place. Modern and clean, just to make it look presentable.\n\n32.1–32.4 – Moving out one tab at a time: the editor, overview, archive, OSINT and satellite workspace each got their own room under ui/tabs/.\n\n32.5 – Editor buttons: the logic behind the buttons moved into the service layer. Along the way, I managed to introduce a bug where a function swallowed its own parameter. A classic “shot myself in the foot, but at least I did it elegantly” moment.\n\n32.6 – Event bindings: all 45 event bindings moved into one file. At first I counted 39 instead of 45 because I forgot that some were hiding inside .then chains and elsewhere. Maths may not be my strongest subject, but testing is.\n\n32.7 – The big clean-up: app.py slimmed down to 339 lines. That is a 97% reduction — a weight-loss advert would be jealous.\n\nAfter every step, the same mantra: 235 components, 45 event bindings, IDENTICAL. The user noticed nothing. That was the point — and it is a rare kind of glory when the success of the work is that nobody can see it.",
+          "testing": "After every step, I checked that all 235 components and 45 event bindings were still there. app.py went from 11,033 lines to 339.",
+          "next": "After the move came the real test: multilingual news, translation bugs and a thorough rethink of the rules."
         }
       }
     }
