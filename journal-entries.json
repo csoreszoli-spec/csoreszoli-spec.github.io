@@ -13,7 +13,22 @@
       "body": "Eddig a főcím egyetlen ruhában járt: fehér betű, fekete körvonal, középre állítva. Esküvőre, temetésre, karácsonyra, mindenhová ugyanabban. Mostantól van gardróbja.\n\n🎨 Újdonságok\n\n- 20 betűtípus az elegáns kézírástól a képregényes kiabálásig. Mindegyik tud magyarul, lengyelül és csehül, az „ő” helyén tehát nem egy kis négyzet néz vissza rád.\n- Állítható szinte minden: méret, szín, átlátszóság, körvonal, árnyék, hely, hossz és úszás. Aki szeret csúszkákat húzogatni, annak ez a karácsony.\n- Háttér a szöveg mögé: doboz vagy teljes szélességű sáv, hogy a fehér betű a hóesésben is látszódjon.\n- Külön stílusú zárócím: ha a végére már más hangulatban vagyok.\n- Előnézet gomb: nem kell végigvárni egy renderelést, hogy kiderüljön, a neonzöld mégsem volt jó ötlet.\n\n🔧 Javítások\n\n- A feliratozó koffeint kapott. Hajlamos volt átaludni a dal elejét, aztán egyetlen félrehallott szóra magabiztosan rossz helyre tenni az első sort. Most többször is visszahallgatja, amit kihagyott, és összeveti a dalszöveggel.\n- A klipválogató megtanulta, mi az a tél. A karácsonyi dalba korábban becsúszott egy zöldellő nyári hegyoldal, egy vidám iskolai folyosó és egy rajzfilmes vacsora, Jézussal az asztalnál. Az utóbbi tematikailag védhető, de akkor is kivettem.\n- Nincs több álló videó két vastag fekete csík között. Ez egy videóklip, nem kulcslyuk.\n\nJó hülyének lenni!? 🤣\n\nNa, most 20 betűtípus közül választhatok, ezért a főcím beállítása mostantól tovább tart, mint a dal megírása. 🤣",
       "testing": "A főcím testreszabásához 20, magyar, lengyel és cseh karaktereket támogató betűtípus, részletes megjelenési beállítások, háttérdoboz és teljes szélességű sáv, külön zárócím-stílus, valamint renderelés nélküli előnézet készült. Javult a dalszöveghez igazított feliratfelismerés, a szezonális klipválogatás és az álló videók képarány-kezelése.",
       "next": "A következő fejlesztések a személyre szabható feliratok és a videónkénti beállítások továbbfejlesztése. A főcím gardróbja már megvan; most már csak ki kell választani, mit vegyen fel. :D",
-      "media": [],
+      "media": [
+        {
+          "type": "image",
+          "src": "/assets/journal/ai-music-video-studio-v1-14-title-fonts.png",
+          "alt": {
+            "hu": "A videócím 20 betűtípus- és stílusváltozata egy képen, köztük kézírásos, vastag, körvonalas és háttérsávos megoldások.",
+            "pl": "Zestawienie 20 wariantów krojów pisma i stylów tytułu wideo, w tym pisma odręcznego, pogrubienia, obrysu i tła.",
+            "en": "A comparison of 20 video-title font and style variations, including script, bold, outlined and background-band treatments."
+          },
+          "caption": {
+            "hu": "A főcím új ruhatára: néhány a 20 betűtípus- és stílusváltozat közül.",
+            "pl": "Nowa garderoba tytułu: kilka spośród 20 wariantów kroju pisma i stylu.",
+            "en": "The title’s new wardrobe: a few of the 20 font and style variations."
+          }
+        }
+      ],
       "i18n": {
         "hu": {
           "title": "A főcím végre felöltözött",

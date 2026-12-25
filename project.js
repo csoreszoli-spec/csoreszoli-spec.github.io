@@ -90,6 +90,16 @@ function renderPublishedJournal(){
     addSection(labels[0],journalText(entry,"body",lang));
     addSection(labels[1],journalText(entry,"testing",lang));
     addSection(labels[2],journalText(entry,"next",lang));
+    if(Array.isArray(entry.media)){
+      entry.media.filter(media=>media.type==="image"&&media.src).forEach(media=>{
+        const figure=document.createElement("figure");figure.className="journal-media";
+        const image=document.createElement("img");image.src=media.src;image.alt=media.alt?.[lang]||media.alt?.hu||"";
+        image.loading="lazy";image.decoding="async";figure.appendChild(image);
+        const captionText=media.caption?.[lang]||media.caption?.hu||"";
+        if(captionText){const caption=document.createElement("figcaption");caption.textContent=captionText;figure.appendChild(caption);}
+        content.appendChild(figure);
+      });
+    }
     article.append(index,content);container.appendChild(article);
   });
   renderJournalCalendar(entries,lang);
