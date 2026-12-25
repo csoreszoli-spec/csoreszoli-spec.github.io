@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='utf-8'?>
 <rss xmlns:ns0="http://www.w3.org/2005/Atom" version="2.0">
   <channel>
-    <item>
+    <item><title>Két nap, tizenkét verzió és egy VibeCheck, amely végre megtanult számolni</title><link>https://csorike.eu/projects/vibecheck-hu/#vibecheck-hu-2026-12-24-v2-0-3</link><guid isPermaLink="true">https://csorike.eu/projects/vibecheck-hu/#vibecheck-hu-2026-12-24-v2-0-3</guid><pubDate>Thu, 24 Dec 2026 00:00:00 +0100</pubDate><description>HU: A 1.7.2-es kísérlettől a 2.0.3-as verzióig: gyorsabb futás, modulárisabb felépítés, pontos költségmérés, forráskritika és óvatosabb beszélőfelismerés. | PL: Od eksperymentu 1.7.2 do wersji 2.0.3: szybsze przetwarzanie, modułowa architektura, dokładny pomiar kosztów, krytyczna ocena źródeł i ostrożniejsze rozpoznawanie rozmówców. | EN: From the 1.7.2 experiment to version 2.0.3: faster processing, a more modular structure, accurate cost tracking, source criticism and more cautious speaker recognition.</description><category>VibeCheck-HU</category></item><item>
       <title>Két nép közös története egy térképen</title>
       <link>https://csorike.eu/projects/bratanki-terkep/</link>
       <guid>https://csorike.eu/projects/bratanki-terkep/#bratanki-terkep-2026-12-25-v1</guid>
