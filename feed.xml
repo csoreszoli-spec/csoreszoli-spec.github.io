@@ -2,6 +2,14 @@
 <rss xmlns:ns0="http://www.w3.org/2005/Atom" version="2.0">
   <channel>
     <item>
+      <title>Az AI most már megkérdezi, jó lesz-e</title>
+      <link>https://csorike.eu/projects/ai-music-video-studio/#ai-music-video-studio-2026-12-26-v1-15-1</link>
+      <guid isPermaLink="true">https://csorike.eu/projects/ai-music-video-studio/#ai-music-video-studio-2026-12-26-v1-15-1</guid>
+      <pubDate>Sat, 26 Dec 2026 19:00:00 +0100</pubDate>
+      <description>HU: Klipválogató érkezett: végre megnézhetem, mit talált a program, mielőtt a karácsonyi dalom elindul egy villamos vezetőfülkéjéből. PL: Jest wybór klipów: wreszcie mogę zobaczyć, co znalazł program, zanim moja świąteczna piosenka ruszy z kabiny motorniczego. EN: The clip picker has arrived: at last I can see what the program found before my Christmas song sets off from a tram driver’s cab.</description>
+      <category>AI Music Video Studio</category>
+    </item>
+    <item>
       <title>Mégis az én cirkuszom</title>
       <link>https://csorike.eu/projects/nem-az-en-cirkuszom/#nem-az-en-cirkuszom-2026-12-26-v1</link>
       <guid isPermaLink="true">https://csorike.eu/projects/nem-az-en-cirkuszom/#nem-az-en-cirkuszom-2026-12-26-v1</guid>
@@ -21,7 +29,7 @@
     <link>https://csorike.eu/</link>
     <description>Értesítések a csorike.eu projektjeinek fejlesztési naplóiban megjelenő új bejegyzésekről.</description>
     <language>hu</language>
-    <lastBuildDate>Sat, 26 Dec 2026 12:00:00 +0100</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 19:00:00 +0100</lastBuildDate>
     <ns0:link href="https://csorike.eu/feed.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Újrakezdtem. A VibeCheck közben megint kinőtte az eredeti ötletet</title>
