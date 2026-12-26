@@ -39,6 +39,8 @@
 html.a11y-high-contrast { filter: contrast(1.25); }
 html.a11y-high-contrast body { background: #000 !important; color: #fff !important; }
 html.a11y-high-contrast a { color: #8fffee !important; }
+/* A türkiz hátterű főgombon sötét betű kell, különben türkiz lenne a türkizen. */
+html.a11y-high-contrast a.button.primary { color: #061116 !important; }
 html.a11y-underline-links a { text-decoration: underline !important; text-decoration-thickness: 2px !important; text-underline-offset: .18em !important; }
 html.a11y-reduce-motion *, html.a11y-reduce-motion *::before, html.a11y-reduce-motion *::after {
   animation-duration: .01ms !important; animation-iteration-count: 1 !important;
