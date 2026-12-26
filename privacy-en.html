@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Privacy Notice – V4 OSINT Archive</title>
+<link rel="canonical" href="https://csorike.eu/privacy-en.html"><link rel="alternate" hreflang="hu" href="https://csorike.eu/privacy.html"><link rel="alternate" hreflang="pl" href="https://csorike.eu/privacy-pl.html"><link rel="alternate" hreflang="en" href="https://csorike.eu/privacy-en.html">
+<link rel="icon" href="favicon.ico" sizes="any"><link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32"><link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="description" content="Privacy and data processing notice for the V4 OSINT Archive application.">
+<style>
+:root{color-scheme:dark;--bg:#0b1118;--panel:#121d29;--text:#e7edf3;--muted:#aab8c6;--line:#263746;--accent:#54d6c5}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.7 system-ui,-apple-system,Segoe UI,sans-serif}
+main{width:min(900px,calc(100% - 32px));margin:48px auto;padding:clamp(22px,5vw,48px);background:var(--panel);border:1px solid var(--line);border-radius:18px}
+h1,h2{line-height:1.25}h1{font-size:clamp(1.8rem,4vw,2.5rem);margin-top:0}h2{font-size:1.2rem;margin-top:2rem;color:var(--accent)}
+p,li{color:var(--text)}.muted,small{color:var(--muted)}a{color:var(--accent)}nav{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:28px}nav a[aria-current=page]{font-weight:700;text-decoration:none}
+.notice{padding:14px 16px;border-left:3px solid var(--accent);background:#172633;border-radius:8px}
+footer{margin-top:36px;padding-top:18px;border-top:1px solid var(--line);color:var(--muted)}
+.site-nav{width:min(900px,calc(100% - 32px));margin:28px auto -24px;display:flex;gap:10px 24px;flex-wrap:wrap}
+</style>
+<link rel="stylesheet" href="a11y.css?v=3">
+</head>
+<body><a class="a11y-skip-link" href="#main-content">Skip to main content</a>
+<header class="site-nav"><a href="index.html">← Back to csorike.eu</a><a href="projects/v4-bridge/">V4 Bridge project page</a></header>
+<main id="main-content" tabindex="-1">
+<nav aria-label="Language selection"><a href="privacy.html">Magyar</a><a href="privacy-pl.html">Polski</a><a href="privacy-en.html" aria-current="page">English</a></nav>
+<h1>Privacy and Data Processing Notice</h1>
+<p class="muted">V4 OSINT Archive · Last updated: 26 December 2026</p>
+<p class="notice">This notice describes the operation of the V4 OSINT Archive application. It is not a privacy notice covering all visitors to the csorike.eu website.</p>
+
+<h2>1. Data controller and contact</h2>
+<p><strong>Data controller:</strong> Csőrés Zoltán<br><strong>Contact:</strong> <a href="mailto:csoreszoli@gmail.com">csoreszoli@gmail.com</a><br><strong>Related website:</strong> <a href="https://csorike.eu/">https://csorike.eu/</a></p>
+<p>V4 OSINT Archive is a self-developed, non-commercial application intended for personal use. It is not a public service for general users; access to its interface requires a separate access code.</p>
+
+<h2>2. Purposes and legal basis of processing</h2>
+<p>The application is used to research, process and organize publicly available news, websites and other OSINT sources, prepare analyses, and retain work items and results so they can be retrieved and reused later.</p>
+<p>The controller may publish finished material on their own X account. The application itself does not post anything; publishing is done by hand.</p>
+<p><strong>Legal basis:</strong> the controller's legitimate interests (Article 6(1)(f) GDPR), namely researching, checking and processing publicly available news and OSINT sources. Individuals may object as described in section 7.</p>
+
+<h2>3. Categories of data</h2>
+<ul>
+<li><strong>Research and editorial data:</strong> work items, titles, statuses, analyses, summaries and metadata created during the workflow.</li>
+<li><strong>Source data:</strong> URLs and titles of public articles and websites, together with publicly accessible content needed for processing.</li>
+<li><strong>Media files:</strong> images and other supported files downloaded by the application or uploaded by the operator in connection with selected research items.</li>
+<li><strong>Technical and usage data:</strong> service-call status and duration, model and operation type, and technical metadata needed to monitor usage and costs.</li>
+<li><strong>Google Drive archive data:</strong> files created by the application, such as images, KML/KMZ exports and related metadata.</li>
+</ul>
+<p>Content collected from public sources may include information about other individuals, such as names, positions held, public statements and images. This information does not come directly from the individuals but from public sources: news sites, other websites, and public X and Telegram channels.</p>
+
+<h2>4. Storage and service providers</h2>
+<ul>
+<li><strong>Hugging Face:</strong> application hosting and persistent storage infrastructure. The research database and media files are kept in the configured Bucket/storage so that previous research and analyses can be restored after the application restarts.</li>
+<li><strong>Google Drive:</strong> through Google OAuth and the Drive API, the application can archive files in the operator's own private Drive folder. The folder is not shared with other people; the application writes the files, and the operator can delete archived results.</li>
+<li><strong>Artificial intelligence:</strong> the models that generate text and images run through the Hugging Face service, which may use its partner providers. They receive the text to be processed.</li>
+<li><strong>Resend:</strong> used to email saved work items, only to the controller's own address.</li>
+<li><strong>Search, news and translation:</strong> Tavily, Google News and Google Translate. They receive the search terms or the text to be translated.</li>
+<li><strong>Maps and satellite imagery:</strong> OpenStreetMap (Nominatim), NASA, Copernicus and Esri. They receive place names, coordinates and dates.</li>
+<li><strong>Other data sources:</strong> these include Wikidata, X, Telegram and RSS services, from which the application retrieves public content.</li>
+</ul>
+<p>The application code uses the Google Drive <code>drive.file</code> permission scope, which allows the application to manage files it creates or opens through the application. Access can be revoked in the security settings of the Google Account.</p>
+<p>Some providers may also process data outside the European Economic Area, for example in the United States. Such transfers are subject to the contractual terms and safeguards of the provider concerned.</p>
+<p>Data handled by providers is also subject to their own privacy and retention terms. The controller does not claim full control over processing or logging within external providers' infrastructure.</p>
+
+<h2>5. Retention</h2>
+<ul>
+<li><strong>Hugging Face storage:</strong> the research database and media files are retained for as long as they are needed to restore and test previous work. They are deleted by removing the relevant files from storage.</li>
+<li><strong>Google Drive:</strong> archived results remain until the operator deletes them.</li>
+<li><strong>External providers' logs and technical data:</strong> retention is determined by each provider's own policies.</li>
+</ul>
+<p>The current application does not apply one universal automatic deletion period to all data categories.</p>
+
+<h2>6. Access and security</h2>
+<p>The application runs in a Hugging Face Space. The Space's public status does not mean that the access-code-protected application interface is freely available for use. A separate access code is required to use its features. The access code is stored as a secret in the runtime environment settings.</p>
+<p>The Google Drive archive is held in the controller's own account and is not shared with others. Use of online services nevertheless involves technical access associated with the providers' infrastructure.</p>
+
+<h2>7. Data-subject requests</h2>
+<p>Subject to the conditions set by law, individuals whose personal data the application processes may:</p>
+<ul>
+<li>ask for information about their data and access to it;</li>
+<li>ask for the data to be corrected or erased, or for its processing to be restricted;</li>
+<li>object to processing based on legitimate interests.</li>
+</ul>
+<p>Requests can be sent to the email address above and are normally answered within one month. The request should identify the relevant content and the action sought.</p>
+<p>Individuals may also lodge a complaint with a data protection supervisory authority, in particular in the EU Member State where they live or work, or where the alleged infringement took place.</p>
+<p>The application does not make automated decisions about individuals.</p>
+<p>The application primarily processes publicly accessible sources. The controller cannot remove or change content on an external source website on behalf of its publisher.</p>
+
+<h2>8. Changes to this notice</h2>
+<p>This notice may be updated when the application's operation or data-processing practices change. The version currently published is the applicable version.</p>
+<footer><small>V4 OSINT Archive · Contact: <a href="mailto:csoreszoli@gmail.com">csoreszoli@gmail.com</a></small></footer>
+</main>
+<script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1bd8e3344d5b414384cbcbf011b48b8b"}'></script>
+<script src="a11y.js" defer></script>
+</body></html>
