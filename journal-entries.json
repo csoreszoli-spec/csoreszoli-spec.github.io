@@ -3,6 +3,58 @@
   "description": "Központi fejlesztési napló-adattár. Új bejegyzéseknél a dátum ISO 8601 formátumú (YYYY-MM-DD). A korábbi, dátum nélküli bejegyzések eredeti formájukban maradnak a projektoldalakon.",
   "entries": [
     {
+      "id": "ai-music-video-studio-2026-12-26-v1-15-1",
+      "project": "ai-music-video-studio",
+      "date": "2026-12-26",
+      "kind": "DEVELOPMENT",
+      "version": "v1.15.1",
+      "title": "Az AI most már megkérdezi, jó lesz-e",
+      "summary": "Klipválogató érkezett: végre megnézhetem, mit talált a program, mielőtt a karácsonyi dalom elindul egy villamos vezetőfülkéjéből.",
+      "body": "Csináltam egy videót a karácsonyi dalom magyar változatához. A barátságról szól, két népről, hóesésről, szeretetről. A program elolvasta, átérezte, majd nyitóképnek kiválasztott egy villamost. Belülről. Tizenöt másodpercig.\n\nA „Tartson örökké ez a barátság” sorhoz pedig elvitt minket Kijevbe, mert áll ott egy emlékmű, amit a Barátság ívének hívtak. Logikus. Csak nem magyar, nem lengyel, és nem is karácsony.\n\n🎬 Újdonságok\n\n- Klipválogató: a program megmutatja, mit talált, és ha nem jó, kérhetek másikat. Addig nyomkodom, amíg egyikünk feladja.\n- Saját keresés: ha a gépnek elfogy az ötlete, beírom, mit szeretnék. A „krakow winter” például kizárólag havas tájakat adott. Krakkó biztos ott volt valamelyik alatt.\n- Második ország: egy magyar–lengyel dalban mostantól lengyelek is vannak. Forradalmi.\n- Villamosstop: ünnepi dalban tömegközlekedés csak külön kérésre.\n\n🔧 Javítások\n\n- Az első feliratsor nem előzi meg az éneket. Türelmetlen volt, megértem.\n- A „Mindig együtt.” korábban eltűnt, mielőtt elénekelték volna. Ennél ironikusabb hibám még nem volt.\n- A v1.15 az első klip után összeomlott, ezért rögtön lett v1.15.1 is. A legrövidebb életű verzióm, nyugodjék békében.\n\nA végeredményben ott van Budapest, Varsó, Gdańsk, egy hócsata és egy valódi varsói híd. A hóval borított csokilabradort, aki forró csoki helyett érkezett, sajnos elveszítettük. Hiányzik.\n\nJó hülyének lenni!? 🤣\n\nRégen a gép döntött helyettem, és utólag bosszankodtam. Most én döntök, és közben bosszankodom. Ezt hívják fejlődésnek. 🤣",
+      "testing": "Klipválogató galéria cserével, visszalépéssel és saját kereséssel; második ország a helyi klipekhez; pontosabb első és utolsó feliratsor. Egy teljes, négy és fél perces videóval élesben is kipróbálva.",
+      "next": "A személyre szabható feliratok. Meg egy labrador, ha lesz rá ürügy.",
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/journal/ai-music-video-studio-v1-15-gdansk.webp",
+          "alt": {
+            "hu": "Képkocka a videóból: Gdańsk kivilágított kikötője este, a fények tükröződnek a vízen. A felirat: „Tartson örökké ez a barátság”.",
+            "pl": "Kadr z filmu: oświetlone nabrzeże w Gdańsku wieczorem, światła odbijają się w wodzie. Napis po węgiersku: „Tartson örökké ez a barátság” (Niech ta przyjaźń trwa wiecznie).",
+            "en": "A frame from the video: Gdańsk’s illuminated waterfront in the evening, with lights reflected in the water. The Hungarian subtitle reads “Tartson örökké ez a barátság” (May this friendship last forever)."
+          },
+          "caption": {
+            "hu": "Gdańsk, ahová villamossal sosem jutottunk volna el.",
+            "pl": "Gdańsk, do którego tym tramwajem nigdy byśmy nie dojechali.",
+            "en": "Gdańsk, where that tram would never have taken us."
+          },
+          "placement": "after-first-paragraph"
+        }
+      ],
+      "i18n": {
+        "hu": {
+          "title": "Az AI most már megkérdezi, jó lesz-e",
+          "summary": "Klipválogató érkezett: végre megnézhetem, mit talált a program, mielőtt a karácsonyi dalom elindul egy villamos vezetőfülkéjéből.",
+          "body": "Csináltam egy videót a karácsonyi dalom magyar változatához. A barátságról szól, két népről, hóesésről, szeretetről. A program elolvasta, átérezte, majd nyitóképnek kiválasztott egy villamost. Belülről. Tizenöt másodpercig.\n\nA „Tartson örökké ez a barátság” sorhoz pedig elvitt minket Kijevbe, mert áll ott egy emlékmű, amit a Barátság ívének hívtak. Logikus. Csak nem magyar, nem lengyel, és nem is karácsony.\n\n🎬 Újdonságok\n\n- Klipválogató: a program megmutatja, mit talált, és ha nem jó, kérhetek másikat. Addig nyomkodom, amíg egyikünk feladja.\n- Saját keresés: ha a gépnek elfogy az ötlete, beírom, mit szeretnék. A „krakow winter” például kizárólag havas tájakat adott. Krakkó biztos ott volt valamelyik alatt.\n- Második ország: egy magyar–lengyel dalban mostantól lengyelek is vannak. Forradalmi.\n- Villamosstop: ünnepi dalban tömegközlekedés csak külön kérésre.\n\n🔧 Javítások\n\n- Az első feliratsor nem előzi meg az éneket. Türelmetlen volt, megértem.\n- A „Mindig együtt.” korábban eltűnt, mielőtt elénekelték volna. Ennél ironikusabb hibám még nem volt.\n- A v1.15 az első klip után összeomlott, ezért rögtön lett v1.15.1 is. A legrövidebb életű verzióm, nyugodjék békében.\n\nA végeredményben ott van Budapest, Varsó, Gdańsk, egy hócsata és egy valódi varsói híd. A hóval borított csokilabradort, aki forró csoki helyett érkezett, sajnos elveszítettük. Hiányzik.\n\nJó hülyének lenni!? 🤣\n\nRégen a gép döntött helyettem, és utólag bosszankodtam. Most én döntök, és közben bosszankodom. Ezt hívják fejlődésnek. 🤣",
+          "testing": "Klipválogató galéria cserével, visszalépéssel és saját kereséssel; második ország a helyi klipekhez; pontosabb első és utolsó feliratsor. Egy teljes, négy és fél perces videóval élesben is kipróbálva.",
+          "next": "A személyre szabható feliratok. Meg egy labrador, ha lesz rá ürügy."
+        },
+        "pl": {
+          "title": "AI wreszcie pyta mnie o zdanie",
+          "summary": "Jest wybór klipów: wreszcie mogę zobaczyć, co znalazł program, zanim moja świąteczna piosenka ruszy z kabiny motorniczego.",
+          "body": "Zrobiłem teledysk do węgierskiej wersji mojej świątecznej piosenki. Jest o przyjaźni, o dwóch narodach, o padającym śniegu i o miłości. Program przeczytał tekst, wczuł się i na otwarcie wybrał tramwaj. Od środka. Na piętnaście sekund.\n\nA do słów o przyjaźni, która ma trwać wiecznie, zabrał nas do Kijowa, bo stoi tam pomnik, który nazywano Łukiem Przyjaźni. Logiczne. Tylko że to ani Węgry, ani Polska, ani Boże Narodzenie.\n\n🎬 Nowości\n\n- Wybór klipów: program pokazuje, co znalazł, a jeśli mi się nie podoba, proszę o inny klip. Klikam tak długo, aż jedno z nas się podda.\n- Własne wyszukiwanie: gdy maszynie kończą się pomysły, wpisuję, czego chcę. Na „krakow winter” dostałem wyłącznie zaśnieżone krajobrazy. Kraków na pewno był pod którymś z nich.\n- Drugi kraj: w piosence węgiersko-polskiej od teraz są też Polacy. Rewolucja.\n- Zakaz tramwajów: w świątecznej piosence komunikacja miejska tylko na specjalne życzenie.\n\n🔧 Poprawki\n\n- Pierwszy wers napisów nie wyprzedza już śpiewu. Był niecierpliwy, rozumiem go.\n- Napis „Zawsze razem” (po węgiersku „Mindig együtt.”) znikał, zanim ktokolwiek zdążył to zaśpiewać. Bardziej ironicznego błędu jeszcze nie miałem.\n- Wersja 1.15 padła po pierwszym klipie, więc od razu powstała 1.15.1. To moja najkrócej żyjąca wersja, niech spoczywa w pokoju.\n\nW gotowym filmie są Budapeszt, Warszawa, Gdańsk, bitwa na śnieżki i prawdziwy warszawski most. Czekoladowego labradora w śniegu, który zjawił się zamiast gorącej czekolady, niestety straciliśmy. Brakuje mi go.\n\nCzy fajnie być wariatem!? 🤣\n\nKiedyś maszyna decydowała za mnie, a ja denerwowałem się po fakcie. Teraz decyduję sam i denerwuję się na bieżąco. To się nazywa postęp. 🤣",
+          "testing": "Galeria klipów z wymianą, cofaniem i własnym wyszukiwaniem; drugi kraj dla lokalnych ujęć; dokładniejszy pierwszy i ostatni wers napisów. Sprawdzone w praktyce na pełnym, czteroipółminutowym filmie.",
+          "next": "Napisy, które można dopasować do siebie. I labrador, jeśli znajdzie się pretekst."
+        },
+        "en": {
+          "title": "The AI now asks if I like it",
+          "summary": "The clip picker has arrived: at last I can see what the program found before my Christmas song sets off from a tram driver’s cab.",
+          "body": "I made a video for the Hungarian version of my Christmas song. It’s about friendship, two nations, falling snow and love. The program read the lyrics, felt them deeply, and picked a tram for the opening shot. From the inside. For fifteen seconds.\n\nFor the line “may this friendship last forever” it took us to Kyiv, because there is a monument there that used to be called the Friendship Arch. Logical. Just not Hungarian, not Polish, and not Christmas.\n\n🎬 What’s new\n\n- Clip picker: the program shows me what it found, and if I don’t like it, I ask for another. I keep pressing until one of us gives up.\n- My own search: when the machine runs out of ideas, I type in what I want. “krakow winter”, for example, returned nothing but snowy landscapes. Kraków was surely under one of them.\n- Second country: a Hungarian–Polish song now has Poles in it too. Revolutionary.\n- Tram ban: public transport in festive songs by special request only.\n\n🔧 Fixes\n\n- The first subtitle no longer gets ahead of the singing. It was impatient. I understand.\n- The line “Always together” (“Mindig együtt.” in Hungarian) used to vanish before anyone had sung it. I’ve never had a more ironic bug.\n- v1.15 crashed right after the first clip, so v1.15.1 followed immediately. My shortest-lived version. May it rest in peace.\n\nThe finished video has Budapest, Warsaw, Gdańsk, a snowball fight and a genuine Warsaw bridge. Sadly, we lost the snow-covered chocolate Labrador that turned up instead of hot chocolate. I miss that dog.\n\nIs it good to be crazy!? 🤣\n\nThe machine used to decide for me, and I got annoyed afterwards. Now I decide, and get annoyed as I go. That’s called progress. 🤣",
+          "testing": "Clip gallery with replacement, undo and custom search; a second country for local footage; more accurate first and last subtitle lines. Tried in real use on a full four-and-a-half-minute video.",
+          "next": "Customisable subtitles. And a Labrador, if I can find an excuse."
+        }
+      }
+    },
+    {
       "id": "nem-az-en-cirkuszom-2026-12-26-v1",
       "project": "nem-az-en-cirkuszom",
       "date": "2026-12-26",
