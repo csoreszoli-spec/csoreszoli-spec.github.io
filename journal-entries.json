@@ -52,7 +52,7 @@
       "media": [
         {
           "type": "image",
-          "src": "/assets/journal/ai-music-video-studio-v1-14-title-fonts.png",
+          "src": "assets/journal/ai-music-video-studio-v1-14-title-fonts.png",
           "alt": {
             "hu": "A videócím 20 betűtípus- és stílusváltozata egy képen, köztük kézírásos, vastag, körvonalas és háttérsávos megoldások.",
             "pl": "Zestawienie 20 wariantów krojów pisma i stylów tytułu wideo, w tym pisma odręcznego, pogrubienia, obrysu i tła.",
@@ -62,7 +62,8 @@
             "hu": "A főcím új ruhatára: néhány a 20 betűtípus- és stílusváltozat közül.",
             "pl": "Nowa garderoba tytułu: kilka spośród 20 wariantów kroju pisma i stylu.",
             "en": "The title’s new wardrobe: a few of the 20 font and style variations."
-          }
+          },
+          "placement": "after-first-paragraph"
         }
       ],
       "i18n": {
