@@ -3,6 +3,58 @@
   "description": "Központi fejlesztési napló-adattár. Új bejegyzéseknél a dátum ISO 8601 formátumú (YYYY-MM-DD). A korábbi, dátum nélküli bejegyzések eredeti formájukban maradnak a projektoldalakon.",
   "entries": [
     {
+      "id": "szinkronhid-2026-12-27-v1-0",
+      "project": "szinkronhid",
+      "date": "2026-12-27",
+      "kind": "DEVELOPMENT",
+      "version": "v1.0",
+      "title": "A videóm megtanult lengyelül. Én még mindig nem.",
+      "summary": "Összehoztam a feliratozómat a HangHíddal. A gyerek neve SzinkronHíd: kap egy videót meg a lefordított feliratát, és elmondja egy másik nyelven.",
+      "body": "Volt két programom. Az egyik lefordítja a videóimat, és ráírja a feliratot. A másik lengyelül beszél helyettem, ha megszólalni kell. Jó ideig éltek egymás mellett, és egyiküknek sem jutott eszébe bemutatkozni a másiknak.\n\nÖsszehoztam őket. A gyerek neve SzinkronHíd.\n\n🎬 Mit tud?\n\n- Kap egy videót meg a lefordított feliratát, és felolvassa. A megfelelő időben, nem csak úgy bele a világba.\n- Hangalámondás: az eredeti hang halkan ott marad alatta. A lengyelek ezen nőttek fel, náluk ez a lektor.\n- Szinkron: az eredeti beszéd eltűnik, a zene marad.\n- Ha egy mondat nem fér bele az időbe, nem kezd el hadarni. Megmondja, melyik az, és mennyit húzzak belőle. Ezt pár ismerősömnek is beépíteném.\n\n🔧 Ahogy indult\n\n- Priváttá tettem, hogy idegenek ne férjenek hozzá. Annyira jól sikerült, hogy én sem.\n- Amikor végre bejutottam a telefonomon, a program helyett egy óriási narancssárga logó fogadott. Modern művészetnek elment volna.\n- Dalt ne adj neki. Kiveszi belőle az éneket, és felolvassa a szöveget.\n\n🎧 Az első mondat\n\nKerestem hozzá egy random videót, erre a program feliratot kért. A saját programom. Tőlem.\n\nAztán megszólalt. Egy talkshow vendége folyékonyan beszélt lengyelül, és a riporter is, ugyanazon a női hangon. A szakálla kicsit rontott az összhatáson.\n\nA magyar neveket lengyelesen ejti, náluk ugyanis az „sz” az „s”. Szabó úr, elnézést kérek előre is.",
+      "testing": "",
+      "next": "Több szereplő, külön hanggal. Mert most mindenki ugyanazon a hangon beszél, a kutya is.\n\nNincs programod valamire? Hát, csinálj egyet! :D",
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/journal/szinkronhid-v1-0-hang.webp",
+          "alt": {
+            "hu": "A SzinkronHíd kezelőfelülete telefonon: a felirat nyelve lengyel, a hang Zofia, alatta az első mondat öt másodperces hangmintája.",
+            "pl": "Interfejs programu SzinkronHíd na telefonie: język napisów polski, głos Zofia, poniżej pięciosekundowa próbka pierwszego zdania.",
+            "en": "The SzinkronHíd interface on a phone: subtitle language Polish, voice Zofia, and below it a five-second sample of the first sentence."
+          },
+          "caption": {
+            "hu": "Zofia első öt másodperce.",
+            "pl": "Pierwsze pięć sekund Zofii.",
+            "en": "Zofia’s first five seconds."
+          },
+          "placement": "after-first-paragraph"
+        }
+      ],
+      "i18n": {
+        "hu": {
+          "title": "A videóm megtanult lengyelül. Én még mindig nem.",
+          "summary": "Összehoztam a feliratozómat a HangHíddal. A gyerek neve SzinkronHíd: kap egy videót meg a lefordított feliratát, és elmondja egy másik nyelven.",
+          "body": "Volt két programom. Az egyik lefordítja a videóimat, és ráírja a feliratot. A másik lengyelül beszél helyettem, ha megszólalni kell. Jó ideig éltek egymás mellett, és egyiküknek sem jutott eszébe bemutatkozni a másiknak.\n\nÖsszehoztam őket. A gyerek neve SzinkronHíd.\n\n🎬 Mit tud?\n\n- Kap egy videót meg a lefordított feliratát, és felolvassa. A megfelelő időben, nem csak úgy bele a világba.\n- Hangalámondás: az eredeti hang halkan ott marad alatta. A lengyelek ezen nőttek fel, náluk ez a lektor.\n- Szinkron: az eredeti beszéd eltűnik, a zene marad.\n- Ha egy mondat nem fér bele az időbe, nem kezd el hadarni. Megmondja, melyik az, és mennyit húzzak belőle. Ezt pár ismerősömnek is beépíteném.\n\n🔧 Ahogy indult\n\n- Priváttá tettem, hogy idegenek ne férjenek hozzá. Annyira jól sikerült, hogy én sem.\n- Amikor végre bejutottam a telefonomon, a program helyett egy óriási narancssárga logó fogadott. Modern művészetnek elment volna.\n- Dalt ne adj neki. Kiveszi belőle az éneket, és felolvassa a szöveget.\n\n🎧 Az első mondat\n\nKerestem hozzá egy random videót, erre a program feliratot kért. A saját programom. Tőlem.\n\nAztán megszólalt. Egy talkshow vendége folyékonyan beszélt lengyelül, és a riporter is, ugyanazon a női hangon. A szakálla kicsit rontott az összhatáson.\n\nA magyar neveket lengyelesen ejti, náluk ugyanis az „sz” az „s”. Szabó úr, elnézést kérek előre is.",
+          "testing": "",
+          "next": "Több szereplő, külön hanggal. Mert most mindenki ugyanazon a hangon beszél, a kutya is.\n\nNincs programod valamire? Hát, csinálj egyet! :D"
+        },
+        "pl": {
+          "title": "Mój film nauczył się polskiego. Ja nadal nie.",
+          "summary": "Poznałem ze sobą dwa moje programy: ten od napisów i HangHíd. Dziecko nazywa się SzinkronHíd: dostaje film i przetłumaczone napisy, a potem opowiada wszystko w innym języku.",
+          "body": "Miałem dwa programy. Jeden tłumaczy moje filmy i dodaje napisy. Drugi mówi za mnie po polsku, kiedy trzeba się odezwać. Długo mieszkały obok siebie i żadnemu nie przyszło do głowy, żeby się drugiemu przedstawić.\n\nWięc je sobie przedstawiłem. Dziecko nazywa się SzinkronHíd, czyli „most dubbingowy”.\n\n🎬 Co potrafi?\n\n- Dostaje film i przetłumaczone napisy, a potem czyta je na głos. We właściwym momencie, a nie kiedy mu się zachce.\n- Lektor: oryginalny głos zostaje cicho w tle. Wam nie muszę tego tłumaczyć, wy na tym wyrośliście.\n- Dubbing: oryginalna mowa znika, muzyka zostaje.\n- Jeśli zdanie nie mieści się w czasie, program nie zaczyna trajkotać. Mówi, które to zdanie i o ile mam je skrócić. Paru znajomym też bym to wbudował.\n\n🔧 Jak to się zaczęło\n\n- Ustawiłem program jako prywatny, żeby nie dostał się do niego nikt obcy. Udało się tak dobrze, że ja też się nie dostałem.\n- Kiedy wreszcie wszedłem na niego z telefonu, zamiast programu powitało mnie ogromne pomarańczowe logo. Jako sztuka nowoczesna by przeszło.\n- Piosenek mu nie dawaj. Wycina śpiew i odczytuje tekst.\n\n🎧 Pierwsze zdanie\n\nZnalazłem do testu przypadkowy film, a program poprosił o napisy. Mój własny program. Mnie.\n\nA potem przemówił. Gość talk-show mówił płynnie po polsku, prowadzący też, tym samym kobiecym głosem. Jego broda trochę psuła efekt.\n\nWęgierskie nazwiska czyta po polsku, a przecież węgierskie „sz” to polskie „s”. Panie Szabó, z góry przepraszam.",
+          "testing": "",
+          "next": "Kilka postaci, każda z własnym głosem. Bo na razie wszyscy mówią tym samym, pies też.\n\nNie masz programu do czegoś? No to zrób sobie jeden! :D"
+        },
+        "en": {
+          "title": "My video learned Polish. I still haven’t.",
+          "summary": "I introduced my subtitler to HangHíd. Their child is called SzinkronHíd: it takes a video and its translated subtitles, and says it all in another language.",
+          "body": "I had two programs. One translates my videos and adds subtitles. The other speaks Polish for me when something has to be said out loud. They lived side by side for quite a while, and it never occurred to either of them to say hello.\n\nSo I introduced them. The child is called SzinkronHíd, which means “dubbing bridge”.\n\n🎬 What can it do?\n\n- It takes a video and its translated subtitles, and reads them aloud. At the right moment, not whenever it feels like it.\n- Voice-over: the original voice stays quietly underneath. Poles grew up on this; they call it the lektor.\n- Dubbing: the original speech disappears, the music stays.\n- If a sentence doesn’t fit, it doesn’t start gabbling. It tells me which one it is and how much to cut. I know a few people I’d like to install this in.\n\n🔧 How it started\n\n- I made it private so strangers couldn’t get in. It worked so well that neither could I.\n- When I finally got in on my phone, a gigantic orange logo greeted me instead of the program. It could have passed for modern art.\n- Don’t give it songs. It takes out the singing and reads the lyrics aloud.\n\n🎧 The first sentence\n\nI found a random video to test it with, and the program asked for subtitles. My own program. Asked me.\n\nThen it spoke. A talk show guest was speaking fluent Polish, and so was the host, in the same female voice. His beard spoiled the effect a little.\n\nIt reads Hungarian names the Polish way, where “sz” sounds like “sh” instead of “s”. Mr Szabó, my apologies in advance.",
+          "testing": "",
+          "next": "Several speakers, each with their own voice. Because right now everyone sounds the same, including the dog.\n\nNo program for something? Well, make one! :D"
+        }
+      }
+    },
+    {
       "id": "ai-music-video-studio-2026-12-26-v1-15-1",
       "project": "ai-music-video-studio",
       "date": "2026-12-26",
