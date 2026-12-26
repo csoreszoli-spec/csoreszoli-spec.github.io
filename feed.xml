@@ -1,6 +1,14 @@
 <?xml version='1.0' encoding='utf-8'?>
 <rss xmlns:ns0="http://www.w3.org/2005/Atom" version="2.0">
   <channel>
+    <item>
+      <title>Mégis az én cirkuszom</title>
+      <link>https://csorike.eu/projects/nem-az-en-cirkuszom/#nem-az-en-cirkuszom-2026-12-26-v1</link>
+      <guid isPermaLink="true">https://csorike.eu/projects/nem-az-en-cirkuszom/#nem-az-en-cirkuszom-2026-12-26-v1</guid>
+      <pubDate>Sat, 26 Dec 2026 12:00:00 +0100</pubDate>
+      <description>HU: Elkészült a „Nem az én cirkuszom”, egy magyar–lengyel szólásjáték 28 mondással, három nyelven. Dolgozott rajta három AI, egy ember és egy majom. A majom volt a legmegbízhatóbb. PL: Gotowe: „Nie mój cyrk”, węgiersko-polska gra w powiedzenia, 28 powiedzeń w trzech językach. Pracowały nad nią trzy sztuczne inteligencje, jeden człowiek i jedna małpka. Najbardziej niezawodna była małpka. EN: “Not My Circus” is ready: a Hungarian–Polish game of sayings with 28 of them, in three languages. Three AIs, one human and one monkey worked on it. The monkey was the most reliable.</description>
+      <category>Nem az én cirkuszom</category>
+    </item>
     <item><title>Két nap, tizenkét verzió és egy VibeCheck, amely végre megtanult számolni</title><link>https://csorike.eu/projects/vibecheck-hu/#vibecheck-hu-2026-12-24-v2-0-3</link><guid isPermaLink="true">https://csorike.eu/projects/vibecheck-hu/#vibecheck-hu-2026-12-24-v2-0-3</guid><pubDate>Thu, 24 Dec 2026 00:00:00 +0100</pubDate><description>HU: A 1.7.2-es kísérlettől a 2.0.3-as verzióig: gyorsabb futás, modulárisabb felépítés, pontos költségmérés, forráskritika és óvatosabb beszélőfelismerés. | PL: Od eksperymentu 1.7.2 do wersji 2.0.3: szybsze przetwarzanie, modułowa architektura, dokładny pomiar kosztów, krytyczna ocena źródeł i ostrożniejsze rozpoznawanie rozmówców. | EN: From the 1.7.2 experiment to version 2.0.3: faster processing, a more modular structure, accurate cost tracking, source criticism and more cautious speaker recognition.</description><category>VibeCheck-HU</category></item><item>
       <title>Két nép közös története egy térképen</title>
       <link>https://csorike.eu/projects/bratanki-terkep/#bratanki-terkep-2026-12-25-v1</link>
@@ -13,7 +21,7 @@
     <link>https://csorike.eu/</link>
     <description>Értesítések a csorike.eu projektjeinek fejlesztési naplóiban megjelenő új bejegyzésekről.</description>
     <language>hu</language>
-    <lastBuildDate>Fri, 25 Dec 2026 00:00:00 +0100</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 12:00:00 +0100</lastBuildDate>
     <ns0:link href="https://csorike.eu/feed.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Újrakezdtem. A VibeCheck közben megint kinőtte az eredeti ötletet</title>

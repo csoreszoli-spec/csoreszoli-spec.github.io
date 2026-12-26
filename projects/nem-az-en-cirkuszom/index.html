@@ -5,7 +5,7 @@
 <meta name="description" content="Magyar–lengyel szólásjáték: szó szerint lefordítva kapod, te kitalálod, mit jelent.">
 <link rel="canonical" href="https://csorike.eu/projects/nem-az-en-cirkuszom/">
 <meta property="og:type" content="website"><meta property="og:url" content="https://csorike.eu/projects/nem-az-en-cirkuszom/"><meta property="og:image" content="https://csorike.eu/projects/nem-az-en-cirkuszom/og-nem-az-en-cirkuszom.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Kalapos majom egy cirkuszi sátorban, mellette a játék címe magyarul és lengyelül"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://csorike.eu/projects/nem-az-en-cirkuszom/og-nem-az-en-cirkuszom.png"><meta property="og:title" content="Nem az én cirkuszom"><meta property="og:description" content="Magyar–lengyel szólásjáték · Węgiersko-polska gra w powiedzenia">
-<link rel="icon" href="../../favicon.ico"><link rel="stylesheet" href="../../a11y.css?v=2">
+<link rel="icon" href="../../favicon.ico"><link rel="stylesheet" href="../../a11y.css?v=3">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
@@ -59,6 +59,31 @@ h1{font-size:clamp(32px,5.4vw,52px);line-height:1.05;letter-spacing:-.045em;marg
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 @media(max-width:700px){.ring{grid-template-columns:minmax(0,1fr);padding-top:4px;gap:8px}.monkey{width:118px}.canopy{height:44px}.book ul{grid-template-columns:minmax(0,1fr)}main{padding-top:20px}.lead{margin-bottom:18px}.acts .btn{flex:1 1 auto;justify-content:center}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;scroll-behavior:auto!important}}
+.dev-journal{margin:44px 0 0;padding:clamp(20px,3vw,34px);border:1px solid var(--line);border-radius:16px;background:#0d1925}
+.dev-journal .journal-eyebrow{color:var(--teal);font-size:12px;font-weight:800;letter-spacing:.12em}
+.dev-journal h2{font-size:clamp(25px,3vw,34px);line-height:1.15;margin:7px 0 8px}
+.dev-journal .journal-intro{color:var(--dim);max-width:72ch;margin:0 0 22px}
+.journal-calendar-wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin:0 0 16px}
+.journal-calendar-wrap h3{margin:0;font-size:17px}
+.journal-calendar-controls{display:flex;align-items:center;gap:8px}
+.journal-calendar-controls button{min-width:42px;min-height:42px;border:1px solid #2adbd280;border-radius:8px;background:transparent}
+#bratankiJournalMonth{min-width:145px;text-align:center;font-weight:700}
+.journal-calendar{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:5px;margin-bottom:20px}
+.journal-weekday,.journal-calendar-day{display:grid;place-items:center;min-height:38px;border-radius:7px;font-size:14px}
+.journal-weekday{color:var(--dim);font-weight:700}
+.journal-calendar-day{background:#142331;color:var(--dim)}
+.journal-calendar-day.has-entry{background:var(--teal);color:#061116;font-weight:800;border:0;cursor:pointer}
+.journal-calendar-day.has-entry:focus-visible,.journal-calendar-controls button:focus-visible{outline:3px solid #65eee0;outline-offset:3px}
+.br-journal-entry{border-top:1px solid var(--line);padding-top:18px;margin-top:8px}
+.br-journal-meta{font-size:13px;color:var(--teal);font-weight:700;margin-bottom:8px}
+.br-journal-entry h3{font-size:21px;line-height:1.25;margin:0 0 8px}
+.br-journal-entry p{margin:0 0 12px;white-space:pre-line}
+.br-journal-entry h4{font-size:15px;margin:18px 0 7px;color:#f2c14e}
+html.a11y-reading body .journal-calendar-day.has-entry{background:#0645ad!important;color:#fff!important}
+.br-journal-archive[hidden]{display:none!important}
+.br-journal-archive{display:inline-block;margin-top:12px;color:var(--teal);text-underline-offset:4px}
+@media(max-width:480px){.dev-journal{padding:16px}.journal-calendar{gap:3px}.journal-weekday,.journal-calendar-day{min-height:34px;font-size:12px}}
+.br-journal-entry{scroll-margin-top:16px;outline-offset:8px}
 html.a11y-reading :is(.answers button,.pick button,.btn,.tent,.dots i){border-color:#5d6973!important}html.a11y-reading .answers .ok:disabled{border:3px solid #17212b!important}html.a11y-reading .answers .no:disabled{border:3px dashed #17212b!important}html.a11y-reading .dots .ok{background-color:#17212b!important}
 </style></head>
 <body><a class="a11y-skip-link" href="#main-content" data-t="skip">Ugrás a játékhoz</a>
@@ -88,6 +113,23 @@ html.a11y-reading :is(.answers button,.pick button,.btn,.tent,.dots i){border-co
 <div class="pick" id="pick" role="group"></div>
 <details class="book" id="book"><summary data-t="book">Szólástár (vigyázat, itt vannak a megoldások!)</summary><ul id="list"></ul></details>
 <p class="note"><span data-t="send">Ismersz egy jó szólást, vagy hibát találtál?</span> <a href="https://x.com/csorike1520" target="_blank" rel="noreferrer" data-t="sendLink">Írj nekem X-en!</a></p>
+<section class="dev-journal" aria-labelledby="cirkuszJournalTitle">
+  <div class="journal-eyebrow" data-journal-label>FEJLESZTÉSI NAPLÓ</div>
+  <h2 id="cirkuszJournalTitle" data-journal-title>A cirkusz naplója</h2>
+  <p class="journal-intro" data-journal-intro>Így készült a játék: ötletek, hibák, AI-viták és egy majom.</p>
+  <div class="journal-calendar-wrap">
+    <h3 id="cirkuszJournalCalendarTitle">Bejegyzések naptára</h3>
+    <div class="journal-calendar-controls">
+      <button type="button" id="cirkuszJournalPrev" aria-label="Előző hónap">‹</button>
+      <span id="cirkuszJournalMonth" aria-live="polite"></span>
+      <button type="button" id="cirkuszJournalNext" aria-label="Következő hónap">›</button>
+    </div>
+  </div>
+  <p class="journal-intro" id="cirkuszJournalHelp">A megjelölt napokon naplóbejegyzés található.</p>
+  <div class="journal-calendar" id="cirkuszJournalCalendar" role="group" aria-labelledby="cirkuszJournalCalendarTitle"></div>
+  <div id="cirkuszJournalEntries" aria-live="polite"></div>
+  <a class="br-journal-archive" id="cirkuszJournalArchive" href="../../journal-archive.html?project=nem-az-en-cirkuszom" hidden>Összes fejlesztési bejegyzés</a>
+</section>
 </main>
 <footer><span>© 2026 csorike</span><a class="back" href="https://x.com/csorike1520" target="_blank" rel="noreferrer">X / @csorike1520 ↗</a></footer>
 <div class="sr" aria-live="polite" id="live"></div>
@@ -196,4 +238,4 @@ $("pick").addEventListener("click",e=>{const b=e.target.closest("[data-f]");if(!
 document.addEventListener("keydown",e=>{if(e.ctrlKey||e.metaKey||e.altKey)return;const i="abc".indexOf(e.key.toLowerCase());if(e.key.length===1&&i>=0){const b=$("answer-"+i);if(b&&!b.disabled)b.click()}});
 $("canopy").innerHTML=Array.from({length:12},(_,i)=>`<path d="M${i*100} 0h100v34a50 28 0 0 1-100 0z" fill="${i%2?"#e8f0f5":"#1fb8b0"}"/><path d="M${i*100+70} 0h30v34a50 28 0 0 1-30 23z" fill="#04101a" opacity=".22"/>`).join("");
 setLang(lang)}
-</script><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1bd8e3344d5b414384cbcbf011b48b8b"}'></script><script src="../../a11y.js" defer></script></body></html>
+</script><script src="../../journal-entries.js?v=20261226b"></script><script src="cirkusz-journal.js?v=1"></script><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1bd8e3344d5b414384cbcbf011b48b8b"}'></script><script src="../../a11y.js" defer></script></body></html>

@@ -3,6 +3,42 @@
   "description": "Központi fejlesztési napló-adattár. Új bejegyzéseknél a dátum ISO 8601 formátumú (YYYY-MM-DD). A korábbi, dátum nélküli bejegyzések eredeti formájukban maradnak a projektoldalakon.",
   "entries": [
     {
+      "id": "nem-az-en-cirkuszom-2026-12-26-v1",
+      "project": "nem-az-en-cirkuszom",
+      "date": "2026-12-26",
+      "kind": "DEVELOPMENT",
+      "version": "v1.0",
+      "title": "Mégis az én cirkuszom",
+      "summary": "Elkészült a „Nem az én cirkuszom”, egy magyar–lengyel szólásjáték 28 mondással, három nyelven. Dolgozott rajta három AI, egy ember és egy majom. A majom volt a legmegbízhatóbb.",
+      "body": "A lengyel azt mondja: „Nie mój cyrk, nie moje małpy”. Nem az én cirkuszom, nem az én majmaim. Gondoltam, ebből jó játék lenne. Aztán rájöttem, hogy nem tudok lengyelül, a lengyel ismerőseim meg magyarul. A cirkusz ment a talonba.\n\nEgy napig bírta.\n\n🎪 A játék egyszerű: szó szerint lefordítva kapsz egy szólást, és kitalálod, mit jelent. „Mustár ebéd után.” „Elefánt lépett a fülére.” A lengyelek közben azon törik a fejüket, miért nincs kolbászból a kerítés.\n\n🤖 A lengyel szövegeket átnézettem a ChatGPT-vel. Szépen kijavította a felületet, aztán a rokon szólásokat rossz válasznak nézte, és tízet elrontott. Marci, aki Hevesen köztudottan jól él, nála reggeltől estig dolgozott.\n\n✨ Jött a Gemini, neki jobb a lengyelje. Marci visszakapta a jólétét, cserébe a mustárból lett majdnem londoni polgármesteri felvonulás.\n\n🧑‍⚖️ A Claude döntőbíróskodott. Három AI vitatkozott lengyel közmondásokon, én meg ültem középen, és egyik nyelvükön sem értettem, ki nyer.\n\n🐒 Van egy majom is, kalapban. Ha eltalálod, örül. Ha nem, úgy néz rád, mint anyám, amikor megmondtam, hogy programozni fogok.\n\nSzóval mégis az én cirkuszom. És úgy tűnik, az én majmaim.",
+      "testing": "Végigjátszott körök magyarul, lengyelül és angolul, telefonon és asztali méretben, olvasó nézetben és nagy kontraszttal is. A pontszám stimmel, akadálymentességi hiba nincs. A majom hangulata is a tervek szerint ingadozik.",
+      "next": "Egy ember, aki magyarul és lengyelül is tud. Ha te vagy az, írj X-en! Fizetni nem tudok, de a majom nagyon fog örülni.",
+      "media": [],
+      "i18n": {
+        "hu": {
+          "title": "Mégis az én cirkuszom",
+          "summary": "Elkészült a „Nem az én cirkuszom”, egy magyar–lengyel szólásjáték 28 mondással, három nyelven. Dolgozott rajta három AI, egy ember és egy majom. A majom volt a legmegbízhatóbb.",
+          "body": "A lengyel azt mondja: „Nie mój cyrk, nie moje małpy”. Nem az én cirkuszom, nem az én majmaim. Gondoltam, ebből jó játék lenne. Aztán rájöttem, hogy nem tudok lengyelül, a lengyel ismerőseim meg magyarul. A cirkusz ment a talonba.\n\nEgy napig bírta.\n\n🎪 A játék egyszerű: szó szerint lefordítva kapsz egy szólást, és kitalálod, mit jelent. „Mustár ebéd után.” „Elefánt lépett a fülére.” A lengyelek közben azon törik a fejüket, miért nincs kolbászból a kerítés.\n\n🤖 A lengyel szövegeket átnézettem a ChatGPT-vel. Szépen kijavította a felületet, aztán a rokon szólásokat rossz válasznak nézte, és tízet elrontott. Marci, aki Hevesen köztudottan jól él, nála reggeltől estig dolgozott.\n\n✨ Jött a Gemini, neki jobb a lengyelje. Marci visszakapta a jólétét, cserébe a mustárból lett majdnem londoni polgármesteri felvonulás.\n\n🧑‍⚖️ A Claude döntőbíróskodott. Három AI vitatkozott lengyel közmondásokon, én meg ültem középen, és egyik nyelvükön sem értettem, ki nyer.\n\n🐒 Van egy majom is, kalapban. Ha eltalálod, örül. Ha nem, úgy néz rád, mint anyám, amikor megmondtam, hogy programozni fogok.\n\nSzóval mégis az én cirkuszom. És úgy tűnik, az én majmaim.",
+          "testing": "Végigjátszott körök magyarul, lengyelül és angolul, telefonon és asztali méretben, olvasó nézetben és nagy kontraszttal is. A pontszám stimmel, akadálymentességi hiba nincs. A majom hangulata is a tervek szerint ingadozik.",
+          "next": "Egy ember, aki magyarul és lengyelül is tud. Ha te vagy az, írj X-en! Fizetni nem tudok, de a majom nagyon fog örülni."
+        },
+        "pl": {
+          "title": "A jednak mój cyrk",
+          "summary": "Gotowe: „Nie mój cyrk”, węgiersko-polska gra w powiedzenia, 28 powiedzeń w trzech językach. Pracowały nad nią trzy sztuczne inteligencje, jeden człowiek i jedna małpka. Najbardziej niezawodna była małpka.",
+          "body": "Polacy mówią: „Nie mój cyrk, nie moje małpy”. Pomyślałem, że to świetny materiał na grę. Potem przypomniałem sobie, że nie znam polskiego, a moi polscy znajomi nie znają węgierskiego. Cyrk trafił na półkę.\n\nWytrzymał tam jeden dzień.\n\n🎪 Zasady są proste: dostajesz powiedzenie przetłumaczone słowo w słowo i zgadujesz, co znaczy. Polacy głowią się, dlaczego płot nie jest z kiełbasy. Węgrzy w tym czasie próbują zrozumieć, po co komu musztarda po obiedzie.\n\n🤖 Polskie teksty dałem do sprawdzenia ChatGPT. Ładnie poprawił interfejs, a potem uznał podobne powiedzenia za błędne odpowiedzi i zepsuł dziesięć z nich. Marci z Heves, który na Węgrzech słynie z wygodnego życia, nagle pracował od świtu do nocy.\n\n✨ Potem przyszedł Gemini, który lepiej zna polski. Marci odzyskał swój dobrobyt, za to z musztardy prawie zrobiła się londyńska parada burmistrza.\n\n🧑‍⚖️ Claude został sędzią. Trzy sztuczne inteligencje kłóciły się o polskie przysłowia, a ja siedziałem pośrodku i nie rozumiałem, kto wygrywa.\n\n🐒 Jest też małpka w kapeluszu. Kiedy zgadniesz, cieszy się. Kiedy nie, patrzy na ciebie jak moja mama, gdy powiedziałem, że będę programować.\n\nA więc jednak mój cyrk. I wygląda na to, że małpy też moje.",
+          "testing": "Rozegrane rundy po węgiersku, polsku i angielsku, na telefonie i na komputerze, także w widoku do czytania i w wysokim kontraście. Punkty się zgadzają, błędów dostępności brak. Nastroje małpki również zmieniają się zgodnie z planem.",
+          "next": "Człowiek, który zna i węgierski, i polski. Jeśli to ty, napisz do mnie na X! Zapłacić nie mogę, ale małpka bardzo się ucieszy."
+        },
+        "en": {
+          "title": "My circus after all",
+          "summary": "“Not My Circus” is ready: a Hungarian–Polish game of sayings with 28 of them, in three languages. Three AIs, one human and one monkey worked on it. The monkey was the most reliable.",
+          "body": "The Poles say: “Nie mój cyrk, nie moje małpy”. Not my circus, not my monkeys. I thought it would make a good game. Then I remembered that I don't speak Polish, and my Polish friends don't speak Hungarian. The circus went on the shelf.\n\nIt lasted a day there.\n\n🎪 The rules are simple: you get a saying translated word for word, and you guess what it means. “Mustard after lunch.” “An elephant stepped on his ear.” Meanwhile the Poles are wondering why the fence isn't made of sausage.\n\n🤖 I had ChatGPT check the Polish. It polished the interface nicely, then mistook the matching sayings for wrong answers and ruined ten of them. Marci of Heves, famous in Hungary for his easy life, was suddenly working from dawn till dusk.\n\n✨ Then came Gemini, whose Polish is better. Marci got his comfortable life back, but the mustard very nearly became the Lord Mayor's Show.\n\n🧑‍⚖️ Claude was the referee. Three AIs argued over Polish proverbs while I sat in the middle with no idea who was winning.\n\n🐒 There is also a monkey in a hat. Guess right and it's delighted. Guess wrong and it looks at you the way my mum did when I told her I was going to write software.\n\nSo it is my circus after all. And apparently, those are my monkeys.",
+          "testing": "Rounds played in Hungarian, Polish and English, at phone and desktop sizes, in reading view and in high contrast. The scores add up and there are no accessibility errors. The monkey's mood swings are also working as intended.",
+          "next": "A human who speaks both Hungarian and Polish. If that's you, message me on X! I can't pay, but the monkey will be thrilled."
+        }
+      }
+    },
+    {
       "id": "bratanki-terkep-2026-12-25-v1",
       "project": "bratanki-terkep",
       "date": "2026-12-25",
