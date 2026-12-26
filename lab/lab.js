@@ -35,13 +35,14 @@
   "l3": "A v1.12 naplóbejegyzése",
   "t4": "Nem az én cirkuszom",
   "a4": "Magyar–lengyel szólásjáték: 14 magyar és 14 lengyel mondás, nyolckérdéses körök és napi szólás. A neve a lengyel „Nie mój cyrk, nie moje małpy” mondásból jön: nem az én cirkuszom, nem az én majmaim.",
-  "b4": "Az első változat elkészült. A bökkenő: én nem tudok lengyelül, a lengyel ismerőseim pedig magyarul. Amíg nincs, aki átnézze, a cirkusz zárva.",
-  "c4": "Szólásokkal viccelni egy olyan nyelven, amit nem beszélek: bátor terv. Előbb kell hozzá egy ember, aki mindkét oldalon érti a poént.",
+  "b4": "Egy ideig talonban volt, mert én nem tudok lengyelül, a lengyel ismerőseim pedig magyarul. Aztán a cirkusz mégis kinyitott: már játszható, de kétnyelvű ember még nem nézte át.",
+  "c4": "Szólásokkal viccelni egy olyan nyelven, amit nem beszélek: bátor terv. Kell hozzá valaki, aki mindkét oldalon érti a poént.",
   "l4": "Tudsz lengyelül és magyarul? Írj X-en!",
   "back": "← Vissza a főoldalra",
   "projectsLink": "Projektek megnyitása ↗",
   "footer": "Kíváncsiságból építve.",
-  "top": "VISSZA A TETEJÉRE ↑"
+  "top": "VISSZA A TETEJÉRE ↑",
+  "play4": "Játssz vele!"
  },
  "pl": {
   "navHome": "Start",
@@ -79,13 +80,14 @@
   "l3": "Wpis o wersji v1.12",
   "t4": "Nie mój cyrk",
   "a4": "Polsko-węgierska gra w powiedzenia: 14 węgierskich i 14 polskich, rundy po osiem pytań i powiedzenie dnia. Nazwa pochodzi oczywiście od „Nie mój cyrk, nie moje małpy”.",
-  "b4": "Pierwsza wersja jest gotowa. Jest tylko jeden haczyk: ja nie znam polskiego, a moi polscy znajomi węgierskiego. Dopóki ktoś tego nie sprawdzi, cyrk pozostaje zamknięty.",
-  "c4": "Żartować z powiedzeń w języku, którego się nie zna: odważny plan. Najpierw potrzebny jest ktoś, kto rozumie żart po obu stronach.",
+  "b4": "Przez chwilę leżała na półce, bo ja nie znam polskiego, a moi polscy znajomi węgierskiego. Potem cyrk jednak się otworzył: można już grać, ale nikt dwujęzyczny jeszcze tego nie sprawdził.",
+  "c4": "Żartować z powiedzeń w języku, którego się nie zna: odważny plan. Potrzebny jest ktoś, kto rozumie żart po obu stronach.",
   "l4": "Znasz polski i węgierski? Napisz do mnie na X!",
   "back": "← Wróć na stronę główną",
   "projectsLink": "Zobacz projekty ↗",
   "footer": "Zbudowane z ciekawości.",
-  "top": "WRÓĆ NA GÓRĘ ↑"
+  "top": "WRÓĆ NA GÓRĘ ↑",
+  "play4": "Zagraj!"
  },
  "en": {
   "navHome": "Home",
@@ -123,13 +125,14 @@
   "l3": "The v1.12 journal entry",
   "t4": "Not My Circus",
   "a4": "A Hungarian–Polish game of sayings: 14 from each language, eight-question rounds and a saying of the day. It’s named after the Polish “Nie mój cyrk, nie moje małpy”: not my circus, not my monkeys.",
-  "b4": "The first version is done. The catch: I don’t speak Polish, and my Polish friends don’t speak Hungarian. Until someone can check it, the circus stays closed.",
-  "c4": "Joking with sayings in a language I don’t speak: a brave plan. First it needs someone who gets the joke on both sides.",
+  "b4": "It sat on the shelf for a while, because I don’t speak Polish and my Polish friends don’t speak Hungarian. Then the circus opened after all: you can play it, but nobody bilingual has checked it yet.",
+  "c4": "Joking with sayings in a language I don’t speak: a brave plan. It needs someone who gets the joke on both sides.",
   "l4": "Speak Polish and Hungarian? Message me on X!",
   "back": "← Back to the homepage",
   "projectsLink": "Explore the projects ↗",
   "footer": "Built from curiosity.",
-  "top": "BACK TO TOP ↑"
+  "top": "BACK TO TOP ↑",
+  "play4": "Play it!"
  }
 };
 function setLang(l){const d=dict[l]||dict.hu;document.documentElement.lang=dict[l]?l:'hu';document.title=d.title+' | csorike';document.querySelectorAll('[data-i]').forEach(e=>{const k=e.dataset.i;if(d[k]!==undefined)e.textContent=d[k]});document.querySelectorAll('[data-lang]').forEach(b=>b.classList.toggle('active',b.dataset.lang===l))}

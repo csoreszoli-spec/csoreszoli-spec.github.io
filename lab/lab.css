@@ -22,6 +22,7 @@
 .experiment dt{font-size:14px;font-weight:700;color:#e8f0f5;margin-bottom:6px}
 .experiment dd{margin:0;font-size:15px;line-height:1.7;color:#a9b8c8}
 .experiment-link{display:inline-flex;gap:8px;align-items:center;min-height:44px;margin-top:14px;color:#3edbd2;font-size:14px;font-weight:700}
+.experiment-links{display:flex;flex-wrap:wrap;gap:0 28px}
 .experiment-link:hover{text-decoration:underline;text-underline-offset:4px}
 .lab-bottom{display:flex;flex-wrap:wrap;justify-content:space-between;gap:14px 30px;padding:20px 0 70px}
 .lab-bottom .text-link{display:inline-flex;align-items:center;min-height:44px;font-size:13px}
