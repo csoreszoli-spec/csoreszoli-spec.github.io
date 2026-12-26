@@ -3,10 +3,10 @@
   <channel>
     <item><title>Két nap, tizenkét verzió és egy VibeCheck, amely végre megtanult számolni</title><link>https://csorike.eu/projects/vibecheck-hu/#vibecheck-hu-2026-12-24-v2-0-3</link><guid isPermaLink="true">https://csorike.eu/projects/vibecheck-hu/#vibecheck-hu-2026-12-24-v2-0-3</guid><pubDate>Thu, 24 Dec 2026 00:00:00 +0100</pubDate><description>HU: A 1.7.2-es kísérlettől a 2.0.3-as verzióig: gyorsabb futás, modulárisabb felépítés, pontos költségmérés, forráskritika és óvatosabb beszélőfelismerés. | PL: Od eksperymentu 1.7.2 do wersji 2.0.3: szybsze przetwarzanie, modułowa architektura, dokładny pomiar kosztów, krytyczna ocena źródeł i ostrożniejsze rozpoznawanie rozmówców. | EN: From the 1.7.2 experiment to version 2.0.3: faster processing, a more modular structure, accurate cost tracking, source criticism and more cautious speaker recognition.</description><category>VibeCheck-HU</category></item><item>
       <title>Két nép közös története egy térképen</title>
-      <link>https://csorike.eu/projects/bratanki-terkep/</link>
+      <link>https://csorike.eu/projects/bratanki-terkep/#bratanki-terkep-2026-12-25-v1</link>
       <guid>https://csorike.eu/projects/bratanki-terkep/#bratanki-terkep-2026-12-25-v1</guid>
       <pubDate>Fri, 25 Dec 2026 00:00:00 +0100</pubDate>
-      <description>HU: 27 történet, 5 külön jelölt legenda és 84 különböző forráslink került egy interaktív, magyarul, lengyelül és angolul használható térképre. PL: 27 opowieści, 5 wyraźnie oznaczonych legend i 84 unikalne odnośniki do źródeł na interaktywnej mapie dostępnej po polsku, węgiersku i angielsku. EN: 27 historical stories, 5 clearly marked legends and 84 unique source links in an interactive map available in Hungarian, Polish and English.</description>
+      <description>HU: 27 történet, 5 külön jelölt legenda és 98 különböző forráslink került egy interaktív, magyarul, lengyelül és angolul használható térképre. PL: 27 opowieści, 5 wyraźnie oznaczonych legend i 98 unikalnych odnośników do źródeł na interaktywnej mapie dostępnej po polsku, węgiersku i angielsku. EN: 27 historical stories, 5 clearly marked legends and 98 unique source links in an interactive map available in Hungarian, Polish and English.</description>
       <category>Bratanki-térkép</category>
     </item>
     <title>csorike — Fejlesztési naplók</title>
