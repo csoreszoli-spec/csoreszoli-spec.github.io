@@ -3,6 +3,58 @@
   "description": "Központi fejlesztési napló-adattár. Új bejegyzéseknél a dátum ISO 8601 formátumú (YYYY-MM-DD). A korábbi, dátum nélküli bejegyzések eredeti formájukban maradnak a projektoldalakon.",
   "entries": [
     {
+      "id": "kozos-szavak-2026-12-27-v1",
+      "project": "kozos-szavak",
+      "date": "2026-12-27",
+      "kind": "DEVELOPMENT",
+      "version": "v1.0",
+      "title": "Megszámoltam, mit adtunk a lengyeleknek",
+      "summary": "Elkészült a Közös szavak, közös múlt: 19 magyar–lengyel szópár, sztorikkal és kvízzel. Van benne ellopott falu, elegáns végrehajtó, és pár idézőjel, amelyik mind a 19 kártyát eltüntette.",
+      "body": "Az úgy volt, hogy szépen, szerényen össze akartam szedni, milyen szavak kötnek össze minket a lengyelekkel. A szerénység a második kártyáig tartott.\n\n🃏 Mi ez?\n\n- 19 szópár, mindegyik mögött egy rövid sztori. Kis csipkelődéssel, mert barátok között úgy illik.\n- Minden kártyán rajz mutatja, melyik szó honnan jött. Annak is, aki olvasni lusta. Magamra gondoltam.\n- Ötkérdéses kvíz. Megmondja, ha tévedtél, aztán el is magyarázza. Mint egy rokon karácsonykor.\n\n🤵 A kedvencem\n\nA komornyik nálunk frakkban hozza a teát. Lengyelül a komornik a végrehajtó. Ő is bejön a házba, csak ő kifelé visz.\n\n🔧 Ahogy készült\n\n- Megírtam a kártyákat, megnyitottam az oldalt, és egy sem volt rajta. Pár idézőjel rossz helyen állt, és ezen mind a 19 megsértődött.\n- Beírtam, hogy a pásztornak semmi köze a lengyel pasterzhez. A szótár szerint a szlávoktól kaptuk. Visszavontam, a nyájtól is elnézést kértem.\n- A csákányról a szótárak sem tudnak megegyezni. A kvíz ezért nem kérdez rá. Nem akarok fegyveres vitát.\n\n🎨 A dizájn\n\nNem tudok dizájnolni. Ezt most nem szerénységből mondom, láttam. Úgyhogy azt a Claude-ra bíztam, én addig felügyeltem. Az abból állt, hogy néztem.",
+      "testing": "",
+      "next": "Jönnek még kártyák, főleg hamis barátok, mert abból egyelőre csak egy van. Az is végrehajtó.\n\nHa tudsz még ilyen szópárt, írj X-en! A paprikát már beírtam. :D",
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/journal/kozos-szavak-komornyik.webp",
+          "alt": {
+            "hu": "A komornyik–komornik kártya kinyitva. A két szó között áthúzott, szaggatott vonal jelzi, hogy hamis barátok, alatta a sztori olvasható.",
+            "pl": "Otwarta karta „komornyik – komornik” w węgierskiej wersji. Przekreślona, przerywana linia między słowami oznacza fałszywych przyjaciół, a pod nią jest historia.",
+            "en": "The open “komornyik – komornik” card in Hungarian. A crossed-out dotted line between the two words marks them as false friends, with the story below."
+          },
+          "caption": {
+            "hu": "Majdnem ugyanaz a szó. Csak az egyik után marad bútor.",
+            "pl": "Prawie to samo słowo. Tylko po jednym z nich zostają meble.",
+            "en": "Almost the same word. Only one of them leaves you any furniture."
+          },
+          "placement": "after-first-paragraph"
+        }
+      ],
+      "i18n": {
+        "hu": {
+          "title": "Megszámoltam, mit adtunk a lengyeleknek",
+          "summary": "Elkészült a Közös szavak, közös múlt: 19 magyar–lengyel szópár, sztorikkal és kvízzel. Van benne ellopott falu, elegáns végrehajtó, és pár idézőjel, amelyik mind a 19 kártyát eltüntette.",
+          "body": "Az úgy volt, hogy szépen, szerényen össze akartam szedni, milyen szavak kötnek össze minket a lengyelekkel. A szerénység a második kártyáig tartott.\n\n🃏 Mi ez?\n\n- 19 szópár, mindegyik mögött egy rövid sztori. Kis csipkelődéssel, mert barátok között úgy illik.\n- Minden kártyán rajz mutatja, melyik szó honnan jött. Annak is, aki olvasni lusta. Magamra gondoltam.\n- Ötkérdéses kvíz. Megmondja, ha tévedtél, aztán el is magyarázza. Mint egy rokon karácsonykor.\n\n🤵 A kedvencem\n\nA komornyik nálunk frakkban hozza a teát. Lengyelül a komornik a végrehajtó. Ő is bejön a házba, csak ő kifelé visz.\n\n🔧 Ahogy készült\n\n- Megírtam a kártyákat, megnyitottam az oldalt, és egy sem volt rajta. Pár idézőjel rossz helyen állt, és ezen mind a 19 megsértődött.\n- Beírtam, hogy a pásztornak semmi köze a lengyel pasterzhez. A szótár szerint a szlávoktól kaptuk. Visszavontam, a nyájtól is elnézést kértem.\n- A csákányról a szótárak sem tudnak megegyezni. A kvíz ezért nem kérdez rá. Nem akarok fegyveres vitát.\n\n🎨 A dizájn\n\nNem tudok dizájnolni. Ezt most nem szerénységből mondom, láttam. Úgyhogy azt a Claude-ra bíztam, én addig felügyeltem. Az abból állt, hogy néztem.",
+          "testing": "",
+          "next": "Jönnek még kártyák, főleg hamis barátok, mert abból egyelőre csak egy van. Az is végrehajtó.\n\nHa tudsz még ilyen szópárt, írj X-en! A paprikát már beírtam. :D"
+        },
+        "pl": {
+          "title": "Policzyłem, co daliśmy Polakom",
+          "summary": "Gotowe: „Wspólne słowa, wspólna historia”, 19 węgiersko-polskich par słów z historiami i quizem. Jest tam ukradziona wieś, elegancki komornik i parę cudzysłowów, przez które zniknęło wszystkie 19 kart.",
+          "body": "Chciałem ładnie i skromnie zebrać słowa, które łączą nas z Polakami. Skromność wytrzymała do drugiej karty.\n\n🃏 Co to jest?\n\n- 19 par słów, a za każdą krótka historia. Z odrobiną złośliwości, bo między przyjaciółmi tak wypada.\n- Na każdej karcie rysunek pokazuje, skąd przyszło słowo. Także dla tych, którym nie chce się czytać. Miałem na myśli siebie.\n- Quiz z pięcioma pytaniami. Powie ci, że się mylisz, a potem jeszcze wytłumaczy dlaczego. Jak wujek przy wigilijnym stole.\n\n🤵 Mój ulubieniec\n\nWęgierski „komornyik” to kamerdyner: we fraku przynosi herbatę. Polski komornik też przychodzi do domu, tylko że on wynosi.\n\n🔧 Jak to powstawało\n\n- Napisałem karty, otworzyłem stronę, a tam ani jednej. Parę cudzysłowów stało w złym miejscu i obraziło się o to wszystkie 19 kart.\n- Napisałem, że węgierski „pásztor” nie ma nic wspólnego z polskim pasterzem. Według słownika dostaliśmy go od Słowian. Odwołałem to i przeprosiłem też stado.\n- W sprawie czekana nawet słowniki nie mogą się dogadać. Dlatego quiz o niego nie pyta. Nie chcę zbrojnego sporu.\n\n🎨 Wygląd\n\nNie umiem projektować. To nie skromność, ja to widziałem. Dlatego wygląd powierzyłem Claude’owi, a sam nadzorowałem. Polegało to na tym, że patrzyłem.",
+          "testing": "",
+          "next": "Będą kolejne karty, głównie fałszywi przyjaciele, bo na razie jest tylko jeden. I to akurat komornik.\n\nZnasz jeszcze taką parę słów? Napisz do mnie na X! Paprykę już wpisałem. :D"
+        },
+        "en": {
+          "title": "I counted what we gave the Poles",
+          "summary": "Shared words, shared history is ready: 19 Hungarian–Polish word pairs with stories and a quiz. It has a stolen village, an elegant bailiff, and a few quotation marks that made all 19 cards disappear.",
+          "body": "The plan was to collect, nicely and modestly, the words that connect us Hungarians with the Poles. The modesty lasted until the second card.\n\n🃏 What is it?\n\n- 19 word pairs, each with a short story behind it. With a little teasing, as is proper between friends.\n- A drawing on every card shows where the word came from. That’s for people too lazy to read. I was thinking of myself.\n- A five-question quiz. It tells you when you’re wrong, and then explains why. Like a relative at Christmas.\n\n🤵 My favourite\n\nA Hungarian “komornyik” is a butler who brings you tea in a tailcoat. A Polish “komornik” is a bailiff. He comes to your house too, but he carries things out.\n\n🔧 How it was made\n\n- I wrote the cards, opened the page, and there wasn’t a single one on it. A few quotation marks were in the wrong place, and all 19 cards took offence.\n- I wrote that the Hungarian “pásztor” (shepherd) had nothing to do with the Polish “pasterz”. According to the dictionary, we got it from the Slavs. I took it back, and apologised to the flock as well.\n- Even the dictionaries can’t agree on “csákány”, the war axe. So the quiz doesn’t ask about it. I don’t want an armed debate.\n\n🎨 The design\n\nI can’t design. That isn’t modesty, I’ve seen it. So I left it to Claude and supervised. Supervising meant watching.",
+          "testing": "",
+          "next": "More cards are coming, mostly false friends, because so far there’s only one. And that one is a bailiff.\n\nKnow another pair like these? Write to me on X! I’ve already got paprika. :D"
+        }
+      }
+    },
+    {
       "id": "szinkronhid-2026-12-27-v1-4",
       "project": "szinkronhid",
       "date": "2026-12-27",
