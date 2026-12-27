@@ -3,6 +3,73 @@
   "description": "Központi fejlesztési napló-adattár. Új bejegyzéseknél a dátum ISO 8601 formátumú (YYYY-MM-DD). A korábbi, dátum nélküli bejegyzések eredeti formájukban maradnak a projektoldalakon.",
   "entries": [
     {
+      "id": "szinkronhid-2026-12-27-v1-4",
+      "project": "szinkronhid",
+      "date": "2026-12-27",
+      "kind": "DEVELOPMENT",
+      "version": "v1.4",
+      "title": "Három férfit kértem. Hetet kaptam.",
+      "summary": "A SzinkronHíd már nem kér feliratot, mindenkinek külön hangot ad, és nevetni is hagyja az embereket. Odáig viszont volt hét beszélő három emberből, egy Antirőzse krisztus, meg egy Marcel Stofa, akit senki sem ismer.",
+      "body": "A múltkor ott hagytam abba, hogy a videómban mindenki ugyanazon a női hangon beszél, a szakállas is. Gondoltam, ezt gyorsan megoldom. Este lett belőle, és v1.4.\n\n🎬 Mit tud már?\n\n- Nem kér feliratot. Meghallgatja a videót, leírja, lefordítja, felmondja. Végre nem ad nekem házi feladatot.\n- Mindenkinek külön hangja van.\n- Megkérdezi, hogyan kell kimondani a neveket, és meg is jegyzi. Nálam ez bemutatkozásnál sem megy.\n- Szól, ha egy mondatnál csak találgatott. Ezt is beépíteném pár ismerősömnek.\n\n🎭 A nagy szereposztás\n\nKerestem egy lengyel műsort, ahol hárman viccelődnek. A program hét embert hallott benne. Az egyik műsorvezető magas hangú férfi, ő rögtön női hangot kapott.\n\nAztán megszólaltak magyarul. Olyan átéléssel mondták a vicceket, mintha a villanyszámlát olvasnák fel. A saját poénjaikon sem nevettek.\n\nMondták is nekem, hogy eltűnt a nevetés. Kizárt, feleltem, ott nem nevetett senki. Visszanéztem az eredetit. De, nevettek. Hárman. Hangosan.\n\n🔧 Amit közben megtudtam\n\n- Az Antikrisztus magyarul „Antirőzse krisztus”. Legalábbis egy darabig az volt.\n- Egy másik videóban feltűnt Marcel Stofa. Senki sem ismeri, a program találta ki egy félrehallott félmondatból. Azóta tilos embereket kitalálnia.\n- A videó végére odaképzelt egy mondatot, amit senki sem mondott. Aztán panaszkodott, hogy nem fér ki.\n\n🎧 És most?\n\nHárom férfi, három külön hang, és nevetnek is. A magas hangúnál a program inkább bevallja, hogy nem biztos a dolgában, és rám bízza. Rossz emberre, de a szándék szép.",
+      "testing": "",
+      "next": "A lengyel ismerőseim épp arról szavaznak, hogy egy narrátor mondja végig a videót, vagy mindenki kapjon saját hangot. Én addig Marcelt keresem.\n\nHa te vagy Marcel Stofa, jelentkezz! Van egy szereped. :D",
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/journal/szinkronhid-v1-4-nevek.webp",
+          "alt": {
+            "hu": "A SzinkronHíd kiejtési listája: Jimi = Dzsimi, Hiénadrix = Hiénadriksz, Montenegró = Montenegró, Białystok = Bjauisztok, Polonia = Polonia, Organek = Organek.",
+            "pl": "Lista wymowy w programie SzinkronHíd: Jimi = Dzsimi, Hiénadrix = Hiénadriksz, Montenegró = Montenegró, Białystok = Bjauisztok, Polonia = Polonia, Organek = Organek.",
+            "en": "The pronunciation list in SzinkronHíd: Jimi = Dzsimi, Hiénadrix = Hiénadriksz, Montenegró = Montenegró, Białystok = Bjauisztok, Polonia = Polonia, Organek = Organek."
+          },
+          "caption": {
+            "hu": "Jimi Hiénadrix, fonetikusan. Ezt is meg kellett tanítani neki.",
+            "pl": "Jimi Hendrix jako hiena, zapisany fonetycznie po węgiersku. Tego też trzeba było go nauczyć.",
+            "en": "Jimi Hendrix as a hyena, spelled the Hungarian way. It had to be taught this too."
+          },
+          "placement": "after-first-paragraph"
+        },
+        {
+          "type": "image",
+          "src": "assets/journal/szinkronhid-v1-4-nevetes.webp",
+          "alt": {
+            "hu": "A SzinkronHíd üzenete: 11 helyen gyorsítottam, hogy beleférjen, legfeljebb 25%-kal. 5 helyen meghagytam az eredeti nevetést: 0:48, 0:50, 1:05, 1:26, 1:55.",
+            "pl": "Komunikat programu SzinkronHíd po węgiersku: przyspieszono 11 miejsc, najwyżej o 25%. W 5 miejscach zachowano oryginalny śmiech: 0:48, 0:50, 1:05, 1:26, 1:55.",
+            "en": "A message from SzinkronHíd in Hungarian: 11 places sped up to fit, by 25% at most. Original laughter kept in 5 places: 0:48, 0:50, 1:05, 1:26, 1:55."
+          },
+          "caption": {
+            "hu": "Öt nevetés, percre pontosan. Kettőt két másodpercen belül.",
+            "pl": "Pięć razy śmiech, co do sekundy. W tym dwa w ciągu dwóch sekund.",
+            "en": "Five laughs, timed to the second. Two of them within two seconds."
+          },
+          "placement": "after-content"
+        }
+      ],
+      "i18n": {
+        "hu": {
+          "title": "Három férfit kértem. Hetet kaptam.",
+          "summary": "A SzinkronHíd már nem kér feliratot, mindenkinek külön hangot ad, és nevetni is hagyja az embereket. Odáig viszont volt hét beszélő három emberből, egy Antirőzse krisztus, meg egy Marcel Stofa, akit senki sem ismer.",
+          "body": "A múltkor ott hagytam abba, hogy a videómban mindenki ugyanazon a női hangon beszél, a szakállas is. Gondoltam, ezt gyorsan megoldom. Este lett belőle, és v1.4.\n\n🎬 Mit tud már?\n\n- Nem kér feliratot. Meghallgatja a videót, leírja, lefordítja, felmondja. Végre nem ad nekem házi feladatot.\n- Mindenkinek külön hangja van.\n- Megkérdezi, hogyan kell kimondani a neveket, és meg is jegyzi. Nálam ez bemutatkozásnál sem megy.\n- Szól, ha egy mondatnál csak találgatott. Ezt is beépíteném pár ismerősömnek.\n\n🎭 A nagy szereposztás\n\nKerestem egy lengyel műsort, ahol hárman viccelődnek. A program hét embert hallott benne. Az egyik műsorvezető magas hangú férfi, ő rögtön női hangot kapott.\n\nAztán megszólaltak magyarul. Olyan átéléssel mondták a vicceket, mintha a villanyszámlát olvasnák fel. A saját poénjaikon sem nevettek.\n\nMondták is nekem, hogy eltűnt a nevetés. Kizárt, feleltem, ott nem nevetett senki. Visszanéztem az eredetit. De, nevettek. Hárman. Hangosan.\n\n🔧 Amit közben megtudtam\n\n- Az Antikrisztus magyarul „Antirőzse krisztus”. Legalábbis egy darabig az volt.\n- Egy másik videóban feltűnt Marcel Stofa. Senki sem ismeri, a program találta ki egy félrehallott félmondatból. Azóta tilos embereket kitalálnia.\n- A videó végére odaképzelt egy mondatot, amit senki sem mondott. Aztán panaszkodott, hogy nem fér ki.\n\n🎧 És most?\n\nHárom férfi, három külön hang, és nevetnek is. A magas hangúnál a program inkább bevallja, hogy nem biztos a dolgában, és rám bízza. Rossz emberre, de a szándék szép.",
+          "testing": "",
+          "next": "A lengyel ismerőseim épp arról szavaznak, hogy egy narrátor mondja végig a videót, vagy mindenki kapjon saját hangot. Én addig Marcelt keresem.\n\nHa te vagy Marcel Stofa, jelentkezz! Van egy szereped. :D"
+        },
+        "pl": {
+          "title": "Zamówiłem trzech facetów. Dostałem siedmiu.",
+          "summary": "SzinkronHíd nie prosi już o napisy, każdemu daje osobny głos i pozwala ludziom się śmiać. Po drodze było jednak siedmiu mówiących z trzech osób, Antychryst z chrustem i niejaki Marcel Stofa, którego nikt nie zna.",
+          "body": "Ostatnio skończyłem na tym, że w moim filmie wszyscy mówią tym samym kobiecym głosem, ten z brodą też. Pomyślałem, że szybko to załatwię. Zrobił się z tego wieczór i wersja v1.4.\n\n🎬 Co już potrafi?\n\n- Nie prosi o napisy. Słucha filmu, spisuje, tłumaczy i mówi. Wreszcie nie zadaje mi pracy domowej.\n- Każdy ma własny głos.\n- Pyta, jak wymawiać nazwiska, i je zapamiętuje. Mnie się to nie udaje nawet wtedy, gdy ktoś mi się przedstawia.\n- Przyznaje się, kiedy przy jakimś zdaniu tylko zgadywał. To też bym wbudował paru znajomym.\n\n🎭 Wielki casting\n\nZnalazłem polski program, w którym żartuje trzech facetów. Mój program usłyszał siedem osób. Jeden z prowadzących ma wysoki głos, więc od razu dostał kobiecy.\n\nA potem przemówili po węgiersku. Opowiadali dowcipy z takim uczuciem, jakby czytali rachunek za prąd. Nie śmiali się nawet z własnych żartów.\n\nUsłyszałem, że zniknął śmiech. Wykluczone, odpowiedziałem, tam nikt się nie śmiał. Obejrzałem oryginał jeszcze raz. Owszem, śmiali się. We trzech. Głośno.\n\n🔧 Czego się przy okazji dowiedziałem\n\n- Antychryst to po węgiersku „Antirőzse krisztus”. Przynajmniej przez chwilę tak było. „Rőzse” to chrust.\n- W innym filmie pojawił się Marcel Stofa. Nikt go nie zna, program wymyślił go z połowy źle usłyszanego zdania. Od tej pory ma zakaz wymyślania ludzi.\n- Na końcu filmu dopowiedział sobie zdanie, którego nikt nie wypowiedział. A potem narzekał, że się nie mieści.\n\n🎧 A teraz?\n\nTrzech facetów, trzy różne głosy i nawet się śmieją. Przy tym z wysokim głosem program woli przyznać, że nie jest pewien, i zostawia decyzję mnie. Trafił na niewłaściwego człowieka, ale liczą się intencje.",
+          "testing": "",
+          "next": "Moi polscy znajomi właśnie głosują, czy cały film ma czytać jeden lektor, czy każdy ma dostać własny głos. Ja tymczasem szukam Marcela.\n\nJeśli to ty jesteś Marcel Stofa, odezwij się! Mam dla ciebie rolę. :D"
+        },
+        "en": {
+          "title": "I ordered three men. I got seven.",
+          "summary": "SzinkronHíd no longer asks for subtitles, gives everyone their own voice, and lets people laugh. Getting there took seven speakers made out of three people, a firewood Antichrist, and one Marcel Stofa, whom nobody knows.",
+          "body": "Last time I left off with everyone in my video speaking in the same female voice, including the one with the beard. I figured I’d fix that quickly. It took until evening, and it’s now v1.4.\n\n🎬 What can it do now?\n\n- It doesn’t ask for subtitles. It listens to the video, writes it down, translates it and says it. No more homework for me.\n- Everyone gets their own voice.\n- It asks how to pronounce names, and then remembers them. I can’t even do that when people introduce themselves.\n- It owns up when it was only guessing at a sentence. Another feature I’d like to install in a few people I know.\n\n🎭 The big casting\n\nI found a Polish show with three men joking around. The program heard seven people. One of the hosts is a man with a high voice, so he was promptly given a woman’s.\n\nThen they spoke Hungarian. They told their jokes with all the passion of someone reading out an electricity bill. They didn’t even laugh at their own punchlines.\n\nI was told the laughter had gone missing. Impossible, I said, nobody was laughing. I watched the original again. Yes, they were. All three. Loudly.\n\n🔧 Things I learned along the way\n\n- The Hungarian for Antichrist is “Antirőzse krisztus”. At least it was for a while. “Rőzse” means firewood.\n- Marcel Stofa turned up in another video. Nobody knows him: the program made him up out of half a misheard sentence. It is now forbidden to invent people.\n- At the end of the video it imagined a sentence nobody had said. Then it complained that it didn’t fit.\n\n🎧 And now?\n\nThree men, three different voices, and they even laugh. With the high-voiced one, the program would rather admit it isn’t sure and leave it to me. Wrong person to ask, but it means well.",
+          "testing": "",
+          "next": "My Polish friends are voting on whether one narrator should read the whole video or everyone should get their own voice. Meanwhile, I’m looking for Marcel.\n\nIf you are Marcel Stofa, get in touch! I have a part for you. :D"
+        }
+      }
+    },
+    {
       "id": "v4-bridge-2026-12-27-32-17-20",
       "project": "v4-bridge",
       "date": "2026-12-27",
