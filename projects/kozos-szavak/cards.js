@@ -7,6 +7,107 @@
    Magyarul és lengyelül „ilyen”, angolul “ilyen” idézőjelet használj. */
 const CARDS = [
   {
+    id: "bekecs",
+    category: "hu-to-pl",
+    noQuiz: true,
+    isNew: true,
+    words: {
+      hu: "Bekecs",
+      pl: "Bekiesza",
+      en: "Fur-lined coat"
+    },
+    tag: {
+      hu: "Öltözködés",
+      pl: "Ubiór",
+      en: "Clothing"
+    },
+    story: {
+      hu: "Báthory István hadvezére, Bekes Gáspár olyan menő prémes bundában járt, hogy a lengyel urak lemásolták, és valószínűleg róla nevezték el bekieszának. Mi meg vagy kétszáz évvel később bekecsként kaptuk vissza. Szóval kiment egy magyar vezetéknév, és hazajött egy télikabát. A régebbi szótárak szerint fordítva történt, de ez a változat jobban is melegít.",
+      pl: "Dowódca Stefana Batorego, Kasper Bekiesz (po węgiersku Gáspár Bekes), chodził w tak eleganckim futrze, że polscy panowie je skopiowali i prawdopodobnie od jego nazwiska nazwali bekieszą. A do nas jakieś dwieście lat później wróciła jako „bekecs”. Czyli wyjechało węgierskie nazwisko, a wrócił zimowy płaszcz. Starsze słowniki twierdzą, że było odwrotnie, ale ta wersja lepiej grzeje.",
+      en: "Gáspár Bekes, a commander of Stephen Báthory, wore such a stylish fur-lined coat that Polish nobles copied it and probably named it “bekiesza” after him. Some two hundred years later, Hungarians got the word back as “bekecs”. So a Hungarian surname went out, and a winter coat came home. Older dictionaries say it happened the other way round, but this version is warmer."
+    }
+  },
+  {
+    id: "dolmany",
+    category: "hu-to-pl",
+    isNew: true,
+    words: {
+      hu: "Dolmány",
+      pl: "Dolman",
+      en: "Dolman"
+    },
+    tag: {
+      hu: "Katonaság",
+      pl: "Wojskowość",
+      en: "Military"
+    },
+    story: {
+      hu: "Az igazi klasszikus huszárruha, a zsinóros rövid zubbony. A szót mi az oszmán-törököktől kaptuk, és tőlünk került át a lengyelbe (sőt, onnan és tőlünk tovább a fél világba, az angolba és franciába is). Szép példája annak, hogy a katonai divatban évszázadokig mi diktáltuk a trendet Közép-Európában.",
+      pl: "Klasyczny strój huzarski, krótka kurtka zdobiona sznurami. Samo słowo dostaliśmy od Turków osmańskich, a od nas trafiło do polskiego (a stamtąd i od nas dalej w świat, nawet do angielskiego i francuskiego). Dobry przykład na to, że w modzie wojskowej przez wieki to właśnie nasz region dyktował trendy.",
+      en: "The classic hussar jacket, heavily braided with cords. Hungarians got the word from the Ottoman Turks, and it traveled on into Polish (and from there across half the world, even into English and French). A solid reminder that for centuries, Central Europe was the one setting military fashion trends."
+    }
+  },
+  {
+    id: "pisztrang",
+    category: "common",
+    isNew: true,
+    words: {
+      hu: "Pisztráng",
+      pl: "Pstrąg",
+      en: "Trout"
+    },
+    tag: {
+      hu: "Közös gyökér",
+      pl: "Wspólny korzeń",
+      en: "Shared root"
+    },
+    story: {
+      hu: "A Kárpátok patakjaiban élő hal neve ugyanabból a régi szláv gyökérből jött át mindkét nyelvbe (a „foltos, tarka” jelentésű szóból). Szóval ezúttal nem egymástól vettük át, hanem a hegyi patakok szomszédságában szinte ugyanazt a nevet kaptuk rá.",
+      pl: "Nazwa ryby z karpackich potoków trafiła do obu języków z tego samego starego słowiańskiego rdzenia (oznaczającego coś pstrego, nakrapianego). Tym razem nie pożyczyliśmy jej od siebie nawzajem, tylko w sąsiedztwie górskich strumieni dostaliśmy prawie to samo słowo.",
+      en: "The name of this Carpathian stream fish entered both languages from the same old Slavic root (meaning “speckled” or “spotted”). This time we didn't borrow it from each other - we just picked up almost the same word living next to the same mountain streams."
+    }
+  },
+  {
+    id: "kovacs",
+    category: "common",
+    isNew: true,
+    words: {
+      hu: "Kovács",
+      pl: "Kowal",
+      en: "Blacksmith"
+    },
+    tag: {
+      hu: "Közös gyökér",
+      pl: "Wspólny korzeń",
+      en: "Shared root"
+    },
+    story: {
+      hu: "Első ránézésre tök ugyanaz, de valójában két különböző ág. A magyar kovács déli szláv (kovač) átvétel a „kovácsolni” igéből, a lengyel kowal pedig ugyanabból az ősi szláv tőből alakult ki, csak északi, lengyel úton. Tehát rokonok, de nem egymástól kölcsönöztük őket.",
+      pl: "Na pierwszy rzut oka brzmi niemal tak samo, ale to dwie różne gałęzie. Węgierski „kovács” to zapożyczenie południowosłowiańskie (od „kovač”), a polski „kowal” wyrósł z tego samego starego słowiańskiego rdzenia, tyle że północną, polską drogą. Są więc spokrewnione, ale nie pożyczaliśmy ich od siebie.",
+      en: "At first glance they look identical, yet they took different paths. Hungarian “kovács” is a South Slavic loanword (from “kovač”), while Polish “kowal” grew out of the same old Slavic root along a northern, Polish branch. Related, yes - just not borrowed directly from one another."
+    }
+  },
+  {
+    id: "szalonna",
+    category: "common",
+    isNew: true,
+    words: {
+      hu: "Szalonna",
+      pl: "Słonina",
+      en: "Cured pork fat"
+    },
+    tag: {
+      hu: "Közös gyökér",
+      pl: "Wspólny korzeń",
+      en: "Shared root"
+    },
+    story: {
+      hu: "Egyikünk sem létezik nélküle, és a két szó is egyértelműen összefügg: a magyar szalonna szláv eredetű (a „sózott” jelentésű sol- gyökérből), a lengyel słonina pedig pontosan ugyanabból a sózási hagyományból nőtt ki. Magyarul és lengyelül is egy a lényeg: legyen jól besózva, aztán mehet a kenyérre.",
+      pl: "Żadne z nas bez niej nie istnieje, a i same słowa są wyraźnie spokrewnione: węgierska „szalonna” ma słowiańskie pochodzenie (od rdzenia oznaczającego sól), a polska „słonina” wyrosła dokładnie z tej samej tradycji solenia. Po węgiersku i po polsku liczy się jedno: ma być dobrze posolona i lądować na chlebie.",
+      en: "Neither nation could survive without it, and the two words are clearly tied together: Hungarian “szalonna” has a Slavic origin (from the root meaning “salted”), while Polish “słonina” grew out of the exact same curing tradition. In both languages, only one rule matters: salt it well and put it on bread."
+    }
+  },
+  {
     id: "huszar",
     category: "hu-to-pl",
     isNew: false,
