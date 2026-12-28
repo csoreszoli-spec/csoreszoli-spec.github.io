@@ -42,7 +42,18 @@
   "projectsLink": "Projektek megnyitása ↗",
   "footer": "Kíváncsiságból építve.",
   "top": "VISSZA A TETEJÉRE ↑",
-  "play4": "Játssz vele!"
+  "play4": "Játssz vele!",
+  "t5": "Közös szavak, közös múlt",
+  "a5": "Összeszedni, milyen szavak kötnek össze minket a lengyelekkel. Kártyákon, rövid sztorikkal és egy kis csipkelődéssel, mert barátok között úgy illik.",
+  "b5": "19 szópár lett belőle és egy ötkérdéses kvíz. Az első megnyitáskor egyetlen kártya sem látszott: pár rossz idézőjelen mind a 19 megsértődött. Azóta kibékültünk.",
+  "c5": "Egy idézőjel is meg tud állítani egy egész oldalt. Azt pedig, hogy melyik szó honnan jött, jobb a szótártól megkérdezni, mint a megérzéseimtől.",
+  "play5": "Forgasd a kártyákat!",
+  "l5": "A szavak naplója",
+  "t6": "Híradó a múltból",
+  "a6": "Egy húzható idővonal, amin két perc alatt végig lehet szaladni a közös történelmünkön. Évszámtemető nélkül, minden sztorinál egy kérdéssel: ezt tudtad?",
+  "b6": "15 sztori került fel, 1241-től máig. Ami mögött nem volt elég forrás, az kiesett, hiába hangzott jól. A 36 órás vonatút egy vereségért bent maradt, mert az igaz.",
+  "c6": "A késő esti ötletet rögtön el kell mondani, mert reggelre elfelejtem. És a történelemben a legjobb poénokat nem kitalálni kell, hanem utánanézni.",
+  "play6": "Húzd végig!"
  },
  "pl": {
   "navHome": "Start",
@@ -54,7 +65,7 @@
   "eyebrow": "03 / PRZESTRZEŃ EKSPERYMENTALNA",
   "title": "Laboratorium",
   "lead": "Tutaj mieszkają pomysły, które jeszcze nie wiedzą, czym chcą zostać. Niektóre zmienią się w program, inne w lekcję. Są też takie, których nie umiem jeszcze przekonać, że to jednak nie był najlepszy pomysł.",
-  "counter": "eksperymenty na półce",
+  "counter": "eksperymentów na półce",
   "listTitle": "Co leży na stole warsztatowym?",
   "listLead": "W Projektach mieszka to, co gotowe albo w budowie. Tutaj trafia to, co utknęło w połowie, zmieniło kierunek albo pięknie poległo.",
   "q1": "Jaki był pomysł?",
@@ -87,7 +98,18 @@
   "projectsLink": "Zobacz projekty ↗",
   "footer": "Zbudowane z ciekawości.",
   "top": "WRÓĆ NA GÓRĘ ↑",
-  "play4": "Zagraj!"
+  "play4": "Zagraj!",
+  "t5": "Wspólne słowa, wspólna historia",
+  "a5": "Zebrać słowa, które łączą nas z Polakami. Na kartach, z krótkimi historiami i odrobiną docinków, bo między przyjaciółmi tak wypada.",
+  "b5": "Powstało 19 par słów i quiz z pięcioma pytaniami. Przy pierwszym otwarciu nie było widać ani jednej karty: przez kilka złych cudzysłowów obraziło się wszystkie 19. Już się pogodziliśmy.",
+  "c5": "Jeden cudzysłów potrafi zatrzymać całą stronę. A o pochodzenie słów lepiej pytać słownik niż moje przeczucia.",
+  "play5": "Odwróć karty!",
+  "l5": "Dziennik słów",
+  "t6": "Wiadomości z przeszłości",
+  "a6": "Oś czasu do przesuwania, na której w dwie minuty można przebiec przez naszą wspólną historię. Bez cmentarza dat, a przy każdej historii pytanie: znasz to?",
+  "b6": "Trafiło tu 15 historii, od 1241 roku do dziś. To, co nie miało dość źródeł, wypadło, choćby brzmiało świetnie. 36 godzin w pociągu po porażkę zostało, bo to prawda.",
+  "c6": "Pomysł z późnego wieczoru trzeba opowiedzieć od razu, bo do rana go zapomnę. A najlepszych żartów w historii nie trzeba wymyślać, wystarczy sprawdzić źródła.",
+  "play6": "Przesuń daty!"
  },
  "en": {
   "navHome": "Home",
@@ -132,7 +154,18 @@
   "projectsLink": "Explore the projects ↗",
   "footer": "Built from curiosity.",
   "top": "BACK TO TOP ↑",
-  "play4": "Play it!"
+  "play4": "Play it!",
+  "t5": "Shared words, shared history",
+  "a5": "To collect the words that connect Hungarians and Poles. On cards, with short stories and a bit of teasing, as is proper between friends.",
+  "b5": "It became 19 word pairs and a five-question quiz. The first time I opened it, not a single card showed up: a few wrong quotation marks had offended all 19. We’ve made up since.",
+  "c5": "One quotation mark can stop an entire page. And when it comes to where a word came from, a dictionary beats my gut feeling.",
+  "play5": "Flip the cards!",
+  "l5": "The words journal",
+  "t6": "News from the Past",
+  "a6": "A timeline you can drag, running through our shared history in two minutes. No graveyard of dates, and one question with every story: did you know this?",
+  "b6": "It has 15 stories, from 1241 to today. Anything without enough sources was dropped, however good it sounded. The 36-hour train ride for a defeat stayed, because it’s true.",
+  "c6": "A late-night idea has to be told right away, because I’ll have forgotten it by morning. And history’s best jokes don’t need inventing, just looking up.",
+  "play6": "Drag through it!"
  }
 };
 function setLang(l){const d=dict[l]||dict.hu;document.documentElement.lang=dict[l]?l:'hu';document.title=d.title+' | csorike';document.querySelectorAll('[data-i]').forEach(e=>{const k=e.dataset.i;if(d[k]!==undefined)e.textContent=d[k]});document.querySelectorAll('[data-lang]').forEach(b=>b.classList.toggle('active',b.dataset.lang===l))}
