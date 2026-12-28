@@ -68,3 +68,31 @@ html.a11y-reading .strip :is(.knew,.fresh) i{background-color:#17212b!important;
 html.a11y-high-contrast :is(.btn.main,.acts .btn[aria-pressed=true]){color:#061116!important}
 html.a11y-reading .strip [aria-current] i{box-shadow:0 0 0 4px #fff,0 0 0 7px #17212b}
 html.a11y-reading .line{background:#5d6973!important}
+/* fejlesztési napló: mint a szólásjátéknál, képpel kiegészítve */
+.dev-journal{margin:44px 0 0;padding:clamp(20px,3vw,34px);border:1px solid var(--line);border-radius:16px;background:#0d1925}
+.dev-journal .journal-eyebrow{color:var(--teal);font-size:12px;font-weight:800;letter-spacing:.12em}
+.dev-journal h2{font-size:clamp(25px,3vw,34px);line-height:1.15;margin:7px 0 8px}
+.dev-journal .journal-intro{color:var(--dim);max-width:72ch;margin:0 0 22px}
+.journal-calendar-wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin:0 0 16px}
+.journal-calendar-wrap h3{margin:0;font-size:17px}
+.journal-calendar-controls{display:flex;align-items:center;gap:8px}
+.journal-calendar-controls button{min-width:42px;min-height:42px;border:1px solid #2adbd280;border-radius:8px;background:transparent}
+.journal-calendar{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:5px;margin-bottom:20px}
+.journal-weekday,.journal-calendar-day{display:grid;place-items:center;min-height:38px;border-radius:7px;font-size:14px}
+.journal-weekday{color:var(--dim);font-weight:700}
+.journal-calendar-day{background:#142331;color:var(--dim)}
+.journal-calendar-day.has-entry{background:var(--teal);color:#061116;font-weight:800;border:0;cursor:pointer}
+.journal-calendar-day.has-entry:focus-visible,.journal-calendar-controls button:focus-visible{outline:3px solid #65eee0;outline-offset:3px}
+.br-journal-entry{border-top:1px solid var(--line);padding-top:18px;margin-top:8px}
+.br-journal-meta{font-size:13px;color:var(--teal);font-weight:700;margin-bottom:8px}
+.br-journal-entry h3{font-size:21px;line-height:1.25;margin:0 0 8px}
+.br-journal-entry p{margin:0 0 12px;white-space:pre-line}
+.br-journal-entry h4{font-size:15px;margin:18px 0 7px;color:#f2c14e}
+html.a11y-reading body .journal-calendar-day.has-entry{background:#0645ad!important;color:#fff!important}
+.br-journal-archive[hidden]{display:none!important}
+.br-journal-archive{display:inline-block;margin-top:12px;color:var(--teal);text-underline-offset:4px}
+@media(max-width:480px){.dev-journal{padding:16px}.journal-calendar{gap:3px}.journal-weekday,.journal-calendar-day{min-height:34px;font-size:12px}}
+.br-journal-entry{scroll-margin-top:16px;outline-offset:8px}
+#hiradoJournalMonth{min-width:145px;text-align:center;font-weight:700}
+.br-journal-entry figure{margin:4px 0 18px}.br-journal-entry img{display:block;width:100%;max-width:400px;height:auto;border-radius:14px}.br-journal-entry figcaption{color:var(--dim);font-size:15px;margin-top:8px}
+html.a11y-reading .br-journal-entry h4{color:#17212b}

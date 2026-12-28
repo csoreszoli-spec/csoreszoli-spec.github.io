@@ -3,6 +3,58 @@
   "description": "Központi fejlesztési napló-adattár. Új bejegyzéseknél a dátum ISO 8601 formátumú (YYYY-MM-DD). A korábbi, dátum nélküli bejegyzések eredeti formájukban maradnak a projektoldalakon.",
   "entries": [
     {
+      "id": "idovonal-2026-12-28-v1",
+      "project": "idovonal",
+      "date": "2026-12-28",
+      "kind": "DEVELOPMENT",
+      "version": "v1.0",
+      "title": "Feltaláltam a történelmet. Már megvolt.",
+      "summary": "Elkészült a Híradó a múltból: 15 magyar–lengyel sztori egy húzható idővonalon, 1241-től máig. Van benne beköltöző király, 36 órás vonatút egy vereségért, és egy évszám, amit én magam rontottam el.",
+      "body": "Késő este jött az ötlet. Azon filóztam, hogy elmondjam-e rögtön, vagy várjak reggelig. Aztán eszembe jutott, hogy reggelre eszembe se fog jutni. Így lett belőle projekt.\n\n📺 Mi ez?\n\n- 15 rövid sztori egy csúszkán. Ujjal tologatod a századokat, mint aki ért hozzá.\n- Mindegyiknél bevallhatod: „Ezt tudtam” vagy „Ez új volt!”. Senki nem ellenőrzi. Én is csak magamnak hazudtam.\n- A végén kiírja, mennyit tudtál, és meg is oszthatod. Ha mersz.\n\n👑 A kedvenceim\n\n- 1490: a király, aki mindenre azt mondta, hogy jól van. Ma projektmenedzser lenne.\n- 1528: Szapolyai János fél évre beköltözött egy lengyel várba, a házigazda meg valószínűleg elköltözött otthonról. Nálam három nap után a vendég megy.\n- 1921: a lengyel válogatott 36 órát vonatozott Budapestre, hogy kikapjon 1:0-ra. Az edző otthon maradt. Lehet, hogy sejtett valamit.\n\n🔎 Ahogy készült\n\n- Hoztam kilenc saját ötletet, büszkén. Kettő már rajta volt a Bratanki-térképemen. Amit én csináltam.\n- Az 1241-es sztorit fordítva tudtam. A tatárok elől nem hozzájuk futottak, hanem hozzánk. Aztán jöttek a tatárok is.\n- Volt egy 1919-es eseményem is. Kiderült, hogy két dolgot mostam össze egy régi oldalon. A történészek fellélegezhetnek, kuka.\n- Minden sztorihoz magyar és lengyel forrás is kellett. Ami nem bírta, az kiesett, hiába volt jó poén. Fájt.\n\n😶 Egy kártyán nincs vicc\n\n1849-nél Mieczysław Woroniecki áll, aki a magyar szabadságért halt meg, alig múlt húszévesen. Oda nem kellett poén. Oda csak a neve kellett.",
+      "testing": "",
+      "next": "Jöhetnek még évszámok. Ha tudsz egy jó magyar–lengyel sztorit, írj X-en! Forrást is kérek hozzá, mert én már egyszer megjártam magammal.\n\nA történelem ismétli önmagát. Most már vissza is lehet húzni. :D",
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/journal/idovonal-1528.webp",
+          "alt": {
+            "hu": "Az idővonal az 1528-as megállónál, alatta a kártya: „A király, aki fél évre beköltözött”, a sztori szövegével.",
+            "pl": "Oś czasu na roku 1528 w węgierskiej wersji, a pod nią karta o królu, który wprowadził się na pół roku.",
+            "en": "The timeline stopped at 1528 in Hungarian, with the card about the king who moved in for six months below it."
+          },
+          "caption": {
+            "hu": "A vendég király, a házigazda meg valahol máshol.",
+            "pl": "Król w gościach, a gospodarz gdzie indziej.",
+            "en": "The king is the guest, and the host is somewhere else."
+          },
+          "placement": "after-first-paragraph"
+        }
+      ],
+      "i18n": {
+        "hu": {
+          "title": "Feltaláltam a történelmet. Már megvolt.",
+          "summary": "Elkészült a Híradó a múltból: 15 magyar–lengyel sztori egy húzható idővonalon, 1241-től máig. Van benne beköltöző király, 36 órás vonatút egy vereségért, és egy évszám, amit én magam rontottam el.",
+          "body": "Késő este jött az ötlet. Azon filóztam, hogy elmondjam-e rögtön, vagy várjak reggelig. Aztán eszembe jutott, hogy reggelre eszembe se fog jutni. Így lett belőle projekt.\n\n📺 Mi ez?\n\n- 15 rövid sztori egy csúszkán. Ujjal tologatod a századokat, mint aki ért hozzá.\n- Mindegyiknél bevallhatod: „Ezt tudtam” vagy „Ez új volt!”. Senki nem ellenőrzi. Én is csak magamnak hazudtam.\n- A végén kiírja, mennyit tudtál, és meg is oszthatod. Ha mersz.\n\n👑 A kedvenceim\n\n- 1490: a király, aki mindenre azt mondta, hogy jól van. Ma projektmenedzser lenne.\n- 1528: Szapolyai János fél évre beköltözött egy lengyel várba, a házigazda meg valószínűleg elköltözött otthonról. Nálam három nap után a vendég megy.\n- 1921: a lengyel válogatott 36 órát vonatozott Budapestre, hogy kikapjon 1:0-ra. Az edző otthon maradt. Lehet, hogy sejtett valamit.\n\n🔎 Ahogy készült\n\n- Hoztam kilenc saját ötletet, büszkén. Kettő már rajta volt a Bratanki-térképemen. Amit én csináltam.\n- Az 1241-es sztorit fordítva tudtam. A tatárok elől nem hozzájuk futottak, hanem hozzánk. Aztán jöttek a tatárok is.\n- Volt egy 1919-es eseményem is. Kiderült, hogy két dolgot mostam össze egy régi oldalon. A történészek fellélegezhetnek, kuka.\n- Minden sztorihoz magyar és lengyel forrás is kellett. Ami nem bírta, az kiesett, hiába volt jó poén. Fájt.\n\n😶 Egy kártyán nincs vicc\n\n1849-nél Mieczysław Woroniecki áll, aki a magyar szabadságért halt meg, alig múlt húszévesen. Oda nem kellett poén. Oda csak a neve kellett.",
+          "testing": "",
+          "next": "Jöhetnek még évszámok. Ha tudsz egy jó magyar–lengyel sztorit, írj X-en! Forrást is kérek hozzá, mert én már egyszer megjártam magammal.\n\nA történelem ismétli önmagát. Most már vissza is lehet húzni. :D"
+        },
+        "pl": {
+          "title": "Wynalazłem historię. Już była.",
+          "summary": "Gotowe: „Wiadomości z przeszłości”, 15 węgiersko-polskich historii na przesuwanej osi czasu, od 1241 roku do dziś. Jest tam król, który się wprowadził, 36 godzin w pociągu po porażkę i jedna data, którą zepsułem osobiście.",
+          "body": "Pomysł przyszedł późnym wieczorem. Zastanawiałem się, czy opowiedzieć go od razu, czy poczekać do rana. Potem dotarło do mnie, że do rana go zapomnę. I tak powstał projekt.\n\n📺 Co to jest?\n\n- 15 krótkich historii na suwaku. Przesuwasz palcem stulecia, jakbyś się na tym znał.\n- Przy każdej możesz się przyznać: „Znam to” albo „To nowość!”. Nikt tego nie sprawdza. Ja też okłamałem tylko siebie.\n- Na końcu widać, ile historii znasz, i można się tym pochwalić. Jeśli masz odwagę.\n\n👑 Moi ulubieńcy\n\n- 1490: król, który na wszystko odpowiadał „dobrze”. Dziś byłby kierownikiem projektu.\n- 1528: Jan Zápolya wprowadził się na pół roku do polskiego zamku, a gospodarz prawdopodobnie wyprowadził się z domu. U mnie po trzech dniach wychodzi gość.\n- 1921: reprezentacja Polski jechała 36 godzin pociągiem do Budapesztu, żeby przegrać 0:1. Trener został w domu. Może coś przeczuwał.\n\n🔎 Jak to powstawało\n\n- Z dumą przyniosłem dziewięć własnych pomysłów. Dwa były już na Mapie bratanków. Którą sam zrobiłem.\n- Historię z 1241 roku znałem na odwrót. Przed Tatarami uciekano nie do Polski, tylko do nas, na Węgry. Potem przyszli też Tatarzy.\n- Miałem też wydarzenie z 1919 roku. Okazało się, że na jednej starej stronie pomieszałem dwie różne rzeczy. Historycy mogą odetchnąć: kosz.\n- Każda historia musiała mieć źródło węgierskie i polskie. Co tego nie wytrzymało, wypadło, choćby żart był świetny. Bolało.\n\n😶 Na jednej karcie nie ma żartu\n\nPrzy roku 1849 jest Mieczysław Woroniecki, który zginął za wolność Węgier, mając niewiele ponad dwadzieścia lat. Tam żart nie był potrzebny. Wystarczyło jego nazwisko.",
+          "testing": "",
+          "next": "Mogą dojść kolejne daty. Znasz dobrą węgiersko-polską historię? Napisz do mnie na X! Poproszę też o źródło, bo na sobie już raz się przejechałem.\n\nHistoria lubi się powtarzać. Teraz można ją też przesunąć z powrotem. :D"
+        },
+        "en": {
+          "title": "I invented history. It already existed.",
+          "summary": "News from the Past is ready: 15 Hungarian–Polish stories on a timeline you can drag, from 1241 to today. It has a king who moved in, a 36-hour train ride for a defeat, and one date I got wrong all by myself.",
+          "body": "The idea came late at night. I wondered whether to share it right away or wait until morning. Then I realised that by morning I’d have forgotten it. That’s how it became a project.\n\n📺 What is it?\n\n- 15 short stories on a slider. You push centuries around with your finger as if you knew what you were doing.\n- With each one you can confess: “I knew this” or “New to me!”. Nobody checks. I only lied to myself, too.\n- At the end it tells you how many you knew, and you can share it. If you dare.\n\n👑 My favourites\n\n- 1490: the king who said “all right” to everything. Today he’d be a project manager.\n- 1528: John Zápolya moved into a Polish castle for six months, and the host probably moved out of his own home. At my place, after three days it’s the guest who leaves.\n- 1921: Poland’s football team spent 36 hours on a train to Budapest to lose 1–0. The coach stayed at home. Maybe he had a feeling.\n\n🔎 How it was made\n\n- I proudly brought nine ideas of my own. Two were already on my Bratanki map. The one I made.\n- I had the 1241 story backwards. They didn’t flee from the Mongols to Poland, but to us in Hungary. Then the Mongols came too.\n- I also had an event from 1919. It turned out I had mixed two things together on an old page. Historians can relax: binned.\n- Every story needed both a Hungarian and a Polish source. Whatever couldn’t manage that was dropped, however good the joke. It hurt.\n\n😶 One card has no joke\n\nAt 1849 stands Mieczysław Woroniecki, who died for Hungary’s freedom in his early twenties. That card didn’t need a joke. It only needed his name.",
+          "testing": "",
+          "next": "More dates may follow. If you know a good Hungarian–Polish story, message me on X! I’ll ask for a source too, because I’ve already been let down by myself once.\n\nHistory repeats itself. Now you can also drag it back. :D"
+        }
+      }
+    },
+    {
       "id": "kozos-szavak-2026-12-27-v1",
       "project": "kozos-szavak",
       "date": "2026-12-27",
