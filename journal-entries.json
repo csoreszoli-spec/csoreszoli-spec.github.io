@@ -3,6 +3,73 @@
   "description": "Központi fejlesztési napló-adattár. Új bejegyzéseknél a dátum ISO 8601 formátumú (YYYY-MM-DD). A korábbi, dátum nélküli bejegyzések eredeti formájukban maradnak a projektoldalakon.",
   "entries": [
     {
+      "id": "szinkronhid-2026-12-28-v1-7-1",
+      "project": "szinkronhid",
+      "date": "2026-12-28",
+      "kind": "DEVELOPMENT",
+      "version": "v1.7.1",
+      "title": "A Híradó hangja bejött. Az érzelem nem.",
+      "summary": "Egy egész nap ment el arra, hogy a lengyel szinkronom ne úgy szóljon, mint a pályaudvari hangosbemondó. Volt benne Híradó, volt benne Humoros, és volt benne zsebbe nyúlás is.",
+      "body": "A SzinkronHíd már mindent tudott, csak érezni nem. Kapott hát egy parlamenti vitát: az egyik támad, a másik kioktat, a harmadik felülről kommentál. Lengyelül mindhárman úgy beszéltek, mintha a menetrendet olvasnák.\n\n🎙️ Azure, avagy a nagy próbálkozás\n\n- Semleges stílus. Tényleg semleges volt. Svájc megirigyelhette volna.\n- Híradó stílus. Mélyebb hang, feszesebb tempó. A politikus kioktatott, a bemondó bemondta.\n- Humoros stílus. Lemértük, mennyivel lett viccesebb. Szinte semennyivel. Ezt a visszajelzést ismerem, élőben is kaptam már.\n- A Juhász névből közben „Dżuches” lett. Végül „Jóhas” néven tudott bemutatkozni.\n\nÉs síri csend volt a beszéd mögött, mert az eredeti hanggal együtt a terem is eltűnt. Az egész Parlament egy ruhásszekrényben ülésezett.\n\n🎭 Zsebbe nyúlás, első felvonás\n\nAz ElevenLabs hangjai érzelmeket is kapnak. Elővettem a pénztárcámat, aztán kiderült, hogy havi tízezer betű ingyen van. Ilyen gyorsan még sosem tettem vissza.\n\nMost a program megnézi, mi történik a jelenetben, és minden mondat elé odaírja, hogyan kell mondani: határozott, ingerült, gúnyos. A gúnyosat elsőre eltalálta. A magyar parlamentből tanulta.\n\n⚡ Zsebbe nyúlás, második felvonás\n\nItt már tényleg fizettem. Erősebb gépet kapott a program a Hugging Face-en, óránként három centért. Egy szinkron eddig több mint hat perc volt, de előfordult kilenc is. Most kettő. Eddig megittam közben egy kávét, most a csészéig sem érek el.\n\n🏛️ És most?\n\n- Három ember, három hang, és mindegyik másképp ideges.\n- Visszajött a terem zúgása, úgyhogy a Parlament kiköltözött a szekrényből.\n- A listából eltűntek azok a hangok, amelyek csak pénzért szólalnak meg. Politikai vitánál ez különösen megnyugtató.",
+      "testing": "",
+      "next": "Jöhet a következő videó. Ha a gépem ennyi érzelemmel tud gúnyolódni lengyelül, lassan nekem is illene megtanulnom legalább köszönni.\n\nAddig is: ha valaki kiabál veled egy idegen nyelven, ne ijedj meg. Lehet, hogy csak három cent óránként. :D",
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/journal/szinkronhid-v1-7-erzelmek.webp",
+          "alt": {
+            "hu": "Három lengyel mondat a feliratból, előttük magyarul az érzelem: ingerült, kíváncsi, gúnyos. A gúnyos mondat jelentése: Tudja, képviselő asszony, mit jelent az egyhangúság?",
+            "pl": "Trzy polskie zdania z napisów, a przed nimi emocje zapisane po węgiersku: ingerült (z irytacją), kíváncsi (z ciekawością), gúnyos (szyderczo). Zdanie szydercze: Wie pani, pani poseł, co to znaczy jednomyślność?",
+            "en": "Three Polish sentences from the subtitles, each with an emotion written in Hungarian in front of it: irritated, curious, mocking. The mocking one means: Do you know, madam, what unanimity means?"
+          },
+          "caption": {
+            "hu": "A szövegkönyv: ki mikor legyen ingerült. Otthon is jól jönne.",
+            "pl": "Scenariusz: kto i kiedy ma się irytować. W domu też by się przydał.",
+            "en": "The script: who gets irritated, and when. We could use one at home too."
+          },
+          "placement": "after-first-paragraph"
+        },
+        {
+          "type": "image",
+          "src": "assets/journal/szinkronhid-v1-7-kesz.webp",
+          "alt": {
+            "hu": "A SzinkronHíd üzenete: Minden mondat elfér a helyén. 4 helyen gyorsítottam, hogy beleférjen, legfeljebb 25%-kal. A beszéd alá visszatettem a terem eredeti hangját. Az ElevenLabsnál ebben a hónapban még 7993 betűd van.",
+            "pl": "Komunikat programu SzinkronHíd po węgiersku: każde zdanie mieści się na swoim miejscu, przyspieszono 4 miejsca, najwyżej o 25%. Pod głosy wrócił oryginalny dźwięk sali. W ElevenLabs zostały w tym miesiącu 7993 znaki.",
+            "en": "A message from SzinkronHíd in Hungarian: every sentence fits in its place, with 4 places sped up by 25% at most. The original sound of the room is back under the voices. 7,993 characters are left at ElevenLabs this month."
+          },
+          "caption": {
+            "hu": "7993 betű maradt. Szűkszavú politikusokat keresek.",
+            "pl": "Zostały 7993 znaki. Szukam małomównych polityków.",
+            "en": "7,993 characters left. Looking for politicians of few words."
+          },
+          "placement": "after-content"
+        }
+      ],
+      "i18n": {
+        "hu": {
+          "title": "A Híradó hangja bejött. Az érzelem nem.",
+          "summary": "Egy egész nap ment el arra, hogy a lengyel szinkronom ne úgy szóljon, mint a pályaudvari hangosbemondó. Volt benne Híradó, volt benne Humoros, és volt benne zsebbe nyúlás is.",
+          "body": "A SzinkronHíd már mindent tudott, csak érezni nem. Kapott hát egy parlamenti vitát: az egyik támad, a másik kioktat, a harmadik felülről kommentál. Lengyelül mindhárman úgy beszéltek, mintha a menetrendet olvasnák.\n\n🎙️ Azure, avagy a nagy próbálkozás\n\n- Semleges stílus. Tényleg semleges volt. Svájc megirigyelhette volna.\n- Híradó stílus. Mélyebb hang, feszesebb tempó. A politikus kioktatott, a bemondó bemondta.\n- Humoros stílus. Lemértük, mennyivel lett viccesebb. Szinte semennyivel. Ezt a visszajelzést ismerem, élőben is kaptam már.\n- A Juhász névből közben „Dżuches” lett. Végül „Jóhas” néven tudott bemutatkozni.\n\nÉs síri csend volt a beszéd mögött, mert az eredeti hanggal együtt a terem is eltűnt. Az egész Parlament egy ruhásszekrényben ülésezett.\n\n🎭 Zsebbe nyúlás, első felvonás\n\nAz ElevenLabs hangjai érzelmeket is kapnak. Elővettem a pénztárcámat, aztán kiderült, hogy havi tízezer betű ingyen van. Ilyen gyorsan még sosem tettem vissza.\n\nMost a program megnézi, mi történik a jelenetben, és minden mondat elé odaírja, hogyan kell mondani: határozott, ingerült, gúnyos. A gúnyosat elsőre eltalálta. A magyar parlamentből tanulta.\n\n⚡ Zsebbe nyúlás, második felvonás\n\nItt már tényleg fizettem. Erősebb gépet kapott a program a Hugging Face-en, óránként három centért. Egy szinkron eddig több mint hat perc volt, de előfordult kilenc is. Most kettő. Eddig megittam közben egy kávét, most a csészéig sem érek el.\n\n🏛️ És most?\n\n- Három ember, három hang, és mindegyik másképp ideges.\n- Visszajött a terem zúgása, úgyhogy a Parlament kiköltözött a szekrényből.\n- A listából eltűntek azok a hangok, amelyek csak pénzért szólalnak meg. Politikai vitánál ez különösen megnyugtató.",
+          "testing": "",
+          "next": "Jöhet a következő videó. Ha a gépem ennyi érzelemmel tud gúnyolódni lengyelül, lassan nekem is illene megtanulnom legalább köszönni.\n\nAddig is: ha valaki kiabál veled egy idegen nyelven, ne ijedj meg. Lehet, hogy csak három cent óránként. :D"
+        },
+        "pl": {
+          "title": "Głos z wiadomości się udał. Emocje nie.",
+          "summary": "Cały dzień zszedł mi na to, żeby mój polski dubbing nie brzmiał jak megafon na dworcu. Był styl wiadomości, był styl humorystyczny i było sięganie do kieszeni.",
+          "body": "SzinkronHíd umiał już wszystko, tylko nie umiał czuć. Dostał więc debatę w parlamencie: jedna osoba atakuje, druga poucza, a trzecia komentuje z góry. Po polsku cała trójka mówiła tak, jakby czytała rozkład jazdy.\n\n🎙️ Azure, czyli wielkie próby\n\n- Styl neutralny. Naprawdę był neutralny. Szwajcaria mogłaby pozazdrościć.\n- Styl wiadomości. Niższy głos, żwawsze tempo. Polityk pouczał, a spiker to odczytał.\n- Styl humorystyczny. Zmierzyliśmy, o ile zrobiło się śmieszniej. Prawie o nic. Znam tę recenzję, na żywo też już ją słyszałem.\n- Z nazwiska Juhász zrobiło się po drodze „Dżuches”. W końcu udało się je przedstawić jako „Jóhas”.\n\nA za głosami panowała grobowa cisza, bo razem z oryginalnym dźwiękiem zniknęła też sala. Cały parlament obradował w szafie na ubrania.\n\n🎭 Sięganie do kieszeni, akt pierwszy\n\nGłosy ElevenLabs potrafią też grać emocje. Wyjąłem portfel, a potem okazało się, że dziesięć tysięcy znaków miesięcznie jest za darmo. Jeszcze nigdy tak szybko go nie schowałem.\n\nTeraz program sprawdza, co się dzieje w scenie, i przed każdym zdaniem zapisuje, jak je powiedzieć: stanowczo, z irytacją, szyderczo. Szyderstwo wyszło mu za pierwszym razem. Uczył się od węgierskiego parlamentu.\n\n⚡ Sięganie do kieszeni, akt drugi\n\nTu już naprawdę zapłaciłem. Program dostał mocniejszą maszynę na Hugging Face, za trzy centy za godzinę. Jeden dubbing trwał dotąd ponad sześć minut, a zdarzało się i dziewięć. Teraz trwa dwie. Kiedyś zdążyłem w tym czasie wypić kawę, teraz nie zdążę nawet dojść do kubka.\n\n🏛️ A teraz?\n\n- Trzy osoby, trzy głosy i każdy denerwuje się inaczej.\n- Wrócił szum sali, więc parlament wyprowadził się z szafy.\n- Z listy zniknęły głosy, które odzywają się tylko za pieniądze. Przy debacie politycznej to szczególnie uspokaja.",
+          "testing": "",
+          "next": "Czas na następny film. Skoro mój komputer umie szydzić po polsku z takim uczuciem, to i ja powinienem się wreszcie nauczyć przynajmniej mówić „dzień dobry”.\n\nA na razie: jeśli ktoś krzyczy na ciebie w obcym języku, nie bój się. Może to tylko trzy centy za godzinę. :D"
+        },
+        "en": {
+          "title": "The newsreader voice worked. The emotion didn’t.",
+          "summary": "I spent a whole day trying to stop my Polish dub from sounding like a train station announcement. There was a news style, there was a humorous style, and there was some reaching for my wallet.",
+          "body": "SzinkronHíd could already do everything except feel. So I gave it a debate in parliament: one person attacks, another lectures, and a third comments from above. In Polish, all three of them sounded like they were reading out a timetable.\n\n🎙️ Azure, or the great attempt\n\n- Neutral style. It really was neutral. Switzerland would have been jealous.\n- News style. Deeper voice, tighter pace. The politician was lecturing, the newsreader read it out.\n- Humorous style. We measured how much funnier it got. Hardly at all. I know that review, I’ve had it in person too.\n- Along the way, the name Juhász turned into “Dżuches”. In the end it managed to introduce itself as “Jóhas”.\n\nAnd there was dead silence behind the voices, because the room had vanished along with the original sound. The entire Parliament was in session inside a wardrobe.\n\n🎭 Reaching for my wallet, act one\n\nElevenLabs voices can do emotions too. I got my wallet out, and then it turned out that ten thousand characters a month are free. I’ve never put it away so fast.\n\nNow the program looks at what is happening in the scene and writes in front of each sentence how to say it: firm, irritated, mocking. It got mocking right on the first try. It learned from the Hungarian parliament.\n\n⚡ Reaching for my wallet, act two\n\nThis time I really did pay. The program got a stronger machine on Hugging Face, for three cents an hour. A dub used to take more than six minutes, sometimes as many as nine. Now it takes two. I used to drink a whole coffee while I waited, now I can’t even get to the cup.\n\n🏛️ And now?\n\n- Three people, three voices, each of them annoyed in their own way.\n- The hum of the room is back, so Parliament has moved out of the wardrobe.\n- The voices that only speak for money are gone from the list. In a political debate, that’s especially reassuring.",
+          "testing": "",
+          "next": "On to the next video. If my computer can mock people in Polish with this much feeling, it’s about time I learned at least how to say hello.\n\nUntil then: if someone shouts at you in a foreign language, don’t panic. It might just be three cents an hour. :D"
+        }
+      }
+    },
+    {
       "id": "v4-bridge-2026-12-28-32-21-23",
       "project": "v4-bridge",
       "date": "2026-12-28",
