@@ -57,7 +57,7 @@
   "sRoad": "Útközben",
   "t7": "Itt fordulj le!",
   "a7": "Megmutatni a lengyel barátaimnak azt a Magyarországot, amelyik mellett az autópályán elhúznak. Eldugott helyek, parkolóval, sztorival és saját képekkel, úgy, mintha beülnének mellém.",
-  "b7": "Egy rajzolt térkép, rajta eddig két táblával: a Bükkalja nyolc megállóval és Derenk, a lengyel falu az erdőben. A térkép többi része még üres, szóval ez hosszú út lesz.",
+  "b7": "Egy rajzolt térkép, rajta eddig két táblával: a Bükkalja tizenegy megállóval és Derenk, a lengyel falu az erdőben. A térkép többi része még üres, szóval ez hosszú út lesz.",
   "c7": "A saját városomról három képem volt, a kutyáimról nyolcezer. Néha egy útikalauz kell ahhoz, hogy az ember a saját környékén is turista legyen.",
   "play7": "Fordulj le!"
  },
@@ -119,7 +119,7 @@
   "sRoad": "W drodze",
   "t7": "Skręć tutaj!",
   "a7": "Pokazać moim polskim przyjaciołom te Węgry, które mijają na autostradzie. Ukryte miejsca z parkingiem, historią i własnymi zdjęciami, tak jakby siedzieli obok mnie w aucie.",
-  "b7": "Rysowana mapa, a na niej na razie dwie tablice: Bükkalja z ośmioma przystankami i Derenk, polska wieś w lesie. Reszta mapy jest jeszcze pusta, więc to będzie długa droga.",
+  "b7": "Rysowana mapa, a na niej na razie dwie tablice: Bükkalja z jedenastoma przystankami i Derenk, polska wieś w lesie. Reszta mapy jest jeszcze pusta, więc to będzie długa droga.",
   "c7": "Ze swojego miasta miałem trzy zdjęcia, a swoich psów osiem tysięcy. Czasem trzeba zrobić przewodnik, żeby zostać turystą we własnej okolicy.",
   "play7": "Skręć!"
  },
@@ -181,7 +181,7 @@
   "sRoad": "On the road",
   "t7": "Turn off here!",
   "a7": "To show my Polish friends the Hungary they speed past on the motorway. Hidden places with parking, a story and my own photos, as if they had hopped into my car.",
-  "b7": "An illustrated map with two signs on it so far: Bükkalja with eight stops, and Derenk, the Polish village in the forest. The rest of the map is still empty, so this will be a long road.",
+  "b7": "An illustrated map with two signs on it so far: Bükkalja with eleven stops, and Derenk, the Polish village in the forest. The rest of the map is still empty, so this will be a long road.",
   "c7": "I had three photos of my own town and eight thousand of my dogs. Sometimes it takes a travel guide to become a tourist in your own neighbourhood.",
   "play7": "Turn off!"
  }
