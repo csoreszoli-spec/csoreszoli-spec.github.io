@@ -699,7 +699,7 @@ const PLACES = [
   }
  }
 ];
-// A képek mérete, leírása (alt) és képaláírása (cap) nyelvenként.
+// A képek mérete, leírása (alt) és képaláírása (cap) nyelvenként. big: van élesebb, …-nagy.webp változat is, ez csak nagyításkor töltődik le.
 const PHOTOS = {
  "derenk": {
   "svg": true,
@@ -957,6 +957,7 @@ const PHOTOS = {
   }
  },
  "barlang-panorama": {
+  "big": 2000,
   "w": 1600,
   "h": 488,
   "small": 800,
@@ -1059,6 +1060,7 @@ const PHOTOS = {
   }
  },
  "kofejto": {
+  "big": 1880,
   "w": 1600,
   "h": 591,
   "small": 800,
@@ -1178,6 +1180,7 @@ const PHOTOS = {
   }
  },
  "daroc-panorama": {
+  "big": 2000,
   "w": 1600,
   "h": 469,
   "small": 800,
@@ -1195,6 +1198,7 @@ const PHOTOS = {
   }
  },
  "daroc-falu": {
+  "big": 2000,
   "w": 1600,
   "h": 621,
   "small": 800,
