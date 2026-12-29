@@ -1,5 +1,5 @@
 // Az „Itt fordulj le!” oldal helyei, a megjelenés sorrendjében.
-// Szövegben: *dőlt*, **félkövér**, [felirat](https://link). A story egy-egy eleme egy bekezdés, a know egy-egy sora a „Jó tudni” doboz.
+// Szövegben: *dőlt*, **félkövér**, [felirat](https://link). A story egy-egy eleme egy bekezdés, a more ugyanígy a lenyíló „Mesélek még” rész, a know egy-egy sora a „Jó tudni” doboz.
 // region: melyik tájegység oldalán jelenik meg (regions.js); day: a kör hányadik napja (0: külön kirándulás).
 // go: a Google Térkép célpontja; photos: képek az img mappából, az első a legnagyobb; wide: széles kép; a svg: true rajz, amíg nincs saját fotó.
 const PLACES = [
@@ -23,6 +23,10 @@ const PLACES = [
     "Bevallom, én még nem jártam ott. Lehet, hogy ti előbb értek oda, mint én.",
     "*Bolt nincs, térerőt nem ígérek, de az ősök a tieitek.* 🇵🇱"
    ],
+   "more": [
+    "Szenet égettek, fát vágtak, állatot tartottak. Úgy mesélik, egy időben négyezer gyümölcsfájuk volt, és messzire hordták eladni a termést. Aztán jött Trianon, a határ a falu mellett húzódott meg, és a régi piacok egyszer csak külföldön voltak. Néhányan erre új szakmát választottak: csempészek lettek. *A gyümölcs ugyanaz volt, csak az út lett izgalmasabb.*",
+    "Amikor a falut felszámolták, a családok nagy része Istvánmajorba, mások Ládbesenyő környékére és Sajószentpéterre kerültek. Az 1970-es évek végén krakkói néprajzosok keresték fel őket, és az istvánmajoriak többsége még mindig tudta, hogy lengyel. Pedig akkor már több mint 250 éve éltek Magyarországon."
+   ],
    "why": "Mert itt az erdő közepén is hazaérkeztek egy kicsit.",
    "knowTitle": "Jó tudni",
    "know": [
@@ -44,6 +48,10 @@ const PLACES = [
     "Przyznam się: mnie jeszcze tam nie było. Możliwe, że dotrzecie tam przede mną.",
     "*Sklepu nie ma, zasięgu nie obiecuję, ale przodkowie są wasi.* 🇵🇱"
    ],
+   "more": [
+    "Wypalali węgiel drzewny, rąbali las, hodowali bydło. Podobno mieli kiedyś cztery tysiące drzew owocowych i wozili owoce na sprzedaż daleko poza wieś. Potem przyszedł Trianon, granica przebiegła tuż obok, a dawne targi nagle znalazły się za granicą. Niektórzy wybrali więc nowy zawód: zostali przemytnikami. *Owoce były te same, tylko droga zrobiła się ciekawsza.*",
+    "Kiedy wieś zlikwidowano, większość rodzin trafiła do Istvánmajor, inne w okolice Ládbesenyő i do Sajószentpéter. Pod koniec lat 70. odwiedzili ich etnografowie z Krakowa i okazało się, że większość mieszkańców Istvánmajor nadal wie, że jest Polakami. A minęło już wtedy ponad 250 lat, odkąd ich przodkowie przyszli na Węgry."
+   ],
    "why": "Bo tu, w środku węgierskiego lasu, też jesteście trochę u siebie.",
    "knowTitle": "Warto wiedzieć",
    "know": [
@@ -64,6 +72,10 @@ const PLACES = [
     "Today a chapel, the old cemetery gate and a symbolic grave stand in the forest. Since 1994 the descendants have returned on the last weekend of every July for a church feast, and the village comes back to life a little.",
     "I must confess, I haven't been there yet. You may well get there before me.",
     "*There is no shop and I can't promise you a signal, but the ancestors are Polish.* 🇵🇱"
+   ],
+   "more": [
+    "They burned charcoal, felled trees and kept cattle. The story goes that they once had four thousand fruit trees and took the fruit far away to sell. Then came Trianon, the new border ran right past the village, and the old markets were suddenly abroad. So some people picked a new trade: they became smugglers. *The fruit was the same, only the trip got more exciting.*",
+    "When the village was emptied, most families ended up in Istvánmajor, others around Ládbesenyő and in Sajószentpéter. In the late 1970s ethnographers from Kraków visited them, and most people in Istvánmajor still knew they were Polish. By then it had been more than 250 years since their ancestors came to Hungary."
    ],
    "why": "Because in the middle of a Hungarian forest you will find a piece of Poland.",
    "knowTitle": "Good to know",
@@ -97,6 +109,10 @@ const PLACES = [
     "A Kavicsos-tó partján áll a Jézus Szíve templom. Az alapkövét 1922-ben tették le, felszentelni 1995-ben szentelték fel. *73 év. Aki csinált már felújítást, megérti.*",
     "És végül a Zsóry. A hévíz 1939-ben tört fel Zsóry Lajos birtokán, azóta lehet benne ázni. Mezőkövesd lengyel testvérvárosa pedig, nem viccelek, Żory. *Nektek Żorytok van, nekünk Zsórynk. A miénk melegebb.*"
    ],
+   "more": [
+    "Kis Jankó Borit valójában Molnár Borbálának hívták. A becenév a nagyapjától maradt rá, akit viszont Nagy Jánosnak hívtak. Állítólag alacsony ember volt. *Így lesz Nagy Jánosból Kis Jankó: Mezőkövesden a humor is kézimunka.*",
+    "Bori négy osztály után otthagyta az iskolát, hogy segítsen az anyjának a megrendelésekkel. Ő rajzolta elő a mintákat, gyors, biztos kézzel, a többiek pedig kihímezték. Százrózsás Borinak is hívták. 1953-ban kapta meg a Népművészet Mestere címet, egy évvel a halála előtt. A háza ma emlékház."
+   ],
    "why": "Mert itt az ördögöt is hímzéssel intézik el.",
    "knowTitle": "Jó tudni",
    "know": [
@@ -115,6 +131,10 @@ const PLACES = [
     "Nad jeziorem Kavicsos stoi kościół Najświętszego Serca Jezusowego. Kamień węgielny położono w 1922 roku, a poświęcono go w 1995. *73 lata. Kto robił remont, ten zrozumie.*",
     "I na koniec Zsóry. Gorąca woda wytrysnęła w 1939 roku na ziemi Lajosa Zsóryego i od tamtej pory można się w niej moczyć. A polskie miasto partnerskie Mezőkövesd to, nie żartuję, Żory. *Wy macie Żory, my mamy Zsóry. Nasze są cieplejsze.*"
    ],
+   "more": [
+    "Bori Kis Jankó naprawdę nazywała się Borbála Molnár. Przydomek odziedziczyła po dziadku, który z kolei nazywał się János Nagy, czyli Jan Wielki. Podobno był niskiego wzrostu. *I tak z Wielkiego Jana zrobił się Mały Janek: w Mezőkövesd nawet humor to rękodzieło.*",
+    "Bori po czterech klasach zostawiła szkołę, żeby pomagać mamie przy zamówieniach. To ona rysowała wzory, szybką i pewną ręką, a inne kobiety je haftowały. Nazywano ją też Bori od Stu Róż. W 1953 roku, rok przed śmiercią, dostała tytuł Mistrza Sztuki Ludowej. W jej domu jest dziś izba pamięci."
+   ],
    "why": "Bo tutaj nawet diabła załatwia się haftem.",
    "knowTitle": "Warto wiedzieć",
    "know": [
@@ -132,6 +152,10 @@ const PLACES = [
     "In the Hadas quarter you will find old houses and craft workshops, including the memorial house of Bori Kis Jankó. You have probably seen her roses before, even if this is the first time you hear her name.",
     "On the shore of Kavicsos lake stands the Church of the Sacred Heart. The foundation stone was laid in 1922, and it was consecrated in 1995. *73 years. Anyone who has ever renovated a house will understand.*",
     "And finally, Zsóry. Hot water burst out of the ground in 1939 on Lajos Zsóry's estate, and people have been soaking in it ever since. Mezőkövesd's Polish twin town, and I am not joking, is called Żory. *Poland has Żory, we have Zsóry. Ours is warmer.*"
+   ],
+   "more": [
+    "Bori Kis Jankó’s real name was Borbála Molnár. The nickname came from her grandfather, whose name was János Nagy: John Big. They say he was a short man. *That is how Big John became Little Johnny: in Mezőkövesd even the humour is handmade.*",
+    "Bori left school after four years to help her mother with orders. She drew the patterns with a quick, sure hand, and other women embroidered them. They also called her Bori of the Hundred Roses. In 1953, a year before she died, she was named a Master of Folk Art. Her house is now a memorial museum."
    ],
    "why": "Because here even the devil gets sorted out with embroidery.",
    "knowTitle": "Good to know",
@@ -162,6 +186,10 @@ const PLACES = [
     "A parkolótól észak felé vannak a kövek, dél felé a Nagyvölgy-tető két kilátója. Ha nem tudtok dönteni, ne döntsetek: a kettő együtt is csak nagyjából 2,2 km oda-vissza.",
     "Június közepén pedig érik a szomolyai fekete cseresznye. Ez uniós oltalmat kapott, az önuralmatok viszont nem fog."
    ],
+   "more": [
+    "A legszebb szikla neve Királyszéke, egymaga 48 fülkét visel. A tudósok régóta vitatkoznak rajta. Az egri Bartalos Gyula szerint síremlék volt, és a fülkékben urnák álltak. Saád Andor, egy miskolci orvos szerint méheket tartottak bennük, ma ez a legismertebb magyarázat. Az 1960-as években ástak is a kövek előtt: találtak cserepeket és egy karddarabot. Választ nem.",
+    "A fekete cseresznye is majdnem rejtély lett. Az 1980-as évekre szinte eltűnt a környékről, aztán újratelepítették. *Ez az a ritka szomolyai ügy, amelyet sikerült megoldani.*"
+   ],
    "why": "Mert ritka az olyan rejtély, amely mellé fél óra alatt oda lehet sétálni.",
    "knowTitle": "Jó tudni",
    "know": [
@@ -179,6 +207,10 @@ const PLACES = [
     "Z parkingu na północ idzie się do kamieni, na południe do dwóch wież widokowych na Nagyvölgy-tető. Nie możecie się zdecydować? To się nie decydujcie: obie trasy razem to tylko około 2,2 km tam i z powrotem.",
     "A w połowie czerwca dojrzewa czarna czereśnia z Szomolyi. Ona jest pod ochroną Unii, wasza silna wola niestety nie."
    ],
+   "more": [
+    "Najpiękniejsza skała nazywa się Királyszéke, czyli Królewski Tron, i sama ma 48 nisz. Uczeni spierają się o nią od dawna. Gyula Bartalos z Egeru uważał, że to nagrobek, a w niszach stały urny. Andor Saád, lekarz z Miszkolca, twierdził, że trzymano w nich pszczoły, i to wyjaśnienie jest dziś najbardziej znane. W latach 60. prowadzono przed skałami wykopaliska: znaleziono skorupy naczyń i kawałek miecza. Odpowiedzi nie.",
+    "Czarna czereśnia też prawie stała się zagadką. Do lat 80. niemal zniknęła z okolicy, potem posadzono ją na nowo. *To ta rzadka sprawa z Szomolyi, którą udało się rozwiązać.*"
+   ],
    "why": "Bo rzadko trafia się zagadka, do której można dojść spacerem.",
    "knowTitle": "Warto wiedzieć",
    "know": [
@@ -195,6 +227,10 @@ const PLACES = [
     "Eight beehive stones stand on Vén-hegy hill, with 117 niches carved into them. No other place in Hungary has as many. Nobody knows for sure what they were for. Perhaps people kept bees in them, but one niche in stone no. VIII slopes so much that the bees would have fallen out.",
     "From the car park, the stones are to the north and the two lookout towers of Nagyvölgy-tető are to the south. Can't decide? Then don't: both together are only about 2.2 km there and back.",
     "And in mid-June the black cherries of Szomolya ripen. They are protected by the European Union. Your self-control, sadly, is not."
+   ],
+   "more": [
+    "The finest rock is called Királyszéke, the King’s Seat, and it has 48 niches all by itself. Scholars have been arguing about it for ages. Gyula Bartalos of Eger thought it was a tomb, with urns standing in the niches. Andor Saád, a doctor from Miskolc, said people kept bees in them, and that is the best-known explanation today. In the 1960s they even dug in front of the rocks: they found potsherds and a piece of a sword. No answer, though.",
+    "The black cherry nearly became a mystery too. By the 1980s it had almost vanished from the area, then it was planted again. *It is that rare Szomolya case that actually got solved.*"
    ],
    "why": "Because you don't often find a mystery within walking distance.",
    "knowTitle": "Good to know",
@@ -224,6 +260,10 @@ const PLACES = [
     "Itt nem építettek házat, hanem kivájták. 1935-ben a falubeliek ötöde lakott barlangban. Később a lakók elköltöztek, 1997 óta pedig művésztelep működik itt. Azóta van olyan kemence, amelyik félszemmel visszanéz rátok, és olyan terem, ahol érdemes megszólalni, mert különösen szól benne a hang.",
     "A filmesek is felfedezték: a *Dűne: Prófécia* második részében ez a Harkonnenek otthona. A barlangokat egykor a szegények vájták, a filmben meg az űr leggonoszabb családja költözött be."
    ],
+   "more": [
+    "1930-ban 249-en laktak itt, 70 barlangban. Kívül meszelt fal, bent szoba, konyha, kemence, az udvaron kőbe vájt ól. Nyáron hűvös volt, télen meleg, csak a nedvességgel nem lehetett megegyezni.",
+    "És ez nem a középkor. 1970-ben még 159 ember élt barlanglakásban a faluban. *Az ember ekkor már járt a Holdon. Noszvajon meg még a sziklában laktak.*"
+   ],
    "why": "Mert az Arrakis messze van, Noszvaj meg útba esik.",
    "knowTitle": "Jó tudni",
    "know": [
@@ -240,6 +280,10 @@ const PLACES = [
     "Tutaj domu się nie budowało, tylko go wykuwało. W 1935 roku co piąty mieszkaniec wsi żył w jaskini. Później mieszkańcy się wyprowadzili, a od 1997 roku działa tu kolonia artystyczna. Dlatego jest tu piec, który patrzy na was jednym okiem, i sala, w której warto się odezwać, bo głos brzmi w niej niezwykle.",
     "Odkryli to miejsce także filmowcy: w drugim odcinku serialu *Diuna: Proroctwo* to dom Harkonnenów. Jaskinie wykuwali kiedyś najbiedniejsi, a w serialu wprowadziła się najgorsza rodzina w kosmosie."
    ],
+   "more": [
+    "W 1930 roku mieszkało tu 249 osób w 70 jaskiniach. Na zewnątrz bielona ściana, w środku izba, kuchnia i piec, na podwórku chlewik wykuty w skale. Latem było chłodno, zimą ciepło, tylko z wilgocią nie dało się dogadać.",
+    "I to nie jest średniowiecze. Jeszcze w 1970 roku w takich domach mieszkało we wsi 159 osób. *Człowiek był już wtedy na Księżycu. A w Noszvaj wciąż mieszkano w skale.*"
+   ],
    "why": "Bo na Arrakis jest daleko, a Noszvaj macie po drodze.",
    "knowTitle": "Warto wiedzieć",
    "know": [
@@ -255,6 +299,10 @@ const PLACES = [
     "Pocem is the part of the village with the cave houses. Hungarians don't know what the name means. Poles get it straight away: *podziemie*, the underground.",
     "Here you didn't build a house, you carved one. In 1935 one villager in five lived in a cave. Later the residents moved out, and since 1997 there has been an artists' colony here. That is why there is a stove that looks back at you with one eye, and a room where it is worth saying something out loud, because your voice sounds quite extraordinary.",
     "Film-makers have found it too: in the second episode of *Dune: Prophecy* this is the home of the Harkonnens. The caves were once carved by the poorest people in the village; in the series, the nastiest family in space moved in."
+   ],
+   "more": [
+    "In 1930, 249 people lived here in 70 caves. A whitewashed wall outside, a room, a kitchen and a stove inside, and a pigsty cut into the rock in the yard. It was cool in summer and warm in winter; only the damp refused to negotiate.",
+    "And this was not the Middle Ages. In 1970, 159 people in the village still lived in cave homes. *By then humans had been to the Moon. In Noszvaj they were still living in the rock.*"
    ],
    "why": "Because Arrakis is a long way off, and Noszvaj is on your way.",
    "knowTitle": "Good to know",
@@ -282,6 +330,10 @@ const PLACES = [
     "Tavasszal egyes években ezrével vonulnak a tóhoz petézni, csak hát közben ott van az út. Eleinte önkéntesek segítették át őket, aztán a nemzeti park közel egy kilométeres szakaszon tíz alagutat épített nekik az út alá. *Tíz alagút, jegy nélkül.*",
     "A tónál nincs semmi dolgotok. Pont ez a jó benne: víz, fű, a háttérben a Bükk, és a szendvics, amit reggel becsomagoltatok."
    ],
+   "more": [
+    "2026 áprilisában egy szombat este nem csak békák jártak a tónál. Egy medve is lejött inni. Egy horgász levideózta, az ország meg végignézte. A medve megszomjazott, ivott, és továbbállt. *Kulturáltabban viselkedett, mint sok turista.*",
+    "Ha mégis összefutnátok vele: ne menjetek közelebb, ne etessétek, ne szelfizzetek vele. Ha autóban ültök, maradjatok benne. A park szerint a medve alapvetően kerüli az embert."
+   ],
    "why": "Mert a békák is ide tartanak, és ők tudják.",
    "knowTitle": "Jó tudni",
    "know": [
@@ -297,6 +349,10 @@ const PLACES = [
     "Wiosną, w niektórych latach tysiącami, wędrują do jeziora, żeby złożyć skrzek, a po drodze mają szosę. Najpierw przenosili je wolontariusze, potem park narodowy zbudował im pod drogą dziesięć tuneli na odcinku prawie kilometra. *Dziesięć tuneli, bez biletów.*",
     "Nad jeziorem nie macie nic do roboty. I to jest w nim najlepsze: woda, trawa, w tle Góry Bukowe i kanapka, którą spakowaliście rano."
    ],
+   "more": [
+    "W kwietniu 2026 roku, w sobotni wieczór, nad jezioro przyszły nie tylko żaby. Napić się przyszedł też niedźwiedź. Pewien wędkarz go nagrał, a obejrzał cały kraj. Niedźwiedziowi chciało się pić, napił się i poszedł dalej. *Zachował się kulturalniej niż niejeden turysta.*",
+    "Gdybyście jednak go spotkali: nie podchodźcie bliżej, nie karmcie go i nie róbcie sobie z nim selfie. Jeśli siedzicie w aucie, zostańcie w środku. Według parku narodowego niedźwiedź z natury unika ludzi."
+   ],
    "why": "Bo żaby też tu zmierzają, a one się znają.",
    "knowTitle": "Warto wiedzieć",
    "know": [
@@ -311,6 +367,10 @@ const PLACES = [
     "Driving from Noszvaj to Bogács, you pass over an underground line. It belongs to the frogs.",
     "In spring, in some years by the thousand, they make their way to the lake to spawn, and there is a road in between. At first volunteers helped them across, then the national park built ten tunnels for them under a stretch of nearly a kilometre. *Ten tunnels, no tickets.*",
     "There is nothing for you to do at the lake. That is the best thing about it: water, grass, the Bükk mountains in the background and the sandwich you packed this morning."
+   ],
+   "more": [
+    "One Saturday evening in April 2026, frogs were not the only visitors at the lake. A bear came down for a drink. An angler filmed it, and the whole country watched. The bear was thirsty, had a drink and moved on. *It behaved better than many tourists.*",
+    "If you do run into it: don’t go closer, don’t feed it and don’t take a selfie with it. If you are in a car, stay inside. According to the national park, bears generally avoid people."
    ],
    "why": "Because the frogs are heading here too, and they know what they are doing.",
    "knowTitle": "Good to know",
@@ -336,6 +396,10 @@ const PLACES = [
     "Este irány a Cserépi úti pincesor. A pincéket tufába vájták, a gazdák pedig szívesen töltenek. Itt derül ki, miért kétnapos ez a túra.",
     "*Parkolni szinte bárhol lehet. Kóstoló után elhajtani már nem.*"
    ],
+   "more": [
+    "1955. október 9-én, délután kettő körül, éppen műszakváltás után lezuhant a fúrószár. Megrepedt a kőzet, és feltört a forró víz. A gyógyvizet tehát egy munkahelyi balesetnek köszönhetjük.",
+    "A kutat pár nap múlva cementdugóval lezárták. A falu viszont nem felejtette el. Néhány évvel később újra fúrtak, ezúttal szándékosan vízre, a helyiek pedig társadalmi munkában már ásták mellette a medence gödrét. *Ez a hit: kiásni a medencét, mielőtt megjön a víz.*"
+   ],
    "why": "Fürdő és bor egy faluban. Kell ennél több indok?",
    "knowTitle": "Jó tudni",
    "know": [
@@ -352,6 +416,10 @@ const PLACES = [
     "Wieczorem idziemy na ulicę Cserépi, do rzędu winnych piwniczek. Wykuto je w tufie, a gospodarze chętnie nalewają. Tu wychodzi na jaw, dlaczego ta wycieczka trwa dwa dni.",
     "*Zaparkować można prawie wszędzie. Odjechać po degustacji już nie.*"
    ],
+   "more": [
+    "9 października 1955 roku, około drugiej po południu, zaraz po zmianie szychty, spadła żerdź wiertnicza. Skała pękła i trysnęła gorąca woda. Wodę leczniczą zawdzięczamy więc wypadkowi przy pracy.",
+    "Po kilku dniach odwiert zamknięto cementowym korkiem. Wieś jednak o nim nie zapomniała. Parę lat później wiercono znowu, tym razem celowo w poszukiwaniu wody, a mieszkańcy obok, w czynie społecznym, już kopali dół pod basen. *To się nazywa wiara: wykopać basen, zanim przyjdzie woda.*"
+   ],
    "why": "Kąpielisko i wino w jednej wsi. Trzeba wam więcej powodów?",
    "knowTitle": "Warto wiedzieć",
    "know": [
@@ -367,6 +435,10 @@ const PLACES = [
     "They drilled for oil and hot water came up. Elsewhere that is called a failure. In Bogács they built a pool on it in 1959. The sulphurous medicinal water is still flowing, and you can soak in it in winter too.",
     "In the evening we head for the row of wine cellars on Cserépi út. They were carved into tuff, and the owners are happy to pour. This is where you find out why the tour takes two days.",
     "*You can park almost anywhere. Driving off after the tasting is another matter.*"
+   ],
+   "more": [
+    "On 9 October 1955, around two in the afternoon, just after a change of shift, the drill string fell. The rock cracked and hot water burst out. So we owe the healing water to an accident at work.",
+    "A few days later the well was sealed with a cement plug. But the village did not forget it. A few years later they drilled again, this time for water on purpose, while the locals were already digging the pool next to it as volunteers. *That is what faith looks like: digging the pool before the water arrives.*"
    ],
    "why": "Baths and wine in one village. Do you need any more reasons?",
    "knowTitle": "Good to know",
@@ -394,6 +466,10 @@ const PLACES = [
     "Innen négy perccel arrébb áll a Millenniumi kilátó, amely maga is olyan, mint egy óriási kaptárkő. Aki még bírja, elsétál az Ördögtoronyhoz: több mint hat méter magas igazi kaptárkő, három fülkével.",
     "Cserépfalu lengyel testvértelepülése 1997 óta Klucze. *Vagyis a Bükkalja kulcsa hivatalosan is Lengyelországban van.* 🔑"
    ],
+   "more": [
+    "A kőbányában előbb kibányászták a követ, aztán beköltöztek a helyére. A lakásból kivájt követ eladták, vagyis itt az építkezés hozta a pénzt, nem vitte. *Ezt a módszert azóta sajnos elfelejtettük.*",
+    "Az utolsó lakó 1969-ben költözött ki. Abban az évben, amikor az amerikaiak a Holdra szálltak."
+   ],
    "why": "Mert ennél olcsóbban senki sem jut el Amerikába.",
    "knowTitle": "Jó tudni (a Berezdalja utcai táblától)",
    "know": [
@@ -413,6 +489,10 @@ const PLACES = [
     "Cztery minuty dalej stoi Wieża Millenijna, która sama wygląda jak ogromny kamień ulowy. Kto ma jeszcze siłę, niech idzie do Diabelskiej Wieży (Ördögtorony): to prawdziwy kamień ulowy, wysoki na ponad sześć metrów, z trzema niszami.",
     "Polską gminą partnerską Cserépfalu są od 1997 roku Klucze. *Czyli klucze do Bükkalji są oficjalnie w Polsce.* 🔑"
    ],
+   "more": [
+    "W kamieniołomie najpierw wydobyto kamień, a potem ludzie wprowadzili się na jego miejsce. Kamień wykuty z mieszkania sprzedawali, czyli tutaj budowa przynosiła pieniądze, zamiast je pochłaniać. *Niestety od tamtej pory zapomnieliśmy, jak to się robi.*",
+    "Ostatni mieszkaniec wyprowadził się w 1969 roku. W tym samym, w którym Amerykanie wylądowali na Księżycu."
+   ],
    "why": "Bo taniej do Ameryki nie dolecicie.",
    "knowTitle": "Warto wiedzieć (od drogowskazu na ulicy Berezdalja)",
    "know": [
@@ -431,6 +511,10 @@ const PLACES = [
     "Kisamerika, \"Little America\", is an abandoned quarry where the poorest people carved homes into the walls. The mocking name stuck during the Great Depression: *the better-off sailed to America, the poorer ones got as far as the edge of the village.*",
     "Four minutes further on stands the Millennium lookout tower, which looks like a giant beehive stone itself. If you still have the energy, walk on to the Devil's Tower (Ördögtorony): a real beehive stone, more than six metres high, with three niches.",
     "Since 1997 Cserépfalu has been twinned with a Polish municipality called Klucze, which means \"keys\". *So the keys to Bükkalja are officially in Poland.* 🔑"
+   ],
+   "more": [
+    "First they quarried the stone, then people moved into the space it left. They sold the stone they carved out of their homes, so here building a house made money instead of eating it. *Sadly, we have forgotten how to do that.*",
+    "The last resident moved out in 1969. The same year the Americans landed on the Moon."
    ],
    "why": "Because you won't get to America any cheaper.",
    "knowTitle": "Good to know (from the signpost on Berezdalja utca)",
@@ -462,6 +546,10 @@ const PLACES = [
     "A barlangon túl van egy félbehagyott kőfejtő. Néha ide járok ki csillagokat fotózni. A Bükki Nemzeti Park 2017 óta nemzetközi csillagoségbolt-park, és itt meg is értitek, miért: leül az ember egy kőre, felnéz, és egy ideig nem mond semmit.",
     "*A neandervölgyieknek reklámmentes kilátásuk volt. Azóta sem változott semmi.*"
    ],
+   "more": [
+    "1932 telén Dancza János munkanélküli lakatossegéd volt Egerben. Szükségmunkára jelentkezett, és öt társával ásni kezdett ebben a barlangban. Április 27-én előkerült az első magyarországi neandervölgyi. *A munkaügyi hivatal azóta sem közvetített ki senkit ilyen messzire.*",
+    "Aztán évekig vitatkoztak, kié a felfedezés: azé, aki megtalálta, vagy azé a tudósé, aki feldolgozta. A barlangot közben átnevezték Mussolini-barlangnak. Ez a név 1945-ig tartott. A Suba-lyuk maradt."
+   ],
    "why": "Mert ezt az eget városból nem lehet látni.",
    "knowTitle": "Jó tudni",
    "know": [
@@ -481,6 +569,10 @@ const PLACES = [
     "Za jaskinią jest porzucony kamieniołom. Czasem przyjeżdżam tu fotografować gwiazdy. Bukowy Park Narodowy jest od 2017 roku międzynarodowym parkiem ciemnego nieba i tutaj zrozumiecie dlaczego: człowiek siada na kamieniu, patrzy w górę i przez jakiś czas nic nie mówi.",
     "*Neandertalczycy mieli tu widok bez reklam. Do dziś nic się nie zmieniło.*"
    ],
+   "more": [
+    "Zimą 1932 roku János Dancza był w Egerze bezrobotnym czeladnikiem ślusarskim. Zgłosił się do robót interwencyjnych i z pięcioma towarzyszami zaczął kopać w tej jaskini. 27 kwietnia znaleźli pierwszego neandertalczyka na Węgrzech. *Żaden urząd pracy nie wysłał już nikogo tak daleko.*",
+    "Potem latami spierano się, czyje to odkrycie: tego, kto znalazł, czy uczonego, który znalezisko opracował. Jaskinię w międzyczasie przemianowano na jaskinię Mussoliniego. Ta nazwa przetrwała do 1945 roku. Suba-lyuk została."
+   ],
    "why": "Bo takiego nieba z miasta nie zobaczycie.",
    "knowTitle": "Warto wiedzieć",
    "know": [
@@ -499,6 +591,10 @@ const PLACES = [
     "In 1932 the remains of a young woman and a child of about three were found in a cave on the side of the Hór valley. They were Neanderthals, and they lived here around 70,000 years ago. A relief by the road shows the family. The father is bringing the mother a flower. Apparently the rules for coming home haven't changed since.",
     "Beyond the cave there is an abandoned quarry. I sometimes come out here to photograph the stars. Bükk National Park has been an international dark-sky park since 2017, and here you will understand why: you sit down on a stone, look up, and say nothing for a while.",
     "*The Neanderthals had a view without adverts. Nothing has changed since.*"
+   ],
+   "more": [
+    "In the winter of 1932 János Dancza was an unemployed locksmith’s assistant in Eger. He signed up for relief work and started digging in this cave with five companions. On 27 April they found the first Neanderthal in Hungary. *No job centre has sent anyone that far since.*",
+    "Then came years of arguing over whose discovery it was: the man who found it, or the scholar who studied it. Meanwhile the cave was renamed Mussolini Cave. That name lasted until 1945. Suba-lyuk stayed."
    ],
    "why": "Because you can't see a sky like this from the city.",
    "knowTitle": "Good to know",
