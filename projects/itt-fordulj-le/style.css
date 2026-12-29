@@ -21,17 +21,17 @@ a{color:inherit}button{font:inherit;color:inherit;cursor:pointer}img{display:blo
 .lead,.tour p{text-wrap:pretty}
 /* megálló: bal oldalt a sztori, jobb oldalt a képek */
 .stop{max-width:1180px;margin:clamp(72px,10vw,128px) auto 0;padding:0 max(4vw,16px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-areas:"h h" "text cover" "text more" "wide wide";grid-template-rows:auto auto 1fr;gap:18px clamp(24px,4vw,56px);scroll-margin-top:24px}
-.stop h2{grid-area:h;margin:0 0 6px;display:flex;flex-direction:column;align-items:flex-start;gap:18px}
+.stop .head{grid-area:h;margin:0 0 6px;display:flex;flex-direction:column;align-items:flex-start;gap:18px}
 .stop .sign{font-size:clamp(20px,2.3vw,26px)}.stop .sign b{font:500 1em 'DM Mono',monospace;padding-right:.55em;border-right:2px solid #fff}
 .ttl{font-size:clamp(30px,4.8vw,54px);line-height:1.08;letter-spacing:-.04em;font-weight:800;text-wrap:balance}
 .cover{grid-area:cover}.text{grid-area:text}.more{grid-area:more;display:grid;gap:16px;align-content:start}.row{display:flex;gap:14px}.row figure{flex:var(--ar) 1 0}.wide{grid-area:wide}
 .text>p{margin:0 0 1em;max-width:62ch}.text em{color:var(--gold);font-style:normal;font-weight:600}
 .stop figure img{width:100%;border-radius:10px;background:var(--panel)}
-.solo .cover{grid-row:2/4}.solo .cover figure{position:sticky;top:24px}
+[data-region=derenk] .stop{margin-top:20px}.solo .cover{grid-row:2/4}.solo .cover figure{position:sticky;top:24px}
 .cover .tall img{max-height:760px;object-fit:cover}
 figcaption{hyphens:auto;overflow-wrap:anywhere;color:var(--dim);font-size:15px;line-height:1.45;margin-top:7px}
 .text .why{font-size:20px;line-height:1.45;font-weight:600;margin:1.3em 0}.why b{display:block;font-size:16px;font-weight:700;color:var(--teal)}
-.text h3{margin:0 0 8px;font-size:18px}
+.text :is(h2,h3){margin:0 0 8px;font-size:18px}
 .know{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
 .know li{display:grid;grid-template-columns:30px minmax(0,1fr);gap:8px;padding:10px 0;border-bottom:1px solid var(--line);font-size:16px;line-height:1.5}
 .know .warn{background:#3a2a10;border-radius:8px;border-bottom:0;padding:12px;margin:8px 0}
@@ -50,9 +50,33 @@ figcaption{hyphens:auto;overflow-wrap:anywhere;color:var(--dim);font-size:15px;l
 #map text{fill:#fff;font:700 21px Manrope,sans-serif}#map .n{fill:#061116;font:500 23px 'DM Mono',monospace;text-anchor:middle}#map .m{fill:#c3d2da;font-size:19px;font-weight:600}
 #map .l{paint-order:stroke;stroke:#12261f;stroke-width:7px;stroke-linejoin:round}
 #map circle.d1{fill:var(--teal)}#map circle.d2{fill:var(--gold)}#map a:hover .l{text-decoration:underline}
+/* nyitóoldal: rajzolt Magyarország, rajta barna táblák */
+.top{max-width:1180px;margin:auto;padding:clamp(22px,3vw,36px) max(4vw,16px) 0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:18px clamp(24px,4vw,52px);align-items:center}
+.top .sign{margin:0;font-size:clamp(34px,5vw,58px);letter-spacing:-.035em}.top p{margin:0;font-size:17px;line-height:1.55;text-wrap:pretty}
+.atlas{position:relative;max-width:1210px;margin:clamp(8px,1.5vw,20px) auto 0}
+.atlas>svg{display:block;width:100%;height:auto;overflow:visible}
+.land{fill:#1f4a38;stroke:#7fae8e;stroke-width:3;stroke-linejoin:round}.river,.lake{stroke:#5bb9d8;fill:none;stroke-width:4;stroke-linecap:round;stroke-linejoin:round}.river.big{stroke-width:6}.lake{fill:#5bb9d8}
+.h{fill:#3f7a57}.hl{fill:#2c5b43}
+#shapes path{fill:var(--gold);fill-opacity:.82;stroke:#fff3cf;stroke-width:3;transition:fill-opacity .15s}#shapes .lit path{fill-opacity:1;stroke-width:6}
+#labels span{position:absolute;white-space:nowrap;font-size:clamp(11px,1.35vw,16px);line-height:1.2;font-weight:600;text-shadow:0 0 4px #1f4a38,0 0 4px #1f4a38,0 0 4px #1f4a38}
+#labels .city{transform:translate(9px,-50%)}#labels .city::before{content:"";position:absolute;left:-14px;top:50%;width:9px;height:9px;margin-top:-4.5px;border-radius:50%;background:#fff}
+#labels .water{transform:translate(-50%,-50%) rotate(-24deg);color:#bfe9f7;margin-top:2.6%}
+#labels .blank{color:#b9d6c5;font-size:clamp(12px,1.9vw,23px);font-weight:500;text-align:center;white-space:pre-line!important;transform:translate(-50%,-50%)}
+#labels .krakow{text-shadow:none;color:var(--dim);transform:translate(-100%,-60%)}
+.post{position:absolute;display:flex;flex-direction:column;align-items:center;text-decoration:none;font-size:clamp(15px,2vw,24px)}
+.post::after{content:"";width:5px;height:clamp(12px,3vw,40px);background:#c9d3d8;border-radius:0 0 3px 3px}
+.post.up{transform:translate(-50%,-100%)}.post.down{flex-direction:column-reverse;transform:translate(-50%,0)}.post.down::after{border-radius:3px 3px 0 0}
+.post .sign{min-height:44px;transition:background .15s}.post.lit .sign{background:#945a29;--sign:#945a29}
+.credit{max-width:1180px;margin:6px auto 0;padding:0 max(4vw,16px);color:var(--dim);font-size:15px}
+.regions{max-width:1180px;margin:clamp(56px,8vw,96px) auto 0;padding:0 max(4vw,16px)}
+.regions h2{font-size:clamp(30px,4.8vw,54px);line-height:1.08;letter-spacing:-.04em;margin:0 0 26px}
+#regionList{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:40px clamp(24px,4vw,56px)}
+.regions figure img{width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:10px;background:var(--panel)}
+.regions h3{font-size:28px;letter-spacing:-.03em;margin:16px 0 4px}.regions article p{margin:0 0 8px;max-width:52ch}.regions .count{color:var(--gold);font-weight:600}.regions .btn{margin-top:8px}
+.soon{color:var(--dim);margin:36px 0 0}
 .bye{max-width:1180px;margin:clamp(72px,10vw,128px) auto 64px;padding:0 max(4vw,16px);display:grid;grid-template-columns:minmax(0,440px) minmax(0,1fr);gap:24px clamp(24px,4vw,56px);align-items:center}
 .bye img{border-radius:10px}.bye .staff{margin:18px 0 0;color:var(--dim)}.bye .say{font-size:clamp(23px,3vw,36px);line-height:1.28;font-weight:700;letter-spacing:-.025em;margin:0;text-wrap:balance}
-@media(max-width:860px){.stop{grid-template-columns:minmax(0,1fr);grid-template-areas:"h" "cover" "text" "more" "wide";grid-template-rows:none}.solo .cover{grid-row:auto}.solo .cover figure{position:static}.cover .tall img{max-height:520px}.tour,.bye{grid-template-columns:minmax(0,1fr)}.acts .btn{flex:1 1 auto;justify-content:center}}
+@media(max-width:860px){.top{grid-template-columns:minmax(0,1fr)}.top .sign{justify-self:start}.atlas{margin-top:34px}.stop{grid-template-columns:minmax(0,1fr);grid-template-areas:"h" "cover" "text" "more" "wide";grid-template-rows:none}.solo .cover{grid-row:auto}.solo .cover figure{position:static}.cover .tall img{max-height:520px}.tour,.bye{grid-template-columns:minmax(0,1fr)}.acts .btn{flex:1 1 auto;justify-content:center}}
 @media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
 /* olvasó nézet: világos alapon sötét keretek */
 html.a11y-reading{--teal:#00736c;--gold:#8a6100}
@@ -61,3 +85,6 @@ html.a11y-reading .hero .sign{background-color:#fff!important}
 html.a11y-reading .langs [aria-pressed=true]{border:3px solid #17212b!important}
 html.a11y-reading #map{border:1px solid #5d6973;background:#fff!important}html.a11y-reading #map .l{stroke:#fff}html.a11y-reading #map text{fill:#17212b}html.a11y-reading #map .n{fill:#fff}html.a11y-reading .m3d{stroke:#fff}
 html.a11y-high-contrast .btn.main{color:#061116!important}
+html.a11y-reading .land{fill:#e3efe6;stroke:#17212b}html.a11y-reading .h{fill:#b9d3c0}html.a11y-reading .hl{fill:#9dbfa8}html.a11y-reading #shapes path{stroke:#17212b}html.a11y-reading :is(.post .sign){background-color:#fff!important}html.a11y-reading .post::after{background:#17212b}html.a11y-reading #labels .city::before{background-color:#17212b!important}
+/* telefonon a Bükkalja táblája mellé nem férne ki Budapest neve */
+@media(max-width:700px){#labels .budapest{transform:translate(calc(-100% - 9px),-50%)}#labels .budapest::before{left:auto;right:-14px}#labels .krakow{transform:translate(-128%,-60%)}}

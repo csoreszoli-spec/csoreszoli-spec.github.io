@@ -1,9 +1,11 @@
 // Az „Itt fordulj le!” oldal helyei, a megjelenés sorrendjében.
 // Szövegben: *dőlt*, **félkövér**, [felirat](https://link). A story egy-egy eleme egy bekezdés, a know egy-egy sora a „Jó tudni” doboz.
+// region: melyik tájegység oldalán jelenik meg (regions.js); day: a kör hányadik napja (0: külön kirándulás).
 // go: a Google Térkép célpontja; photos: képek az img mappából, az első a legnagyobb; wide: széles kép; a svg: true rajz, amíg nincs saját fotó.
 const PLACES = [
  {
   "id": "derenk",
+  "region": "derenk",
   "day": 0,
   "go": "Szalamandra+H%C3%A1z,+Sz%C3%B6gliget",
   "photos": [
@@ -75,6 +77,7 @@ const PLACES = [
  },
  {
   "id": "mezokovesd",
+  "region": "bukkalja",
   "day": 1,
   "go": "47.80475,20.56150",
   "photos": [
@@ -141,6 +144,7 @@ const PLACES = [
  },
  {
   "id": "szomolya",
+  "region": "bukkalja",
   "day": 1,
   "go": "47.889151,20.486658",
   "photos": [
@@ -204,6 +208,7 @@ const PLACES = [
  },
  {
   "id": "noszvaj",
+  "region": "bukkalja",
   "day": 1,
   "go": "47.929721,20.483510",
   "photos": [
@@ -262,6 +267,7 @@ const PLACES = [
  },
  {
   "id": "bogacsi-to",
+  "region": "bukkalja",
   "day": 1,
   "go": "47.913605,20.519429",
   "photos": [
@@ -316,6 +322,7 @@ const PLACES = [
  },
  {
   "id": "bogacs",
+  "region": "bukkalja",
   "day": 1,
   "go": "Cser%C3%A9pi+%C3%BAt,+Bog%C3%A1cs",
   "photos": [
@@ -372,6 +379,7 @@ const PLACES = [
  },
  {
   "id": "cserepfalu",
+  "region": "bukkalja",
   "day": 2,
   "go": "Berezdalja+utca,+Cser%C3%A9pfalu",
   "photos": [
@@ -437,6 +445,7 @@ const PLACES = [
  },
  {
   "id": "suba-lyuk",
+  "region": "bukkalja",
   "day": 2,
   "go": "47.955300,20.530650",
   "photos": [
