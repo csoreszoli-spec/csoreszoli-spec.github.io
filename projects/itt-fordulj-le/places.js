@@ -1134,7 +1134,7 @@ const PLACES = [
  {
   "id": "bukkszentkereszt",
   "region": "bukk",
-  "day": 2,
+  "day": 1,
   "go": "B%C3%BCkkszentkereszt",
   "photos": [
    "szentkereszt-falu",
@@ -1205,7 +1205,7 @@ const PLACES = [
  {
   "id": "repashuta",
   "region": "bukk",
-  "day": 2,
+  "day": 1,
   "go": "R%C3%A9p%C3%A1shuta",
   "photos": [
    "repashuta"
@@ -1268,7 +1268,7 @@ const PLACES = [
  {
   "id": "az-ut",
   "region": "bukk",
-  "day": 2,
+  "day": 1,
   "go": "Fels%C5%91t%C3%A1rk%C3%A1ny&origin=Lillaf%C3%BCred",
   "photos": [
    "az-ut",
@@ -1332,7 +1332,7 @@ const PLACES = [
  {
   "id": "felsotarkany",
   "region": "bukk",
-  "day": 2,
+  "day": 1,
   "go": "Fels%C5%91t%C3%A1rk%C3%A1nyi-t%C3%B3",
   "photos": [
    "tarkany-csonak",
