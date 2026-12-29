@@ -83,7 +83,7 @@ function setLang(l){lang=l;const t=T[l];document.documentElement.lang=l;document
   document.querySelectorAll("[data-lang]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.lang===l));
   if(!ok){($("stops")||$("regionList")).textContent=t.broken;return}
   if(here){$("stops").innerHTML=all.map(stop).join("");if($("map")){drawDays();drawMap()}}else drawAtlas();
-  $("byePhoto").innerHTML=pic("buksi","(max-width:860px) 92vw, 440px")}
+  $("byePhoto").innerHTML=`<div class="row">${["kutyak","buksi"].map(k=>pic(k,"(max-width:860px) 46vw, 330px")).join("")}</div>`}
 document.querySelector(".langs").addEventListener("click",e=>{const b=e.target.closest("[data-lang]");if(b&&b.dataset.lang!==lang){store.set("csorike-lang",b.dataset.lang);setLang(b.dataset.lang)}});
 const want=new URLSearchParams(location.search).get("lang")||store.get("csorike-lang")||(navigator.language||"hu").slice(0,2);
 setLang(T[want]?want:want==="cs"||want==="sk"?"pl":"en");
