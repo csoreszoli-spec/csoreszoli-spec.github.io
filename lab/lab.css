@@ -13,7 +13,7 @@
 .experiments-head h2{font-size:clamp(1.8rem,4vw,3rem);line-height:1.12;letter-spacing:-.04em;margin:0;max-width:560px}
 .experiments-head p{max-width:440px;margin:0;color:#a9b8c8;line-height:1.7}
 .experiment{--s:#38d9cf;border:1px solid rgba(150,180,200,.18);border-left:3px solid var(--s);background:rgba(9,22,36,.55);border-radius:6px;padding:28px 30px;margin-bottom:18px;scroll-margin-top:20px}
-.experiment.sShelf{--s:#f2c14e}.experiment.sBin{--s:#c3b2e8}
+.experiment.sShelf{--s:#f2c14e}.experiment.sBin{--s:#c3b2e8}.experiment.sRoad{--s:#e8a46a}
 .experiment-head{display:grid;grid-template-columns:1fr auto;gap:4px 24px;align-items:center;margin-bottom:22px}
 .experiment-no{grid-column:1/-1;font:11px 'DM Mono',monospace;letter-spacing:.1em;color:#8fb3bf}
 .experiment h3{margin:0;font-size:clamp(1.35rem,2.4vw,1.75rem);line-height:1.25;letter-spacing:-.03em}
