@@ -6,7 +6,7 @@ hu:{skip:"Ugrás a helyekhez",back:"← Projektek",title:"Itt fordulj le!",
   stops:(n,m)=>m?`Eddig ${n} megálló, és bővül`:`${n} megálló`,open1:"Megnézem",soFar:"Eddig hét megállónál fordultunk le. A Bükkalja ennél jóval nagyobb, úgyhogy ez a lista még bővül.",cities:["Budapest","Győr","Pécs","Szeged","Debrecen","Miskolc","Balaton"],
   tourText:"Kényelmes kör: az első este Bogácson alszunk, a második végén visszaérünk Mezőkövesdre.",
   day:n=>`${n}. nap`,open:n=>`A ${n}. nap útvonala a Google Térképen`,mapNote:"Vázlat: a sorrendet mutatja, nem a pontos utakat.",
-  why:"Miért fordulj le itt?",go:"Útvonal ide",m3:"M3 autópálya",onMap:"Derenk a Bratanki-térképen",newtab:"új lapon nyílik",
+  tell:"Mesélek még",why:"Miért fordulj le itt?",go:"Útvonal ide",m3:"M3 autópálya",onMap:"Derenk a Bratanki-térképen",newtab:"új lapon nyílik",
   staff:"Helyi szerkesztőség: Goldyka (terepszemle, fűminőség), Archie (terepszemle, Goldyka ellenőrzése) és Buksi (gasztronómiai rovat, asztal alatti kóstolás).",bye:"Ha valamelyik helyre eljuttok, küldjetek egy képet. Cserébe megmutatom, hova forduljatok le legközelebb.",broken:"A helyek most nem töltenek be. Valószínűleg elírás van a places.js fájlban."},
 pl:{skip:"Przejdź do miejsc",back:"← Projekty",title:"Skręć tutaj!",
   lead:"Z autostrady Węgry są proste, płaskie i pełne ciężarówek. A potem człowiek skręca i po dziesięciu minutach stoi przed domem wykutym w skale, w którym kręcono science fiction. Mieszkam w tych stronach i właśnie te miejsca pokazałbym wam, gdybyście wsiedli do mojego auta. Nie są najsłynniejsze. Właśnie dlatego warto się zatrzymać.",
@@ -14,7 +14,7 @@ pl:{skip:"Przejdź do miejsc",back:"← Projekty",title:"Skręć tutaj!",
   stops:(n,m)=>m?`Na razie ${n} przystanków, będzie więcej`:n===1?"1 przystanek":`Przystanki: ${n}`,open1:"Zobacz",soFar:"Na razie skręciliśmy w siedmiu miejscach. Bükkalja jest dużo większa, więc ta lista będzie rosła.",cities:["Budapeszt","Győr","Pecz","Segedyn","Debreczyn","Miszkolc","Balaton"],
   tourText:"Spokojna pętla: pierwszą noc spędzamy w Bogácsu, a pod koniec drugiego dnia wracamy do Mezőkövesd.",
   day:n=>`Dzień ${n}`,open:n=>`Trasa na dzień ${n} w Mapach Google`,mapNote:"Szkic: pokazuje kolejność, a nie dokładne drogi.",
-  why:"Dlaczego warto tu skręcić?",go:"Wyznacz trasę",m3:"autostrada M3",onMap:"Derenk na mapie bratanków",newtab:"otwiera się w nowej karcie",
+  tell:"Opowiem wam więcej",why:"Dlaczego warto tu skręcić?",go:"Wyznacz trasę",m3:"autostrada M3",onMap:"Derenk na mapie bratanków",newtab:"otwiera się w nowej karcie",
   staff:"Lokalna redakcja: Goldyka i Archie (inspekcja terenu) oraz Buksi (dział kulinarny, degustacja pod stołem).",bye:"Jeśli dotrzecie w któreś z tych miejsc, przyślijcie mi zdjęcie. W zamian pokażę wam, gdzie skręcić następnym razem.",broken:"Miejsca chwilowo się nie wczytują."},
 en:{skip:"Skip to the places",back:"← Projects",title:"Turn off here!",
   lead:"From the motorway, Hungary is straight, flat and full of lorries. Then you turn off, and ten minutes later you are standing in front of a cave house where they filmed science fiction. I live around here, and these are the places I would show you if you hopped into my car. They are not the most famous ones. That is exactly why they are worth a stop.",
@@ -22,7 +22,7 @@ en:{skip:"Skip to the places",back:"← Projects",title:"Turn off here!",
   stops:(n,m)=>m?`${n} stops so far, more to come`:n===1?"1 stop":`${n} stops`,open1:"Take a look",soFar:"So far we have turned off at seven places. Bükkalja is much bigger than that, so this list will grow.",cities:["Budapest","Győr","Pécs","Szeged","Debrecen","Miskolc","Balaton"],
   tourText:"An easy loop: we spend the first night in Bogács and get back to Mezőkövesd at the end of the second day.",
   day:n=>`Day ${n}`,open:n=>`Day ${n} route on Google Maps`,mapNote:"A sketch: it shows the order, not the exact roads.",
-  why:"Why turn off here?",go:"Directions",m3:"M3 motorway",onMap:"Derenk on the Bratanki map",newtab:"opens in a new tab",
+  tell:"Tell me more",why:"Why turn off here?",go:"Directions",m3:"M3 motorway",onMap:"Derenk on the Bratanki map",newtab:"opens in a new tab",
   staff:"Local staff: Goldyka (field inspection, grass quality), Archie (field inspection, inspecting Goldyka) and Buksi (food desk, under-the-table tasting).",bye:"If you make it to any of these places, send me a photo. In return, I’ll show you where to turn off next time.",broken:"The places can’t be loaded right now."}};
 const $=i=>document.getElementById(i),esc=s=>s.replace(/[&<>"']/g,c=>"&#"+c.charCodeAt(0)+";");
 const store={get(k){try{return localStorage.getItem(k)}catch{return null}},set(k,v){try{localStorage.setItem(k,v)}catch{}}};
@@ -48,6 +48,7 @@ function stop(p){const t=T[lang],x=p[lang],H=p.id===here?"h1":"h2",n=tour.indexO
   return `<article class="stop${rest.length?"":" solo"}" id="${p.id}" aria-labelledby="${p.id}-h"><${H} class="head" id="${p.id}-h" tabindex="-1"><span class="sign">${n?`<b>${n}</b>`:""}${esc(x.name)}<svg viewBox="0 0 48 48" aria-hidden="true"><path d="M12 42V26q0-10 10-10h16M29 6l10 10-10 10"/></svg></span><span class="sr">: </span><span class="ttl">${esc(x.title)}</span></${H}>
 <div class="cover">${pic(first,half,!n)}</div>
 <div class="text">${x.story.map(s=>`<p>${md(s)}</p>`).join("")}
+${x.more?`<details><summary>${t.tell}<span class="sr">: ${esc(x.name)}</span></summary>${x.more.map(s=>`<p>${md(s)}</p>`).join("")}</details>`:""}
 <p class="why"><b>${t.why}</b> ${md(x.why)}</p>
 ${H==="h1"?"<h2>":"<h3>"}${esc(x.knowTitle)}${H==="h1"?"</h2>":"</h3>"}<ul class="know">${x.know.map(tip).join("")}</ul>
 <p class="acts">${ext(DIR+p.go,`${t.go}<span class="sr">: ${esc(x.name)}</span>`,"btn main")}${p.id==="derenk"?`<a class="btn" href="${BASE}../bratanki-terkep/index.html#derenk">${t.onMap}</a>`:""}</p></div>
@@ -83,7 +84,7 @@ function setLang(l){lang=l;const t=T[l];document.documentElement.lang=l;document
   document.querySelectorAll("[data-lang]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.lang===l));
   if(!ok){($("stops")||$("regionList")).textContent=t.broken;return}
   if(here){$("stops").innerHTML=all.map(stop).join("");if($("map")){drawDays();drawMap()}}else drawAtlas();
-  $("byePhoto").innerHTML=pic("buksi","(max-width:860px) 92vw, 440px")}
+  $("byePhoto").innerHTML=`<div class="row">${["kutyak","buksi"].map(k=>pic(k,"(max-width:860px) 46vw, 330px")).join("")}</div>`}
 document.querySelector(".langs").addEventListener("click",e=>{const b=e.target.closest("[data-lang]");if(b&&b.dataset.lang!==lang){store.set("csorike-lang",b.dataset.lang);setLang(b.dataset.lang)}});
 const want=new URLSearchParams(location.search).get("lang")||store.get("csorike-lang")||(navigator.language||"hu").slice(0,2);
 setLang(T[want]?want:want==="cs"||want==="sk"?"pl":"en");
