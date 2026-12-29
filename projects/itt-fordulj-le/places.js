@@ -1,0 +1,900 @@
+// Az „Itt fordulj le!” oldal helyei, a megjelenés sorrendjében.
+// Szövegben: *dőlt*, **félkövér**, [felirat](https://link). A story egy-egy eleme egy bekezdés, a know egy-egy sora a „Jó tudni” doboz.
+// go: a Google Térkép célpontja; photos: képek az img mappából, az első a legnagyobb; wide: széles kép; a svg: true rajz, amíg nincs saját fotó.
+const PLACES = [
+ {
+  "id": "derenk",
+  "day": 0,
+  "go": "Szalamandra+H%C3%A1z,+Sz%C3%B6gliget",
+  "photos": [
+   "derenk"
+  ],
+  "hu": {
+   "name": "Derenk",
+   "title": "Lengyel falu a magyar erdő mélyén",
+   "story": [
+    "*„Anno 1717 per Polonos advenas inpopulatum.”* Vagyis: 1717-ben lengyel jövevények népesítették be. Ez áll a vármegye régi jegyzőkönyvében.",
+    "Az 1710–11-es pestis után Derenk kihalt. A helyükre a Szepességből jöttek gorálok, hegyi lengyelek, akik értettek az erdőhöz. Még a falu neve is ismerős nektek: szláv szó, a somfáról kapta. Lengyelül *dereń*.",
+    "Több mint kétszáz évig őrizték a régi, 18. századi lengyel nyelvüket. Aztán 1938 és 1943 között kiköltöztették őket, mert Horthy Miklós kormányzó itt akart medvéskertet és vadászterületet. A földjüket kifizették, de a közösség szétszóródott.",
+    "A régi sírkövek nagy részét elvitte az idő, de a nevek megmaradtak. Az anyakönyvekből 1865 derenki halott nevét gyűjtötték ki, 1789-től 1942-ig. A legrégebbiek közt ott van Gogolya, Bubenko, Kuchta, Zubriczky és Králik. Nézzétek végig a [listát](http://derenk.hu/?menu=tortenelem&id=6). Hátha valamelyik név ismerős otthonról.",
+    "Ma kápolna, a régi temető bejárata és egy jelképes sír áll az erdőben. 1994 óta minden július utolsó hétvégéjén visszatérnek a leszármazottak, búcsút tartanak, és a falu újra él egy kicsit.",
+    "Bevallom, én még nem jártam ott. Lehet, hogy ti előbb értek oda, mint én.",
+    "*Bolt nincs, térerőt nem ígérek, de az ősök a tieitek.* 🇵🇱"
+   ],
+   "why": "Mert itt az erdő közepén is hazaérkeztek egy kicsit.",
+   "knowTitle": "Jó tudni",
+   "know": [
+    "🅿️ Szögliget, Szalamandra Ház (Kossuth Lajos utca és Szabadság tér sarka). Derenkre autóval nem lehet bemenni.",
+    "🥾 5,4 km a Ménes-völgyön át, kb. 1,5 óra **oda**. Ugyanennyi vissza.",
+    "🎒 Vizet és ennivalót vigyetek, fent nincs bolt.",
+    "⚠️ Indulás előtt mindig nézzétek meg az [Aggteleki Nemzeti Park hivatalos oldalát](https://anp.hu/): az erdő néha le van zárva, vagy vadászat van."
+   ]
+  },
+  "pl": {
+   "name": "Derenk",
+   "title": "Polska wieś w głębi węgierskiego lasu",
+   "story": [
+    "*„Anno 1717 per Polonos advenas inpopulatum.”* Czyli: w 1717 roku zasiedlili ją polscy przybysze. Tak zapisano w dawnym protokole komitatu.",
+    "Po zarazie z lat 1710–1711 Derenk opustoszał. Na miejsce dawnych mieszkańców przyszli ze Spisza górale, którzy znali się na lesie. Nawet nazwa wsi brzmi dla was znajomo: jest słowiańska i pochodzi od derenia.",
+    "Przez ponad dwieście lat zachowali swoją dawną, osiemnastowieczną polszczyznę. Potem, w latach 1938–1943, wysiedlono ich, bo regent Miklós Horthy chciał mieć tu ogród dla niedźwiedzi i tereny łowieckie. Za ziemię im zapłacono, ale wspólnota się rozproszyła.",
+    "Większość starych nagrobków zabrał czas, ale nazwiska przetrwały. Z ksiąg metrykalnych zebrano nazwiska 1865 zmarłych mieszkańców Derenku z lat 1789–1942. Wśród najstarszych są Gogolya, Bubenko, Kuchta, Zubriczky i Králik. Przejrzyjcie [listę](http://derenk.hu/?menu=tortenelem&id=6). Może któreś nazwisko znacie z domu.",
+    "Dziś w lesie stoją kaplica, brama dawnego cmentarza i symboliczny grób. Od 1994 roku w każdy ostatni weekend lipca wracają tu potomkowie, odbywa się odpust i wieś znów trochę żyje.",
+    "Przyznam się: mnie jeszcze tam nie było. Możliwe, że dotrzecie tam przede mną.",
+    "*Sklepu nie ma, zasięgu nie obiecuję, ale przodkowie są wasi.* 🇵🇱"
+   ],
+   "why": "Bo tu, w środku węgierskiego lasu, też jesteście trochę u siebie.",
+   "knowTitle": "Warto wiedzieć",
+   "know": [
+    "🅿️ Szögliget, Szalamandra Ház (róg Kossuth Lajos utca i Szabadság tér). Do Derenku nie da się wjechać samochodem.",
+    "🥾 5,4 km doliną Ménes, ok. 1,5 godziny **w jedną stronę**. Z powrotem tyle samo.",
+    "🎒 Weźcie wodę i jedzenie, na miejscu nie ma sklepu.",
+    "⚠️ Przed wyjazdem zawsze sprawdźcie [oficjalną stronę Parku Narodowego Aggtelek](https://anp.hu/): czasem las jest zamknięty albo trwają polowania!"
+   ]
+  },
+  "en": {
+   "name": "Derenk",
+   "title": "A Polish village deep in a Hungarian forest",
+   "story": [
+    "*\"Anno 1717 per Polonos advenas inpopulatum.\"* In other words: settled in 1717 by Polish newcomers. That is what the old county records say.",
+    "After the plague of 1710–11, Derenk stood empty. In place of the old villagers came Gorals, Polish highlanders from the Spiš region, who knew their way around a forest. Even the name of the village is Slavic: it comes from the cornelian cherry, *dereń* in Polish.",
+    "For more than two hundred years they kept their old, 18th-century Polish. Then, between 1938 and 1943, they were moved out, because the regent, Miklós Horthy, wanted a bear garden and hunting grounds here. They were paid for their land, but the community was scattered.",
+    "Time has taken most of the old gravestones, but the names have survived. The names of 1,865 people who died in Derenk between 1789 and 1942 were collected from the parish registers. Among the oldest are Gogolya, Bubenko, Kuchta, Zubriczky and Králik. Have a look through [the list (in Hungarian)](http://derenk.hu/?menu=tortenelem&id=6). If your family has Polish roots, one of them might ring a bell.",
+    "Today a chapel, the old cemetery gate and a symbolic grave stand in the forest. Since 1994 the descendants have returned on the last weekend of every July for a church feast, and the village comes back to life a little.",
+    "I must confess, I haven't been there yet. You may well get there before me.",
+    "*There is no shop and I can't promise you a signal, but the ancestors are Polish.* 🇵🇱"
+   ],
+   "why": "Because in the middle of a Hungarian forest you will find a piece of Poland.",
+   "knowTitle": "Good to know",
+   "know": [
+    "🅿️ Szögliget, Szalamandra Ház (corner of Kossuth Lajos utca and Szabadság tér). You cannot drive to Derenk.",
+    "🥾 5.4 km through the Ménes valley, about 1.5 hours **one way**. The same again coming back.",
+    "🎒 Bring water and food, there is no shop up there.",
+    "⚠️ Always check the [official Aggtelek National Park website](https://anp.hu/) before you set off: sometimes the forest is closed or there is hunting."
+   ]
+  }
+ },
+ {
+  "id": "mezokovesd",
+  "day": 1,
+  "go": "47.80475,20.56150",
+  "photos": [
+   "templom-to",
+   "kutyak",
+   "templom",
+   "mopszgaleria",
+   "kovesd-felirat"
+  ],
+  "hu": {
+   "name": "Mezőkövesd",
+   "title": "Rózsák az ördögnek",
+   "story": [
+    "Itt lakom. Ezért van a városról három képem, a kutyákról meg nyolcezer. A turista a várost fotózza, a helyi a kutyáját.",
+    "A monda szerint az ördög elrabolta egy matyó lány vőlegényét, és csak akkor akarta visszaadni, ha a lány kötényben elviszi neki a nyár legszebb virágait. Csakhogy tél volt. A lány erre ráhímezte a rózsákat a kötényére. Az ördög meg volt elégedve, a vőlegény hazakerült, a világ pedig kapott egy hímzést, amely 2012 óta az UNESCO listáján van.",
+    "A Hadas városrészben régi házakat és kézműves műhelyeket találtok, köztük Kis Jankó Bori emlékházát. Az ő rózsáit akkor is láttátok már, ha a nevét most halljátok először.",
+    "A Kavicsos-tó partján áll a Jézus Szíve templom. Az alapkövét 1922-ben tették le, felszentelni 1995-ben szentelték fel. *73 év. Aki csinált már felújítást, megérti.*",
+    "És végül a Zsóry. A hévíz 1939-ben tört fel Zsóry Lajos birtokán, azóta lehet benne ázni. Mezőkövesd lengyel testvérvárosa pedig, nem viccelek, Żory. *Nektek Żorytok van, nekünk Zsórynk. A miénk melegebb.*"
+   ],
+   "why": "Mert itt az ördögöt is hímzéssel intézik el.",
+   "knowTitle": "Jó tudni",
+   "know": [
+    "🅿️ Ingyenes parkoló a tónál és a templomnál: 47.80475, 20.56150. A belvárosban fizetős parkolók vannak.",
+    "♿ A templom bejáratához rámpa vezet.",
+    "♨️ A fürdő nyitvatartása és árai: [zsory-furdo.hu](https://zsory-furdo.hu/)"
+   ]
+  },
+  "pl": {
+   "name": "Mezőkövesd",
+   "title": "Róże dla diabła",
+   "story": [
+    "Tu mieszkam. Dlatego mam trzy zdjęcia miasta i osiem tysięcy zdjęć psów. Turysta fotografuje miasto, miejscowy swojego psa.",
+    "Według legendy diabeł porwał narzeczonego pewnej dziewczyny z ludu Matyó. Zgodził się go oddać tylko pod warunkiem, że przyniesie mu w fartuchu najpiękniejsze kwiaty lata. Tyle że była zima. Dziewczyna wyhaftowała więc róże na fartuchu. Diabeł był zadowolony, narzeczony wrócił do domu, a świat dostał haft, który od 2012 roku jest na liście UNESCO.",
+    "W dzielnicy Hadas znajdziecie stare domy i warsztaty rzemieślnicze, a wśród nich dom pamięci Bori Kis Jankó. Jej róże pewnie już widzieliście, nawet jeśli jej nazwisko słyszycie pierwszy raz.",
+    "Nad jeziorem Kavicsos stoi kościół Najświętszego Serca Jezusowego. Kamień węgielny położono w 1922 roku, a poświęcono go w 1995. *73 lata. Kto robił remont, ten zrozumie.*",
+    "I na koniec Zsóry. Gorąca woda wytrysnęła w 1939 roku na ziemi Lajosa Zsóryego i od tamtej pory można się w niej moczyć. A polskie miasto partnerskie Mezőkövesd to, nie żartuję, Żory. *Wy macie Żory, my mamy Zsóry. Nasze są cieplejsze.*"
+   ],
+   "why": "Bo tutaj nawet diabła załatwia się haftem.",
+   "knowTitle": "Warto wiedzieć",
+   "know": [
+    "🅿️ Bezpłatny parking przy jeziorze i kościele: 47.80475, 20.56150. W centrum parkingi są płatne.",
+    "♿ Do wejścia do kościoła prowadzi podjazd.",
+    "♨️ Godziny otwarcia i ceny kąpieliska: [zsory-furdo.hu](https://zsory-furdo.hu/)"
+   ]
+  },
+  "en": {
+   "name": "Mezőkövesd",
+   "title": "Roses for the devil",
+   "story": [
+    "I live here. That is why I have three photos of the town and eight thousand of the dogs. Tourists photograph the town, locals photograph their dog.",
+    "Legend has it that the devil carried off a Matyó girl's fiancé. He would only give him back if she brought him the most beautiful flowers of summer in her apron. The trouble was, it was winter. So the girl embroidered roses on her apron. The devil was satisfied, the fiancé came home, and the world got an embroidery that has been on the UNESCO list since 2012.",
+    "In the Hadas quarter you will find old houses and craft workshops, including the memorial house of Bori Kis Jankó. You have probably seen her roses before, even if this is the first time you hear her name.",
+    "On the shore of Kavicsos lake stands the Church of the Sacred Heart. The foundation stone was laid in 1922, and it was consecrated in 1995. *73 years. Anyone who has ever renovated a house will understand.*",
+    "And finally, Zsóry. Hot water burst out of the ground in 1939 on Lajos Zsóry's estate, and people have been soaking in it ever since. Mezőkövesd's Polish twin town, and I am not joking, is called Żory. *Poland has Żory, we have Zsóry. Ours is warmer.*"
+   ],
+   "why": "Because here even the devil gets sorted out with embroidery.",
+   "knowTitle": "Good to know",
+   "know": [
+    "🅿️ Free parking by the lake and the church: 47.80475, 20.56150. Parking in the town centre is paid.",
+    "♿ There is a ramp to the church entrance.",
+    "♨️ Opening hours and prices for the baths: [zsory-furdo.hu](https://zsory-furdo.hu/)"
+   ]
+  }
+ },
+ {
+  "id": "szomolya",
+  "day": 1,
+  "go": "47.889151,20.486658",
+  "photos": [
+   "kaptarko",
+   "fa-kilato",
+   "ko-kilato",
+   "tanosveny-kapu",
+   "szomolya-felirat"
+  ],
+  "hu": {
+   "name": "Szomolya",
+   "title": "Egy parkoló, két kaland",
+   "story": [
+    "A Vén-hegyen nyolc kaptárkő áll, összesen 117 fülkével. Ennyi sehol máshol nincs az országban. Hogy mire vésték őket, azt senki sem tudja biztosan. Talán méheket tartottak bennük, de a VIII. kő egyik fülkéje annyira ferde, hogy onnan a méhek kiestek volna.",
+    "A parkolótól észak felé vannak a kövek, dél felé a Nagyvölgy-tető két kilátója. Ha nem tudtok dönteni, ne döntsetek: a kettő együtt is csak nagyjából 2,2 km oda-vissza.",
+    "Június közepén pedig érik a szomolyai fekete cseresznye. Ez uniós oltalmat kapott, az önuralmatok viszont nem fog."
+   ],
+   "why": "Mert ritka az olyan rejtély, amely mellé fél óra alatt oda lehet sétálni.",
+   "knowTitle": "Jó tudni",
+   "know": [
+    "🅿️ 47.889151, 20.486658",
+    "🥾 Kaptárkövek: 800 m a bejáratig, 10–12 perc. Kilátók: kb. 300 m.",
+    "🎟️ Nincs belépő. Bolt sincs, vizet vigyetek.",
+    "👶 A köveknél fémlépcsők vannak, babakocsival nem járható végig."
+   ]
+  },
+  "pl": {
+   "name": "Szomolya",
+   "title": "Jeden parking, dwie przygody",
+   "story": [
+    "Na wzgórzu Vén-hegy stoi osiem kamieni ulowych, w których wykuto razem 117 nisz. Tylu nie ma nigdzie indziej na Węgrzech. Po co je wykuto, tego nikt nie wie na pewno. Może trzymano w nich pszczoły, ale jedna z nisz w kamieniu nr VIII jest tak pochyła, że pszczoły by z niej wypadły.",
+    "Z parkingu na północ idzie się do kamieni, na południe do dwóch wież widokowych na Nagyvölgy-tető. Nie możecie się zdecydować? To się nie decydujcie: obie trasy razem to tylko około 2,2 km tam i z powrotem.",
+    "A w połowie czerwca dojrzewa czarna czereśnia z Szomolyi. Ona jest pod ochroną Unii, wasza silna wola niestety nie."
+   ],
+   "why": "Bo rzadko trafia się zagadka, do której można dojść spacerem.",
+   "knowTitle": "Warto wiedzieć",
+   "know": [
+    "🅿️ 47.889151, 20.486658",
+    "🥾 Kamienie ulowe: 800 m do wejścia, 10–12 minut. Wieże widokowe: ok. 300 m.",
+    "🎟️ Wstęp wolny. Sklepu nie ma, weźcie wodę.",
+    "👶 Przy kamieniach są metalowe schody, z wózkiem nie da się przejść całej trasy."
+   ]
+  },
+  "en": {
+   "name": "Szomolya",
+   "title": "One car park, two adventures",
+   "story": [
+    "Eight beehive stones stand on Vén-hegy hill, with 117 niches carved into them. No other place in Hungary has as many. Nobody knows for sure what they were for. Perhaps people kept bees in them, but one niche in stone no. VIII slopes so much that the bees would have fallen out.",
+    "From the car park, the stones are to the north and the two lookout towers of Nagyvölgy-tető are to the south. Can't decide? Then don't: both together are only about 2.2 km there and back.",
+    "And in mid-June the black cherries of Szomolya ripen. They are protected by the European Union. Your self-control, sadly, is not."
+   ],
+   "why": "Because you don't often find a mystery within walking distance.",
+   "knowTitle": "Good to know",
+   "know": [
+    "🅿️ 47.889151, 20.486658",
+    "🥾 Beehive stones: 800 m to the entrance, 10–12 minutes. Lookout towers: about 300 m.",
+    "🎟️ Free entry. There is no shop, so bring water.",
+    "👶 There are metal steps at the stones, so you can't do the whole route with a pushchair."
+   ]
+  }
+ },
+ {
+  "id": "noszvaj",
+  "day": 1,
+  "go": "47.929721,20.483510",
+  "photos": [
+   "barlanghaz",
+   "fonohaz"
+  ],
+  "wide": "barlang-panorama",
+  "hu": {
+   "name": "Noszvaj",
+   "title": "Ahol a sci-fi a pincében lakik",
+   "story": [
+    "A Pocem a falu barlanglakásos része. A magyarok nem tudják, mit jelent a neve. Ti már tudjátok: *podziemie*.",
+    "Itt nem építettek házat, hanem kivájták. 1935-ben a falubeliek ötöde lakott barlangban. Később a lakók elköltöztek, 1997 óta pedig művésztelep működik itt. Azóta van olyan kemence, amelyik félszemmel visszanéz rátok, és olyan terem, ahol érdemes megszólalni, mert különösen szól benne a hang.",
+    "A filmesek is felfedezték: a *Dűne: Prófécia* második részében ez a Harkonnenek otthona. A barlangokat egykor a szegények vájták, a filmben meg az űr leggonoszabb családja költözött be."
+   ],
+   "why": "Mert az Arrakis messze van, Noszvaj meg útba esik.",
+   "knowTitle": "Jó tudni",
+   "know": [
+    "🅿️ „Barlanglakások parkoló” a temető mellett: 47.929721, 20.483510. Onnan kb. 5 perc séta.",
+    "🎟️ Belépős. Készpénz legyen nálatok. Nyitvatartás: [barlanglakasok.hu](https://barlanglakasok.hu/)",
+    "🏰 Ha van még időtök: a faluban áll a De la Motte-kastély, a közelben pedig ott van Síkfőkút."
+   ]
+  },
+  "pl": {
+   "name": "Noszvaj",
+   "title": "Science fiction mieszka w piwnicy",
+   "story": [
+    "Pocem to część wsi z domami wykutymi w skale. Węgrzy nie wiedzą, co znaczy ta nazwa. Wy już wiecie: *podziemie*.",
+    "Tutaj domu się nie budowało, tylko go wykuwało. W 1935 roku co piąty mieszkaniec wsi żył w jaskini. Później mieszkańcy się wyprowadzili, a od 1997 roku działa tu kolonia artystyczna. Dlatego jest tu piec, który patrzy na was jednym okiem, i sala, w której warto się odezwać, bo głos brzmi w niej niezwykle.",
+    "Odkryli to miejsce także filmowcy: w drugim odcinku serialu *Diuna: Proroctwo* to dom Harkonnenów. Jaskinie wykuwali kiedyś najbiedniejsi, a w serialu wprowadziła się najgorsza rodzina w kosmosie."
+   ],
+   "why": "Bo na Arrakis jest daleko, a Noszvaj macie po drodze.",
+   "knowTitle": "Warto wiedzieć",
+   "know": [
+    "🅿️ Parking „Barlanglakások parkoló” obok cmentarza: 47.929721, 20.483510. Stamtąd ok. 5 minut pieszo.",
+    "🎟️ Wstęp płatny. Miejcie przy sobie gotówkę. Godziny otwarcia: [barlanglakasok.hu](https://barlanglakasok.hu/)",
+    "🏰 Jeśli macie jeszcze czas: we wsi stoi pałac De la Motte, a w pobliżu leży Síkfőkút."
+   ]
+  },
+  "en": {
+   "name": "Noszvaj",
+   "title": "Where sci-fi lives in the cellar",
+   "story": [
+    "Pocem is the part of the village with the cave houses. Hungarians don't know what the name means. Poles get it straight away: *podziemie*, the underground.",
+    "Here you didn't build a house, you carved one. In 1935 one villager in five lived in a cave. Later the residents moved out, and since 1997 there has been an artists' colony here. That is why there is a stove that looks back at you with one eye, and a room where it is worth saying something out loud, because your voice sounds quite extraordinary.",
+    "Film-makers have found it too: in the second episode of *Dune: Prophecy* this is the home of the Harkonnens. The caves were once carved by the poorest people in the village; in the series, the nastiest family in space moved in."
+   ],
+   "why": "Because Arrakis is a long way off, and Noszvaj is on your way.",
+   "knowTitle": "Good to know",
+   "know": [
+    "🅿️ \"Barlanglakások parkoló\" car park next to the cemetery: 47.929721, 20.483510. About 5 minutes on foot from there.",
+    "🎟️ There is an entrance fee. Bring cash. Opening hours: [barlanglakasok.hu](https://barlanglakasok.hu/)",
+    "🏰 If you have more time: the De la Motte mansion is in the village, and Síkfőkút is nearby."
+   ]
+  }
+ },
+ {
+  "id": "bogacsi-to",
+  "day": 1,
+  "go": "47.913605,20.519429",
+  "photos": [
+   "to",
+   "to-bukk"
+  ],
+  "hu": {
+   "name": "Bogácsi tó",
+   "title": "A békák metrója",
+   "story": [
+    "Noszvajról Bogácsra tartva egy metró fölött hajtotok át. A békáké.",
+    "Tavasszal egyes években ezrével vonulnak a tóhoz petézni, csak hát közben ott van az út. Eleinte önkéntesek segítették át őket, aztán a nemzeti park közel egy kilométeres szakaszon tíz alagutat épített nekik az út alá. *Tíz alagút, jegy nélkül.*",
+    "A tónál nincs semmi dolgotok. Pont ez a jó benne: víz, fű, a háttérben a Bükk, és a szendvics, amit reggel becsomagoltatok."
+   ],
+   "why": "Mert a békák is ide tartanak, és ők tudják.",
+   "knowTitle": "Jó tudni",
+   "know": [
+    "🅿️ 47.913605, 20.519429",
+    "🐸 Tavasszal, esténként vezessetek lassan: nem mindegyik béka használja a metrót."
+   ]
+  },
+  "pl": {
+   "name": "Jezioro w Bogácsu",
+   "title": "Metro dla żab",
+   "story": [
+    "Jadąc z Noszvaj do Bogácsu, przejeżdżacie nad metrem. Żabim.",
+    "Wiosną, w niektórych latach tysiącami, wędrują do jeziora, żeby złożyć skrzek, a po drodze mają szosę. Najpierw przenosili je wolontariusze, potem park narodowy zbudował im pod drogą dziesięć tuneli na odcinku prawie kilometra. *Dziesięć tuneli, bez biletów.*",
+    "Nad jeziorem nie macie nic do roboty. I to jest w nim najlepsze: woda, trawa, w tle Góry Bukowe i kanapka, którą spakowaliście rano."
+   ],
+   "why": "Bo żaby też tu zmierzają, a one się znają.",
+   "knowTitle": "Warto wiedzieć",
+   "know": [
+    "🅿️ 47.913605, 20.519429",
+    "🐸 Wiosną wieczorami jedźcie powoli: nie każda żaba korzysta z metra."
+   ]
+  },
+  "en": {
+   "name": "Bogács lake",
+   "title": "An underground for frogs",
+   "story": [
+    "Driving from Noszvaj to Bogács, you pass over an underground line. It belongs to the frogs.",
+    "In spring, in some years by the thousand, they make their way to the lake to spawn, and there is a road in between. At first volunteers helped them across, then the national park built ten tunnels for them under a stretch of nearly a kilometre. *Ten tunnels, no tickets.*",
+    "There is nothing for you to do at the lake. That is the best thing about it: water, grass, the Bükk mountains in the background and the sandwich you packed this morning."
+   ],
+   "why": "Because the frogs are heading here too, and they know what they are doing.",
+   "knowTitle": "Good to know",
+   "know": [
+    "🅿️ 47.913605, 20.519429",
+    "🐸 Drive slowly on spring evenings: not every frog takes the underground."
+   ]
+  }
+ },
+ {
+  "id": "bogacs",
+  "day": 1,
+  "go": "Cser%C3%A9pi+%C3%BAt,+Bog%C3%A1cs",
+  "photos": [
+   "bogacs"
+  ],
+  "hu": {
+   "name": "Bogács",
+   "title": "Olajat kerestek, fürdőt találtak",
+   "story": [
+    "Olajra fúrtak, de forró víz jött fel. Máshol ezt kudarcnak hívják, Bogácson 1959-ben medencét építettek rá. A kénes gyógyvíz azóta is folyik, és télen is lehet benne ázni.",
+    "Este irány a Cserépi úti pincesor. A pincéket tufába vájták, a gazdák pedig szívesen töltenek. Itt derül ki, miért kétnapos ez a túra.",
+    "*Parkolni szinte bárhol lehet. Kóstoló után elhajtani már nem.*"
+   ],
+   "why": "Fürdő és bor egy faluban. Kell ennél több indok?",
+   "knowTitle": "Jó tudni",
+   "know": [
+    "🅿️ A pincesornál szinte bárhol meg lehet állni. A fürdőnél fizetős parkolóra számítsatok.",
+    "🍷 Magyarországon a sofőrnek **0,0 ezrelék** a határ. Nem 0,2, mint nálatok. Aki kóstol, az itt alszik.",
+    "💶 A kisebb pincékhez legyen nálatok készpénz, forint."
+   ]
+  },
+  "pl": {
+   "name": "Bogács",
+   "title": "Szukali ropy, znaleźli basen",
+   "story": [
+    "Wiercili w poszukiwaniu ropy, a trysnęła gorąca woda. Gdzie indziej nazywa się to porażką, w Bogácsu w 1959 roku zbudowali na niej basen. Siarkowa woda lecznicza płynie do dziś i można się w niej moczyć także zimą.",
+    "Wieczorem idziemy na ulicę Cserépi, do rzędu winnych piwniczek. Wykuto je w tufie, a gospodarze chętnie nalewają. Tu wychodzi na jaw, dlaczego ta wycieczka trwa dwa dni.",
+    "*Zaparkować można prawie wszędzie. Odjechać po degustacji już nie.*"
+   ],
+   "why": "Kąpielisko i wino w jednej wsi. Trzeba wam więcej powodów?",
+   "knowTitle": "Warto wiedzieć",
+   "know": [
+    "🅿️ Przy piwniczkach można stanąć prawie wszędzie. Przy kąpielisku nastawcie się na płatny parking.",
+    "🍷 Na Węgrzech limit dla kierowcy to **0,0 promila**. Nie 0,2 jak u was. Kto degustuje, ten tu nocuje.",
+    "💶 Do mniejszych piwniczek weźcie gotówkę, w forintach."
+   ]
+  },
+  "en": {
+   "name": "Bogács",
+   "title": "They looked for oil and found a pool",
+   "story": [
+    "They drilled for oil and hot water came up. Elsewhere that is called a failure. In Bogács they built a pool on it in 1959. The sulphurous medicinal water is still flowing, and you can soak in it in winter too.",
+    "In the evening we head for the row of wine cellars on Cserépi út. They were carved into tuff, and the owners are happy to pour. This is where you find out why the tour takes two days.",
+    "*You can park almost anywhere. Driving off after the tasting is another matter.*"
+   ],
+   "why": "Baths and wine in one village. Do you need any more reasons?",
+   "knowTitle": "Good to know",
+   "know": [
+    "🅿️ You can stop almost anywhere by the cellars. At the baths, expect paid parking.",
+    "🍷 In Hungary the alcohol limit for drivers is **zero**. Not one glass, not half a glass. If you taste, you stay the night.",
+    "💶 Bring cash for the smaller cellars, in forints."
+   ]
+  }
+ },
+ {
+  "id": "cserepfalu",
+  "day": 2,
+  "go": "Berezdalja+utca,+Cser%C3%A9pfalu",
+  "photos": [
+   "cserepfalu"
+  ],
+  "hu": {
+   "name": "Cserépfalu",
+   "title": "Amerika, 100 méter",
+   "story": [
+    "Keressétek a Berezdalja utcában az útjelző táblát. Három perc séta, és Amerikában vagytok. Vízum nem kell.",
+    "Kisamerika egy elhagyott kőbánya, amelynek a falába a legszegényebbek vájtak maguknak lakást. A gúnynév a nagy gazdasági válság idején ragadt rá: *a tehetősebbek áthajóztak Amerikába, a szegényebbek eljutottak a falu végéig.*",
+    "Innen négy perccel arrébb áll a Millenniumi kilátó, amely maga is olyan, mint egy óriási kaptárkő. Aki még bírja, elsétál az Ördögtoronyhoz: több mint hat méter magas igazi kaptárkő, három fülkével.",
+    "Cserépfalu lengyel testvértelepülése 1997 óta Klucze. *Vagyis a Bükkalja kulcsa hivatalosan is Lengyelországban van.* 🔑"
+   ],
+   "why": "Mert ennél olcsóbban senki sem jut el Amerikába.",
+   "knowTitle": "Jó tudni (a Berezdalja utcai táblától)",
+   "know": [
+    "🕳️ Kisamerika: 100 m, 3 perc",
+    "🗼 Millenniumi kilátó: 350 m, 7 perc",
+    "🍷 Berezdaljai pincesor: 700 m, 14 perc",
+    "😈 Ördögtorony: 2,7 km, 50 perc",
+    "⚠️ Kisamerikát csak kívülről nézzétek meg, a korláton túlra ne menjetek: omlik a kő."
+   ]
+  },
+  "pl": {
+   "name": "Cserépfalu",
+   "title": "Ameryka, 100 metrów",
+   "story": [
+    "Na ulicy Berezdalja poszukajcie drogowskazu. Trzy minuty spaceru i jesteście w Ameryce. Bez wizy.",
+    "Kisamerika, czyli Mała Ameryka, to opuszczony kamieniołom, w którego ścianach najbiedniejsi wykuli sobie mieszkania. Prześmiewcza nazwa przylgnęła do niego w czasie wielkiego kryzysu: *bogatsi popłynęli do Ameryki, biedniejsi doszli na skraj wsi.*",
+    "Cztery minuty dalej stoi Wieża Millenijna, która sama wygląda jak ogromny kamień ulowy. Kto ma jeszcze siłę, niech idzie do Diabelskiej Wieży (Ördögtorony): to prawdziwy kamień ulowy, wysoki na ponad sześć metrów, z trzema niszami.",
+    "Polską gminą partnerską Cserépfalu są od 1997 roku Klucze. *Czyli klucze do Bükkalji są oficjalnie w Polsce.* 🔑"
+   ],
+   "why": "Bo taniej do Ameryki nie dolecicie.",
+   "knowTitle": "Warto wiedzieć (od drogowskazu na ulicy Berezdalja)",
+   "know": [
+    "🕳️ Kisamerika: 100 m, 3 minuty",
+    "🗼 Wieża Millenijna: 350 m, 7 minut",
+    "🍷 Piwniczki Berezdalja: 700 m, 14 minut",
+    "😈 Diabelska Wieża: 2,7 km, 50 minut",
+    "⚠️ Kisamerikę oglądajcie tylko z zewnątrz i nie przechodźcie za barierkę: kamienie się osypują."
+   ]
+  },
+  "en": {
+   "name": "Cserépfalu",
+   "title": "America, 100 metres",
+   "story": [
+    "Look for the signpost on Berezdalja utca. A three-minute walk and you are in America. No visa needed.",
+    "Kisamerika, \"Little America\", is an abandoned quarry where the poorest people carved homes into the walls. The mocking name stuck during the Great Depression: *the better-off sailed to America, the poorer ones got as far as the edge of the village.*",
+    "Four minutes further on stands the Millennium lookout tower, which looks like a giant beehive stone itself. If you still have the energy, walk on to the Devil's Tower (Ördögtorony): a real beehive stone, more than six metres high, with three niches.",
+    "Since 1997 Cserépfalu has been twinned with a Polish municipality called Klucze, which means \"keys\". *So the keys to Bükkalja are officially in Poland.* 🔑"
+   ],
+   "why": "Because you won't get to America any cheaper.",
+   "knowTitle": "Good to know (from the signpost on Berezdalja utca)",
+   "know": [
+    "🕳️ Kisamerika: 100 m, 3 minutes",
+    "🗼 Millennium lookout tower: 350 m, 7 minutes",
+    "🍷 Berezdalja wine cellars: 700 m, 14 minutes",
+    "😈 Devil's Tower: 2.7 km, 50 minutes",
+    "⚠️ Look at Kisamerika from the outside only and don't go past the barrier: the rock is crumbling."
+   ]
+  }
+ },
+ {
+  "id": "suba-lyuk",
+  "day": 2,
+  "go": "47.955300,20.530650",
+  "photos": [
+   "tukor",
+   "dombormu",
+   "csillagok"
+  ],
+  "wide": "kofejto",
+  "hu": {
+   "name": "Suba-lyuk",
+   "title": "70 ezer év kilátás, reklám nélkül",
+   "story": [
+    "1932-ben egy barlangban a Hór-völgy oldalában egy fiatal nő és egy hároméves forma gyerek maradványait találták meg. Neandervölgyiek voltak, és nagyjából 70 ezer éve éltek itt. Az út mentén egy dombormű mutatja a családot. Az apa virágot visz az anyának. Úgy látszik, a hazaérkezés szabályai azóta sem változtak.",
+    "A barlangon túl van egy félbehagyott kőfejtő. Néha ide járok ki csillagokat fotózni. A Bükki Nemzeti Park 2017 óta nemzetközi csillagoségbolt-park, és itt meg is értitek, miért: leül az ember egy kőre, felnéz, és egy ideig nem mond semmit.",
+    "*A neandervölgyieknek reklámmentes kilátásuk volt. Azóta sem változott semmi.*"
+   ],
+   "why": "Mert ezt az eget városból nem lehet látni.",
+   "knowTitle": "Jó tudni",
+   "know": [
+    "🅿️ Suba-lyuk parkoló: 47.955300, 20.530650",
+    "🥾 A kőfejtő kb. 1 km a parkolótól: 47.962917, 20.530533",
+    "⚠️ A barlang 45 méterrel a völgy fölött nyílik. A feljáró meredek, omlás- és csúszásveszély van, csak saját felelősségre látogatható. Babakocsival nem járható.",
+    "🦇 Denevérek élnek benne: ne zavarjátok őket, és ne gyújtsatok tüzet.",
+    "🔦 Éjszakára vigyetek fejlámpát és meleg ruhát, és maradjatok távol a sziklafaltól.",
+    "ℹ️ Éjszakai csillagnézés előtt kérdezzétek meg a [nemzeti parkot](https://www.bnpi.hu/), hol szabad."
+   ]
+  },
+  "pl": {
+   "name": "Suba-lyuk",
+   "title": "70 tysięcy lat widoku bez reklam",
+   "story": [
+    "W 1932 roku w jaskini na zboczu doliny Hór znaleziono szczątki młodej kobiety i mniej więcej trzyletniego dziecka. Byli neandertalczykami i żyli tu około 70 tysięcy lat temu. Przy drodze ich rodzinę pokazuje płaskorzeźba. Ojciec niesie matce kwiat. Widocznie zasady powrotu do domu nie zmieniły się do dziś.",
+    "Za jaskinią jest porzucony kamieniołom. Czasem przyjeżdżam tu fotografować gwiazdy. Bukowy Park Narodowy jest od 2017 roku międzynarodowym parkiem ciemnego nieba i tutaj zrozumiecie dlaczego: człowiek siada na kamieniu, patrzy w górę i przez jakiś czas nic nie mówi.",
+    "*Neandertalczycy mieli tu widok bez reklam. Do dziś nic się nie zmieniło.*"
+   ],
+   "why": "Bo takiego nieba z miasta nie zobaczycie.",
+   "knowTitle": "Warto wiedzieć",
+   "know": [
+    "🅿️ Parking Suba-lyuk: 47.955300, 20.530650",
+    "🥾 Kamieniołom leży ok. 1 km od parkingu: 47.962917, 20.530533",
+    "⚠️ Wejście do jaskini jest 45 metrów nad dnem doliny. Podejście jest strome, grożą osuwające się kamienie i poślizgnięcie, zwiedzanie tylko na własną odpowiedzialność. Nie dla wózków.",
+    "🦇 Mieszkają tu nietoperze: nie przeszkadzajcie im i nie rozpalajcie ognia.",
+    "🔦 Na noc weźcie czołówkę i ciepłe ubranie i trzymajcie się z dala od skalnej ściany.",
+    "ℹ️ Przed nocnym oglądaniem gwiazd zapytajcie [park narodowy](https://www.bnpi.hu/), gdzie wolno."
+   ]
+  },
+  "en": {
+   "name": "Suba-lyuk",
+   "title": "70,000 years of views without adverts",
+   "story": [
+    "In 1932 the remains of a young woman and a child of about three were found in a cave on the side of the Hór valley. They were Neanderthals, and they lived here around 70,000 years ago. A relief by the road shows the family. The father is bringing the mother a flower. Apparently the rules for coming home haven't changed since.",
+    "Beyond the cave there is an abandoned quarry. I sometimes come out here to photograph the stars. Bükk National Park has been an international dark-sky park since 2017, and here you will understand why: you sit down on a stone, look up, and say nothing for a while.",
+    "*The Neanderthals had a view without adverts. Nothing has changed since.*"
+   ],
+   "why": "Because you can't see a sky like this from the city.",
+   "knowTitle": "Good to know",
+   "know": [
+    "🅿️ Suba-lyuk car park: 47.955300, 20.530650",
+    "🥾 The quarry is about 1 km from the car park: 47.962917, 20.530533",
+    "⚠️ The cave opens 45 metres above the valley floor. The path up is steep, with a danger of falling rocks and slipping, and you visit at your own risk. Not suitable for pushchairs.",
+    "🦇 Bats live here: don't disturb them and don't light a fire.",
+    "🔦 For the night, bring a head torch and warm clothes, and keep away from the rock face.",
+    "ℹ️ Before stargazing at night, ask the [national park](https://www.bnpi.hu/) where it is allowed."
+   ]
+  }
+ }
+];
+// A képek mérete, leírása (alt) és képaláírása (cap) nyelvenként.
+const PHOTOS = {
+ "derenk": {
+  "svg": true,
+  "w": 800,
+  "h": 560,
+  "hu": {
+   "alt": "Rajz: fehér kápolna egy erdei tisztáson, elöl somág piros bogyókkal",
+   "cap": "Rajz: így képzelem, amíg oda nem érek"
+  },
+  "pl": {
+   "alt": "Rysunek: biała kaplica na leśnej polanie, z przodu gałąź derenia z czerwonymi owocami",
+   "cap": "Rysunek: tak to sobie wyobrażam, dopóki tam nie dotrę"
+  },
+  "en": {
+   "alt": "Drawing: white chapel in a forest clearing, a branch of red cornelian cherries in front",
+   "cap": "Drawing: how I picture it until I get there"
+  }
+ },
+ "bogacs": {
+  "svg": true,
+  "w": 800,
+  "h": 560,
+  "hu": {
+   "alt": "Rajz: esti pincesor a domboldalban, előtte gőzölgő medence, benne fürdőző borospohárral",
+   "cap": "Rajz: pincesor és fürdő egy képen. A valóságban azért arrébb vannak."
+  },
+  "pl": {
+   "alt": "Rysunek: wieczorem rząd piwniczek na zboczu, przed nimi parujący basen i kąpiący się z kieliszkiem wina",
+   "cap": "Rysunek: piwniczki i kąpielisko na jednym obrazku. W rzeczywistości nie są tak blisko."
+  },
+  "en": {
+   "alt": "Drawing: a row of cellars on a hillside at night, a steaming pool with a bather and a glass of wine",
+   "cap": "Drawing: cellars and baths in one picture. In real life they are not this close."
+  }
+ },
+ "cserepfalu": {
+  "svg": true,
+  "w": 800,
+  "h": 560,
+  "hu": {
+   "alt": "Rajz: fehér sziklafal sötét üregekkel, előtte korlát, mellette útjelző tábla",
+   "cap": "Rajz: Kisamerika, a kilátó és az útjelző"
+  },
+  "pl": {
+   "alt": "Rysunek: biała ściana skalna z ciemnymi otworami, przed nią barierka, obok drogowskaz",
+   "cap": "Rysunek: Kisamerika, wieża widokowa i drogowskaz"
+  },
+  "en": {
+   "alt": "Drawing: white rock face with dark openings behind a barrier, a signpost beside it",
+   "cap": "Drawing: Kisamerika, the lookout tower and the signpost"
+  }
+ },
+ "templom-to": {
+  "w": 1125,
+  "h": 1000,
+  "small": 800,
+  "hu": {
+   "alt": "Kéttornyú templom a tó partján, elöl elmosódott fűszálak",
+   "cap": "A Jézus Szíve templom a Kavicsos-tónál, fűszál-magasságból"
+  },
+  "pl": {
+   "alt": "Kościół z dwiema wieżami nad jeziorem, z przodu rozmyta trawa",
+   "cap": "Kościół Najświętszego Serca Jezusowego nad jeziorem Kavicsos, z perspektywy trawy"
+  },
+  "en": {
+   "alt": "Church with two towers on a lake shore, blurred grass in front",
+   "cap": "The Church of the Sacred Heart by Kavicsos lake, from grass level"
+  }
+ },
+ "templom": {
+  "w": 995,
+  "h": 1700,
+  "small": 600,
+  "hu": {
+   "alt": "A templom homlokzata közelről, a bejárathoz lépcső és rámpa vezet",
+   "cap": "Lépcső balra, rámpa jobbra"
+  },
+  "pl": {
+   "alt": "Kościół z bliska, do wejścia prowadzą schody i podjazd",
+   "cap": "Schody po lewej, podjazd po prawej"
+  },
+  "en": {
+   "alt": "The church close up, with steps and a ramp to the entrance",
+   "cap": "Steps on the left, ramp on the right"
+  }
+ },
+ "kovesd-felirat": {
+  "w": 1310,
+  "h": 785,
+  "small": 800,
+  "hu": {
+   "alt": "Nagy fehér MEZŐKÖVESD felirat egy téren, előtte szökőkút",
+   "cap": "Kötelező szelfipont"
+  },
+  "pl": {
+   "alt": "Duży biały napis MEZŐKÖVESD na placu, przed nim fontanna",
+   "cap": "Obowiązkowe miejsce na selfie"
+  },
+  "en": {
+   "alt": "Large white MEZŐKÖVESD letters on a square with a fountain in front",
+   "cap": "The compulsory selfie spot"
+  }
+ },
+ "kutyak": {
+  "w": 1070,
+  "h": 920,
+  "small": 800,
+  "hu": {
+   "alt": "Két mopsz és egy fekete tacskó egymás mellett a szőnyegen",
+   "cap": "Szerkesztőségi értekezlet: Goldyka, Archie és Buksi. Határozat: séta."
+  },
+  "pl": {
+   "alt": "Dwa mopsy i czarny jamnik obok siebie na dywanie",
+   "cap": "Zebranie redakcji: Goldyka, Archie i Buksi. Decyzja: spacer."
+  },
+  "en": {
+   "alt": "Two pugs and a black dachshund side by side on a rug",
+   "cap": "Editorial meeting: Goldyka, Archie and Buksi. Decision: walk."
+  }
+ },
+ "mopszgaleria": {
+  "w": 1600,
+  "h": 428,
+  "small": 800,
+  "hu": {
+   "alt": "Nyolc fotó mopszokról a zöld fűben",
+   "cap": "Városfotók: 3. Kutyafotók: folytatása következik."
+  },
+  "pl": {
+   "alt": "Osiem zdjęć mopsów na zielonej trawie",
+   "cap": "Zdjęcia miasta: 3. Zdjęcia psów: ciąg dalszy nastąpi."
+  },
+  "en": {
+   "alt": "Eight photos of pugs on green grass",
+   "cap": "Photos of the town: 3. Photos of the dogs: to be continued."
+  }
+ },
+ "buksi": {
+  "w": 920,
+  "h": 740,
+  "small": 800,
+  "hu": {
+   "alt": "Fekete tacskó közelről, kérlelő szemmel",
+   "cap": "Buksi várja a képeket. És a vacsorát."
+  },
+  "pl": {
+   "alt": "Czarny jamnik z bliska, z proszącym spojrzeniem",
+   "cap": "Buksi czeka na zdjęcia. I na kolację."
+  },
+  "en": {
+   "alt": "Black dachshund close up with pleading eyes",
+   "cap": "Buksi is waiting for your photos. And for dinner."
+  }
+ },
+ "kaptarko": {
+  "w": 1600,
+  "h": 900,
+  "small": 800,
+  "hu": {
+   "alt": "Kúp alakú, szürke szikla, oldalában kifaragott fülkékkel",
+   "cap": "Kaptárkő a Vén-hegyen"
+  },
+  "pl": {
+   "alt": "Stożkowata szara skała z wykutymi niszami",
+   "cap": "Kamień ulowy na wzgórzu Vén-hegy"
+  },
+  "en": {
+   "alt": "Cone-shaped grey rock with niches carved into its side",
+   "cap": "A beehive stone on Vén-hegy hill"
+  }
+ },
+ "fa-kilato": {
+  "w": 1125,
+  "h": 1640,
+  "small": 600,
+  "hu": {
+   "alt": "Magas fakilátó, tetején magyar zászlóval",
+   "cap": "A fakilátó a Nagyvölgy-tetőn"
+  },
+  "pl": {
+   "alt": "Wysoka drewniana wieża widokowa z węgierską flagą",
+   "cap": "Drewniana wieża na Nagyvölgy-tető"
+  },
+  "en": {
+   "alt": "Tall wooden lookout tower with a Hungarian flag on top",
+   "cap": "The wooden tower on Nagyvölgy-tető"
+  }
+ },
+ "ko-kilato": {
+  "w": 1125,
+  "h": 1640,
+  "small": 600,
+  "hu": {
+   "alt": "Kerek kőtorony kék korláttal a tetején",
+   "cap": "A kőkilátó, pár lépéssel arrébb"
+  },
+  "pl": {
+   "alt": "Okrągła kamienna wieża z niebieską barierką na szczycie",
+   "cap": "Kamienna wieża, parę kroków dalej"
+  },
+  "en": {
+   "alt": "Round stone tower with a blue railing on top",
+   "cap": "The stone tower, a few steps away"
+  }
+ },
+ "szomolya-felirat": {
+  "w": 1600,
+  "h": 900,
+  "small": 800,
+  "hu": {
+   "alt": "SZOMOLYA felirat egy füves dombon, felette két óriás cseresznye",
+   "cap": "Itt a cseresznye a főnök"
+  },
+  "pl": {
+   "alt": "Napis SZOMOLYA na trawiastym wzgórku, nad nim dwie wielkie czereśnie",
+   "cap": "Tu rządzi czereśnia"
+  },
+  "en": {
+   "alt": "SZOMOLYA sign on a grassy mound with two giant cherries above",
+   "cap": "The cherry is in charge here"
+  }
+ },
+ "tanosveny-kapu": {
+  "w": 1600,
+  "h": 900,
+  "small": 800,
+  "hu": {
+   "alt": "Fakapu „Kaptárkő tanösvény” felirattal, mögötte fémlépcső",
+   "cap": "A tanösvény kapuja: innen jönnek a lépcsők"
+  },
+  "pl": {
+   "alt": "Drewniana brama z napisem „Kaptárkő tanösvény”, za nią metalowe schody",
+   "cap": "Brama ścieżki: stąd zaczynają się schody"
+  },
+  "en": {
+   "alt": "Wooden gate reading “Kaptárkő tanösvény” with metal steps behind it",
+   "cap": "The trail gate: this is where the steps begin"
+  }
+ },
+ "barlanghaz": {
+  "w": 1600,
+  "h": 900,
+  "small": 800,
+  "hu": {
+   "alt": "Fehér sziklába vájt házak ablakokkal és ajtókkal, tetejükön fű nő",
+   "cap": "Barlanglakások a Pocemben"
+  },
+  "pl": {
+   "alt": "Domy wykute w białej skale, z oknami i drzwiami, na dachu rośnie trawa",
+   "cap": "Domy wykute w skale w Pocem"
+  },
+  "en": {
+   "alt": "Houses carved into white rock, with windows and doors and grass on top",
+   "cap": "Cave houses in Pocem"
+  }
+ },
+ "barlang-panorama": {
+  "w": 1600,
+  "h": 488,
+  "small": 800,
+  "hu": {
+   "alt": "Barlangterem széles képe kemencével, padokkal és rácsos ablakkal",
+   "cap": "Jobbra a kemence, amelyik visszanéz"
+  },
+  "pl": {
+   "alt": "Szeroki widok jaskiniowej izby z piecem, ławami i kratowanym oknem",
+   "cap": "Po prawej piec, który na was patrzy"
+  },
+  "en": {
+   "alt": "Wide view of a cave room with a stove, benches and a lattice window",
+   "cap": "On the right, the stove that looks back"
+  }
+ },
+ "fonohaz": {
+  "w": 1600,
+  "h": 900,
+  "small": 800,
+  "hu": {
+   "alt": "Fehérre meszelt barlangszoba hosszú faasztallal",
+   "cap": "Bent is minden kőből van, csak a bútor nem"
+  },
+  "pl": {
+   "alt": "Pobielona izba w skale z długim drewnianym stołem",
+   "cap": "W środku też wszystko jest z kamienia, oprócz mebli"
+  },
+  "en": {
+   "alt": "Whitewashed cave room with a long wooden table",
+   "cap": "Inside, everything is stone except the furniture"
+  }
+ },
+ "to": {
+  "w": 1600,
+  "h": 900,
+  "small": 800,
+  "hu": {
+   "alt": "Tó fodrozódó vízzel, partján fák, a távolban hegyek",
+   "cap": "A bogácsi tó, háttérben a Bükk"
+  },
+  "pl": {
+   "alt": "Jezioro z drobnymi falami, drzewa na brzegu, w oddali góry",
+   "cap": "Jezioro w Bogácsu, w tle Góry Bukowe"
+  },
+  "en": {
+   "alt": "Lake with rippling water, trees on the shore and hills far away",
+   "cap": "Bogács lake with the Bükk mountains behind"
+  }
+ },
+ "to-bukk": {
+  "w": 1600,
+  "h": 900,
+  "small": 800,
+  "hu": {
+   "alt": "Csendes tó, mögötte dombok és a Bükk kék vonulata",
+   "cap": "Program: ülni és nézni"
+  },
+  "pl": {
+   "alt": "Spokojne jezioro, za nim wzgórza i niebieskie pasmo Gór Bukowych",
+   "cap": "Program: siedzieć i patrzeć"
+  },
+  "en": {
+   "alt": "Calm lake with hills and the blue line of the Bükk behind",
+   "cap": "Programme: sit and look"
+  }
+ },
+ "tukor": {
+  "w": 1125,
+  "h": 2000,
+  "small": 600,
+  "hu": {
+   "alt": "Erdei út fölött felhős ég, amely tükörképként megjelenik a víz felszínén",
+   "cap": "Ugyanaz a völgy, kétszer"
+  },
+  "pl": {
+   "alt": "Niebo z chmurami nad leśną drogą, odbite w wodzie jak w lustrze",
+   "cap": "Ta sama dolina, dwa razy"
+  },
+  "en": {
+   "alt": "Cloudy sky above a forest road, mirrored in the water",
+   "cap": "The same valley, twice"
+  }
+ },
+ "dombormu": {
+  "w": 1125,
+  "h": 1560,
+  "small": 600,
+  "hu": {
+   "alt": "Szürke dombormű: férfi virágot nyújt egy nőnek, köztük gyerek",
+   "cap": "A neandervölgyi család. Borsos István domborműve, 1998"
+  },
+  "pl": {
+   "alt": "Szara płaskorzeźba: mężczyzna podaje kobiecie kwiat, między nimi dziecko",
+   "cap": "Rodzina neandertalczyków. Płaskorzeźba: István Borsos, 1998"
+  },
+  "en": {
+   "alt": "Grey relief: a man offers a woman a flower, a child stands between them",
+   "cap": "The Neanderthal family. Relief by István Borsos, 1998"
+  }
+ },
+ "kofejto": {
+  "w": 1600,
+  "h": 591,
+  "small": 800,
+  "hu": {
+   "alt": "Széles, szürke és vöröses sziklafal, előtte kövek és fű",
+   "cap": "A félbehagyott kőfejtő nappal"
+  },
+  "pl": {
+   "alt": "Szeroka szaro-czerwona ściana skalna, przed nią kamienie i trawa",
+   "cap": "Porzucony kamieniołom w dzień"
+  },
+  "en": {
+   "alt": "Wide grey and reddish rock face with stones and grass in front",
+   "cap": "The abandoned quarry by day"
+  }
+ },
+ "csillagok": {
+  "w": 1600,
+  "h": 900,
+  "small": 800,
+  "hu": {
+   "alt": "Csillagos égbolt, alul a domb fekete körvonala, középen egy nagyon fényes pont",
+   "cap": "És a völgy éjjel"
+  },
+  "pl": {
+   "alt": "Rozgwieżdżone niebo, na dole czarny zarys wzgórza, pośrodku bardzo jasny punkt",
+   "cap": "A dolina nocą"
+  },
+  "en": {
+   "alt": "Starry sky with the black outline of a hill and one very bright point",
+   "cap": "And the valley at night"
+  }
+ }
+};
