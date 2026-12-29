@@ -1708,6 +1708,83 @@ const PLACES = [
     "💧 The waterfall is at its best after rain or when the snow melts."
    ]
   }
+ },
+ {
+  "id": "lazberc",
+  "region": "bukk",
+  "day": 2,
+  "go": "48.205857,20.478568",
+  "photos": [
+   "lazberc-to",
+   "lazberc-tabla",
+   "lazberc-torony",
+   "lazberc-haz",
+   "lazberc-csillogas"
+  ],
+  "wide": "lazberc-panorama",
+  "hu": {
+   "name": "Lázbérci víztározó",
+   "title": "A tó, amit csak nézni szabad",
+   "story": [
+    "Szilvásváradról továbbmentek, át a hegyen. Ahogy a 2506-os úton lefelé kanyarogtok, egy helyen kinyílik az erdő, és ott van alattatok egy tó. *Ilyenkor a kocsiban mindenki egyszerre mondja ki ugyanazt a szót. Szótárban ne keressétek.*",
+    "Lent, a gáton egy tábla fogad. Tilos fürdeni, horgászni, csónakázni, sátorozni, tüzet rakni, szemetelni, vegyszert használni, autóval behajtani, és a kutyát se vigyétek be. *Kilenc tiltás. Nézni szabad, azt elfelejtették kiírni.*",
+    "Jó okuk van rá: ez a tó mintegy 150 ezer ember ivóvize. *A saját poharába az ember se lép bele.*",
+    "Körbe nem jártuk, a gátnál és a közelében nézelődtünk. *Valamit a tónak is meg kell hagyni legközelebbre.*"
+   ],
+   "more": [
+    "Az 1960-as évek végén a Bán-patak völgyét zárták el gáttal, így lett a tó. A partján egy ház áll, a homlokzatán hajókormánnyal. *Egy olyan tónál, ahol csónakázni is tilos. Ezt hívják optimizmusnak.*"
+   ],
+   "why": "Mert két nap jövés-menés után jólesik egy hely, ahol tényleg semmit sem lehet csinálni.",
+   "knowTitle": "Jó tudni",
+   "know": [
+    "🅿️ Megállni [itt](https://www.google.com/maps/search/?api=1&query=48.205857,20.478568) tudtok.",
+    "🚗 A 2506-os úton lefelé figyeljétek a kilátást. *Aki vezet, az utat.*",
+    "💧 A képek 2025 májusában készültek, tele tóval. 2026 őszén nagyon alacsony volt a víz, úgyhogy lehet, hogy most más látvány fogad.",
+    "🥾 A tó az Upponyi-szoros közelében van. Mi odáig nem mentünk el, ha ti igen, küldjetek képet!"
+   ]
+  },
+  "pl": {
+   "name": "Zbiornik Lázbérc",
+   "title": "Jezioro, na które wolno tylko patrzeć",
+   "story": [
+    "Z Szilvásvárad jedziecie dalej, przez góry. Kiedy drogą 2506 zjeżdżacie zakrętami w dół, w jednym miejscu las się otwiera, a pod wami leży jezioro. *W takiej chwili wszyscy w samochodzie mówią naraz to samo słowo. Nie szukajcie go w słowniku.*",
+    "Na dole, przy zaporze, wita was tablica. Nie wolno się kąpać, łowić ryb, pływać łódką, biwakować, palić ognisk, śmiecić, używać chemikaliów, wjeżdżać samochodem ani wprowadzać psa. *Dziewięć zakazów. Patrzeć wolno, tylko zapomnieli to napisać.*",
+    "Mają dobry powód: to woda pitna dla około 150 tysięcy ludzi. *Do własnej szklanki też się nie wchodzi.*",
+    "Nie obeszliśmy jeziora dookoła, rozglądaliśmy się przy zaporze i w pobliżu. *Coś trzeba zostawić na następny raz.*"
+   ],
+   "more": [
+    "Pod koniec lat 60. XX wieku dolinę potoku Bán przegrodzono zaporą i tak powstało jezioro. Na brzegu stoi dom z kołem sterowym na fasadzie. *Nad jeziorem, po którym nie wolno pływać nawet łódką. To się nazywa optymizm.*"
+   ],
+   "why": "Bo po dwóch dniach w drodze dobrze jest trafić tam, gdzie naprawdę nic nie wolno robić.",
+   "knowTitle": "Warto wiedzieć",
+   "know": [
+    "🅿️ Zatrzymać się możecie [tutaj](https://www.google.com/maps/search/?api=1&query=48.205857,20.478568).",
+    "🚗 Zjeżdżając drogą 2506, wypatrujcie widoku. *Kierowca niech wypatruje drogi.*",
+    "💧 Zdjęcia są z maja 2025 roku, kiedy jezioro było pełne. Jesienią 2026 roku poziom wody był bardzo niski, więc możecie zobaczyć coś innego.",
+    "🥾 Niedaleko jeziora jest wąwóz Uppony (Upponyi-szoros). My tam nie dotarliśmy, a jeśli wam się uda, przyślijcie zdjęcie!"
+   ]
+  },
+  "en": {
+   "name": "Lázbérc Reservoir",
+   "title": "The lake you are only allowed to look at",
+   "story": [
+    "From Szilvásvárad you carry on over the hills. As you wind down road 2506, the forest opens up in one place, and there is a lake below you. *At that moment everyone in the car says the same word at once. Don’t look it up in a dictionary.*",
+    "Down at the dam a sign welcomes you. No swimming, no fishing, no boating, no camping, no fires, no litter, no chemicals, no cars, and no dogs either. *Nine bans. Looking is allowed, they just forgot to mention it.*",
+    "They have a good reason: this is the drinking water of some 150,000 people. *You wouldn’t step into your own glass, either.*",
+    "We didn’t walk all the way round, we just looked around at the dam and nearby. *You have to leave something for next time.*"
+   ],
+   "more": [
+    "In the late 1960s the valley of the Bán stream was closed off with a dam, and that is how the lake was made. A house stands on the shore with a ship’s wheel on its front. *By a lake where even rowing is forbidden. That’s what you call optimism.*"
+   ],
+   "why": "Because after two days on the go it’s nice to find a place where there is truly nothing you’re allowed to do.",
+   "knowTitle": "Good to know",
+   "know": [
+    "🅿️ You can stop [here](https://www.google.com/maps/search/?api=1&query=48.205857,20.478568).",
+    "🚗 Look out for the view on the way down road 2506. *If you’re driving, look out for the road.*",
+    "💧 The pictures are from May 2025, when the lake was full. In the autumn of 2026 the water was very low, so you may find a different sight now.",
+    "🥾 The Uppony gorge (Upponyi-szoros) is near the lake. We didn’t get that far; if you do, send us a picture!"
+   ]
+  }
  }
 ];
 // A képek mérete, leírása (alt) és képaláírása (cap) nyelvenként. big: van élesebb, …-nagy.webp változat is, ez csak nagyításkor töltődik le.
@@ -3740,6 +3817,109 @@ const PHOTOS = {
   "en": {
    "alt": "Wide panorama over green hills, the village at the bottom right",
    "cap": "The view from the Millennium lookout. Szilvásvárad is at the bottom right."
+  }
+ },
+ "lazberc-to": {
+  "w": 1600,
+  "h": 900,
+  "small": 800,
+  "hu": {
+   "alt": "Kékeszöld tó erdős dombok között, tiszta kék ég alatt",
+   "cap": "A tó 2025 májusában, tele vízzel"
+  },
+  "pl": {
+   "alt": "Niebieskozielone jezioro między zalesionymi wzgórzami pod czystym niebem",
+   "cap": "Jezioro w maju 2025 roku, pełne wody"
+  },
+  "en": {
+   "alt": "Blue-green lake between wooded hills under a clear sky",
+   "cap": "The lake in May 2025, full of water"
+  }
+ },
+ "lazberc-tabla": {
+  "w": 1350,
+  "h": 900,
+  "small": 800,
+  "hu": {
+   "alt": "Tábla kék kereten: Lázbérci víztározó, belső védőterület, alatta tiltó piktogramok",
+   "cap": "Kilenc tiltás egy táblán"
+  },
+  "pl": {
+   "alt": "Tablica w niebieskiej ramie: zbiornik Lázbérc, wewnętrzna strefa ochronna, pod spodem znaki zakazu",
+   "cap": "Dziewięć zakazów na jednej tablicy"
+  },
+  "en": {
+   "alt": "Sign in a blue frame: Lázbérc Reservoir, inner protection zone, with rows of prohibition symbols",
+   "cap": "Nine bans on a single sign"
+  }
+ },
+ "lazberc-torony": {
+  "w": 1600,
+  "h": 900,
+  "small": 800,
+  "hu": {
+   "alt": "Kerek betontorony a vízben, kék korlátos híd vezet hozzá a gátról",
+   "cap": "Itt indul a víz a csapokhoz"
+  },
+  "pl": {
+   "alt": "Okrągła betonowa wieża w wodzie, prowadzi do niej z zapory mostek z niebieską barierką",
+   "cap": "Stąd woda rusza do kranów"
+  },
+  "en": {
+   "alt": "Round concrete tower in the water, reached from the dam by a bridge with blue railings",
+   "cap": "This is where the water sets off for the taps"
+  }
+ },
+ "lazberc-haz": {
+  "w": 1600,
+  "h": 900,
+  "small": 800,
+  "hu": {
+   "alt": "Fehér ház kőlábazattal és erkélyekkel, a homlokzatán fából készült hajókormány",
+   "cap": "Kormány van. Hajó nincs."
+  },
+  "pl": {
+   "alt": "Biały dom z kamiennym parterem i balkonami, na fasadzie koło sterowe",
+   "cap": "Ster jest. Statku brak."
+  },
+  "en": {
+   "alt": "White house with a stone ground floor and balconies, a ship’s wheel on the front",
+   "cap": "There’s a wheel. There’s no ship."
+  }
+ },
+ "lazberc-csillogas": {
+  "w": 1600,
+  "h": 900,
+  "small": 800,
+  "hu": {
+   "alt": "Napfény csillog a tó vizén, kétoldalt erdős dombok",
+   "cap": "A tó, amikor megmutatja magát"
+  },
+  "pl": {
+   "alt": "Słońce skrzy się na wodzie, po obu stronach zalesione wzgórza",
+   "cap": "Jezioro w swojej najlepszej formie"
+  },
+  "en": {
+   "alt": "Sunlight glittering on the lake between wooded hills",
+   "cap": "The lake showing off"
+  }
+ },
+ "lazberc-panorama": {
+  "big": 2400,
+  "w": 1600,
+  "h": 502,
+  "small": 800,
+  "hu": {
+   "alt": "Széles panoráma a gátról: balra betoncsatorna kék korlátokkal, mögötte a tó és az erdős dombok",
+   "cap": "Kilátás a gátról"
+  },
+  "pl": {
+   "alt": "Szeroka panorama z zapory: po lewej betonowy kanał z niebieskimi barierkami, za nim jezioro i zalesione wzgórza",
+   "cap": "Widok z zapory"
+  },
+  "en": {
+   "alt": "Wide panorama from the dam: a concrete channel with blue railings on the left, the lake and wooded hills beyond",
+   "cap": "The view from the dam"
   }
  }
 };

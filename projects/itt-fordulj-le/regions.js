@@ -9,7 +9,7 @@ const REGIONS = [
   pl:{name:"Bükkalja",text:"Domy w skale, kamienie ulowe, metro dla żab, piwniczki z winem i kąpielisko, które odkryto podczas szukania ropy."},
   en:{name:"Bükkalja",text:"Cave houses, beehive stones, a metro for frogs, wine cellars and a spa they found while drilling for oil."}},
  {id:"bukk",at:[20.45,48.08],side:"left",more:false,photo:"hamori-csonakok",
-  shape:[[20.42,48.0],[20.33,47.975],[20.28,48.03],[20.34,48.12],[20.45,48.145],[20.62,48.155],[20.74,48.12],[20.72,48.075],[20.55,48.03],[20.46,48.0]],
+  shape:[[20.42,48.0],[20.33,47.975],[20.28,48.03],[20.34,48.12],[20.45,48.22],[20.62,48.155],[20.74,48.12],[20.72,48.075],[20.55,48.03],[20.46,48.0]],
   hu:{name:"Bükk",text:"Egy kohó az erdőben, egy palota, egy gyógyító kő, egy vízesés, amelyik ráér, és az út, amit nem fogsz elfelejteni."},
   pl:{name:"Bükk",text:"Góry Bukowe: piec hutniczy w lesie, pałac, uzdrawiający kamień, wodospad, który ma czas, i droga, której nie zapomnisz."},
   en:{name:"Bükk",text:"A furnace in the forest, a palace, a healing stone, a waterfall in no hurry, and the road you won’t forget."}},
