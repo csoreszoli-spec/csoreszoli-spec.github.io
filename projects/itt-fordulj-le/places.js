@@ -1401,6 +1401,313 @@ const PLACES = [
     "🅿️ According to our sources the car park by the via ferrata is free, but it fills up quickly in summer."
    ]
   }
+ },
+ {
+  "id": "szarvasko",
+  "region": "bukk",
+  "day": 2,
+  "go": "47.988328,20.330790",
+  "photos": [
+   "szarvasko-falu",
+   "szarvasko-szikla",
+   "szarvasko-kozpont",
+   "szarvasko-osveny",
+   "szarvasko-kilato",
+   "szarvasko-tabla",
+   "szarvasko-fal",
+   "szarvasko-sarkany",
+   "szarvasko-posta",
+   "szarvasko-postatabla"
+  ],
+  "wide": "szarvasko-panorama",
+  "hu": {
+   "name": "Szarvaskő",
+   "title": "Két kilátó, amelyik egymást nézte",
+   "story": [
+    "Szarvaskő fölött két domb áll, szemben egymással. Az egyiken vár volt, a másikon mobiltorony. *Mindkettőt azért építették, hogy messzire elérjen.*",
+    "A várba a falu közepéből sétáltunk fel az erdőn át. A monda szerint vadászkutyák kergettek fel ide egy szarvast. Nem volt hova futnia, ezért a mélybe vetette magát, és róla kapta a nevét a vár meg a falu. A várból mára egy tábla maradt, egy kis fal a bozótban, és a kilátás. *A kilátást nem tudták elvinni.*",
+    "A szemközti dombon a Vodafone tornya köré kilátót építettek, onnan is lenéztünk. 2026 nyarán lebontották. A képeken még megvan.",
+    "Lent patak csobog a házak között, a gyerekeket fából épített mozdony várja, a vizet pedig egy sárkányfejű csap adja. *Tüzet nem okád, kipróbáltuk.*"
+   ],
+   "more": [
+    "A Borsod utcában áll a régi Magyar Királyi Posta. 1928-ban épült, a két világháború között innen mentek a levelek, a postamestert Papp Endrének hívták. *A képeslap akkor pár nap alatt ért oda. Ma is, csak drágábban.*",
+    "A várhegyen geológiai tanösvény vezet végig. A sziklák egy része párnaláva, ami tenger alatt szilárdult meg. *Olyan párna, amire senki nem hajtaná le a fejét.*"
+   ],
+   "why": "Mert a kilátó eltűnt, de a völgy szerencsére nem volt rácsavarozva.",
+   "knowTitle": "Jó tudni",
+   "know": [
+    "🅿️ Az autót [itt](https://www.google.com/maps/search/?api=1&query=47.988328,20.330790) hagyjátok a faluközpontban, onnan már gyalog megy minden: a patak, a posta és a várhegy is.",
+    "🥾 A várhegyre a faluközpontban a „Vár-rom” tábla mutatja az irányt. Arra jár az Országos Kéktúra is.",
+    "✉️ A régi postát az utcáról nézzétek meg, magánháznak tűnik.",
+    "⚠️ A régi térképek még mutatják a kilátót a Major-tetőn. Ne induljatok el érte!"
+   ]
+  },
+  "pl": {
+   "name": "Szarvaskő",
+   "title": "Dwa punkty widokowe, które patrzyły na siebie",
+   "story": [
+    "Nad Szarvaskő stoją naprzeciw siebie dwa wzgórza. Na jednym był zamek, na drugim maszt telefonii komórkowej. *Oba zbudowano po to, żeby sięgały daleko.*",
+    "Na wzgórze zamkowe poszliśmy pieszo przez las, z samego środka wsi. Według legendy psy myśliwskie zapędziły tu jelenia. Nie miał dokąd uciekać, więc rzucił się w przepaść, i to od niego wzięły nazwę zamek i wieś. Po zamku została dziś tabliczka, kawałek muru w zaroślach i widok. *Widoku nie dało się wynieść.*",
+    "Na wzgórzu naprzeciwko wokół masztu Vodafone zbudowano wieżę widokową, stamtąd też popatrzyliśmy w dół. Latem 2026 roku ją rozebrano. Na zdjęciach jeszcze stoi.",
+    "Na dole między domami szumi potok, na dzieci czeka drewniana lokomotywa, a wodę podaje kran z głową smoka. *Ogniem nie zieje, sprawdziliśmy.*"
+   ],
+   "more": [
+    "Przy ulicy Borsod stoi dawna Królewska Poczta Węgierska. Zbudowano ją w 1928 roku, w okresie międzywojennym stąd wychodziły listy, a poczmistrz nazywał się Endre Papp. *Pocztówka szła wtedy kilka dni. Dziś też, tylko drożej.*",
+    "Wzgórzem zamkowym prowadzi ścieżka geologiczna. Część skał to lawa poduszkowa, która zastygła pod morzem. *Poduszka, na której nikt nie chciałby położyć głowy.*"
+   ],
+   "why": "Bo wieża zniknęła, ale doliny na szczęście nikt do niej nie przykręcił.",
+   "knowTitle": "Warto wiedzieć",
+   "know": [
+    "🅿️ Samochód zostawcie [tutaj](https://www.google.com/maps/search/?api=1&query=47.988328,20.330790), w centrum wsi. Dalej wszędzie dojdziecie pieszo: nad potok, do starej poczty i na wzgórze zamkowe.",
+    "🥾 Drogę na wzgórze zamkowe wskazuje w centrum wsi tablica „Vár-rom”, czyli ruiny zamku. Tędy biegnie też Országos Kéktúra, węgierski Szlak Niebieski.",
+    "✉️ Starą pocztę obejrzyjcie z ulicy, to najwyraźniej prywatny dom.",
+    "⚠️ Stare mapy wciąż pokazują wieżę widokową na Major-tető. Nie jedźcie jej szukać!"
+   ]
+  },
+  "en": {
+   "name": "Szarvaskő",
+   "title": "Two lookouts that used to face each other",
+   "story": [
+    "Two hills face each other above Szarvaskő. One had a castle, the other a phone mast. *Both were built to reach a long way.*",
+    "We walked up to the castle through the forest from the middle of the village. Legend says hunting dogs chased a stag up here. It had nowhere left to run, so it leapt into the depths, and it gave both the castle and the village their name: Stag Rock. What’s left of the castle today is a sign, a bit of wall in the bushes, and the view. *Nobody could carry off the view.*",
+    "On the hill opposite they built a lookout tower around the Vodafone mast, and we looked down from there, too. It was taken down in the summer of 2026. In the pictures it is still standing.",
+    "Down below a stream runs between the houses, a wooden locomotive waits for the children, and the water comes from a tap with a dragon’s head. *It doesn’t breathe fire. We checked.*"
+   ],
+   "more": [
+    "The old Royal Hungarian Post Office stands in Borsod utca. It was built in 1928, letters left from here between the two world wars, and the postmaster was called Endre Papp. *A postcard took a few days back then. It still does, it just costs more.*",
+    "A geological trail runs across the castle hill. Some of the rock is pillow lava that set under the sea. *The kind of pillow nobody would want to lay their head on.*"
+   ],
+   "why": "Because the tower is gone, but luckily nobody had bolted the valley to it.",
+   "knowTitle": "Good to know",
+   "know": [
+    "🅿️ Leave the car [here](https://www.google.com/maps/search/?api=1&query=47.988328,20.330790) in the village centre. You can walk everywhere from there: the stream, the old post office and the castle hill.",
+    "🥾 In the village centre the “Vár-rom” (castle ruin) sign points the way to the castle hill. The National Blue Trail passes this way, too.",
+    "✉️ Look at the old post office from the street, it seems to be a private house.",
+    "⚠️ Old maps still show the lookout tower on Major-tető. Don’t set off to find it!"
+   ]
+  }
+ },
+ {
+  "id": "monosbel",
+  "region": "bukk",
+  "day": 2,
+  "go": "M%C3%B3nosb%C3%A9l+vas%C3%BAt%C3%A1llom%C3%A1s",
+  "photos": [
+   "monosbel-rakodo"
+  ],
+  "hu": {
+   "name": "Mónosbél",
+   "title": "Ahol a szén repülve érkezett",
+   "story": [
+    "Mónosbélen a legtöbben csak átgurulnak. Aztán valaki kinéz az ablakon, és megkérdezi: *„Az meg mi volt?!”*",
+    "Az, kérem, az Egercsehi Szénbánya szénrakodója. Fából van, és 1911 óta áll a lábán. A szén 11,5 kilométeren át, drótkötélen himbálózva érkezett ide a dombok fölött, itt pedig vagonokba pakolták. *Más vidékeken libegő viszi fel a turistát. Itt a szén utazott így, és még a kilátásra sem figyelt.*",
+    "A bánya bezárt, a kötélpálya eltűnt. Ez a fekete óriás itt maradt, mintha még várná a következő szállítmányt."
+   ],
+   "more": [
+    "A falu nevében a malmok is benne vannak, és egy régi vízimalom ma is megvan a Barátkertben. A forrásokból kiváló mész pedig egy egész dombot rakott le, helyenként 25–30 méter vastagon. *Itt még a víz is építkezik.*"
+   ],
+   "why": "Mert öt perc az egész, de utána egész Szilvásváradig erről fogtok beszélni.",
+   "knowTitle": "Jó tudni",
+   "know": [
+    "🏚️ Az útról és a kerítés mögül nézzétek! Öreg faépület, bemenni és felmászni rá veszélyes.",
+    "💧 A [vízimalom](https://www.google.com/maps/search/?api=1&query=48.033375,20.331131) régóta nem jár, de látnivalónak szép."
+   ]
+  },
+  "pl": {
+   "name": "Mónosbél",
+   "title": "Tu węgiel przylatywał",
+   "story": [
+    "Przez Mónosbél większość tylko przejeżdża. Aż ktoś wygląda przez okno i pyta: *„A co to było?!”*",
+    "To, proszę państwa, ładownia węgla kopalni Egercsehi. Jest z drewna i stoi na własnych nogach od 1911 roku. Węgiel przyjeżdżał tu kolejką linową, 11,5 kilometra, kołysząc się nad wzgórzami, a na miejscu ładowano go do wagonów. *Gdzie indziej kolejka linowa wozi turystów. Tutaj woziła węgiel, a on nawet nie patrzył na widoki.*",
+    "Kopalnię zamknięto, kolejka zniknęła. Ten czarny olbrzym został, jakby wciąż czekał na następny transport."
+   ],
+   "more": [
+    "Młyny są nawet w nazwie wsi, a jeden stary młyn wodny stoi do dziś w części zwanej Barátkert. Wapień z tutejszych źródeł usypał zaś całe wzgórze, miejscami grube na 25–30 metrów. *Tutaj nawet woda buduje.*"
+   ],
+   "why": "Bo to tylko pięć minut, a potem będziecie o tym rozmawiać aż do Szilvásvárad.",
+   "knowTitle": "Warto wiedzieć",
+   "know": [
+    "🏚️ Oglądajcie z drogi, zza ogrodzenia! To stary drewniany budynek, wchodzenie do środka i wspinanie się jest niebezpieczne.",
+    "💧 [Młyn wodny](https://www.google.com/maps/search/?api=1&query=48.033375,20.331131) od dawna nie pracuje, ale miło na niego popatrzeć."
+   ]
+  },
+  "en": {
+   "name": "Mónosbél",
+   "title": "Where the coal came flying in",
+   "story": [
+    "Most people just roll through Mónosbél. Then somebody looks out of the window and asks: *“What on earth was that?!”*",
+    "That, dear passengers, is the coal loader of the Egercsehi mine. It’s made of wood and has been on its feet since 1911. The coal came swinging over the hills on a cableway, 11.5 kilometres of it, and was loaded into railway wagons here. *Elsewhere the cable car is for tourists. Here the coal got the ride, and it didn’t even look at the view.*",
+    "The mine closed, the cableway disappeared. This black giant stayed, as if it were still waiting for the next delivery."
+   ],
+   "more": [
+    "The mills are even in the village’s name, and one old watermill still stands in the part called Barátkert. The limestone left behind by the springs has built up a whole hill, 25–30 metres thick in places. *Here even the water is in construction.*"
+   ],
+   "why": "Because it takes five minutes, and you’ll be talking about it all the way to Szilvásvárad.",
+   "knowTitle": "Good to know",
+   "know": [
+    "🏚️ Look at it from the road, from behind the fence! It’s an old timber building; going in or climbing it is dangerous.",
+    "💧 The [watermill](https://www.google.com/maps/search/?api=1&query=48.033375,20.331131) stopped working long ago, but it’s still nice to look at."
+   ]
+  }
+ },
+ {
+  "id": "belapatfalva",
+  "region": "bukk",
+  "day": 2,
+  "go": "B%C3%A9lap%C3%A1tfalvi+ciszterci+ap%C3%A1ts%C3%A1g",
+  "photos": [
+   "apatsag-oldal",
+   "belko",
+   "belapatfalva-utca",
+   "apatsag-allvany",
+   "apatsag-rozsa",
+   "apatsag-forras",
+   "apatsag-erdo"
+  ],
+  "hu": {
+   "name": "Bélapátfalva",
+   "title": "A templom, ami már a tatárokat is kivárta",
+   "story": [
+    "1232-ben alapították a ciszterci apátságot. Kilenc évvel később jöttek a tatárok, és az építkezés leállt. *Mindenki ismer ilyen felújítást.* Aztán mégis befejezték, és a templom ma is ott áll a Bél-kő alatt.",
+    "2025 tavaszán jártunk ott, és állványok között találtuk, kerítés mögött. 2026-ban elkészült, megnyílt, majd két hónap múlva megint bezárt. *Nyolcszáz éve áll. Nem kapkod.*",
+    "Fölötte a Bél-kő olyan, mintha óriásoknak faragtak volna bele lépcsőt. Pedig emberek csinálták: közel száz évig innen hordták a mészkövet a cementgyárba, vagy hétmillió köbmétert. Ma védett terület, és az erdő lépcsőnként foglalja vissza."
+   ],
+   "more": [
+    "A monda szerint a hegyet IV. Béla király egy Beél nevű vitéznek adta, mert megmentette őt a bükki bujdosás idején. *Egy egész hegyet! Ma egy oklevelet kapna, meg egy tollat.*"
+   ],
+   "why": "Mert a templomot kívülről is érdemes megnézni, a hegyet pedig nem lehet bezárni.",
+   "knowTitle": "Jó tudni",
+   "know": [
+    "⛪ Az apátság 2026 nyarán bezárt, és újranyitásról még nem találtunk hírt. Indulás előtt nézzétek meg, nyitva van-e.",
+    "🥾 A Bél-kőre tanösvény visz fel, a tetején kilátóhely vár.",
+    "💧 A templomnál forrás is van. Amikor ott jártunk, az építkezés miatt tilos volt inni belőle, úgyhogy előbb olvassátok el a táblát."
+   ]
+  },
+  "pl": {
+   "name": "Bélapátfalva",
+   "title": "Kościół, który przeczekał nawet Tatarów",
+   "story": [
+    "Opactwo cystersów założono w 1232 roku. Dziewięć lat później przyszli Tatarzy i budowa stanęła. *Każdy zna taki remont.* Potem jednak ją dokończono, a kościół do dziś stoi pod górą Bél-kő.",
+    "Byliśmy tam wiosną 2025 roku i zastaliśmy go w rusztowaniach, za ogrodzeniem. W 2026 roku był gotowy, otworzył się, a po dwóch miesiącach znów go zamknięto. *Stoi od ośmiuset lat. Nie spieszy się.*",
+    "Nad nim góra Bél-kő wygląda, jakby ktoś wykuł w niej schody dla olbrzymów. A to dzieło ludzi: przez prawie sto lat wożono stąd wapień do cementowni, jakieś siedem milionów metrów sześciennych. Dziś to teren chroniony, a las odzyskuje go stopień po stopniu."
+   ],
+   "more": [
+    "Według legendy król Béla IV podarował tę górę rycerzowi imieniem Beél, który uratował go, gdy król ukrywał się w Górach Bukowych. *Całą górę! Dziś dostałby dyplom i długopis.*"
+   ],
+   "why": "Bo kościół warto zobaczyć nawet z zewnątrz, a góry nie da się zamknąć.",
+   "knowTitle": "Warto wiedzieć",
+   "know": [
+    "⛪ Latem 2026 roku opactwo zamknięto i nie znaleźliśmy jeszcze wiadomości o ponownym otwarciu. Przed wyjazdem sprawdźcie, czy jest czynne.",
+    "🥾 Na Bél-kő prowadzi ścieżka przyrodnicza, a na górze czeka punkt widokowy.",
+    "💧 Przy kościele jest też źródło. Kiedy tam byliśmy, z powodu budowy nie wolno było z niego pić, więc najpierw przeczytajcie tabliczkę."
+   ]
+  },
+  "en": {
+   "name": "Bélapátfalva",
+   "title": "The church that even outwaited the Mongols",
+   "story": [
+    "The Cistercian abbey was founded in 1232. Nine years later the Mongols came and the building work stopped. *We all know a renovation like that.* In the end they did finish it, and the church still stands below Bél-kő.",
+    "We were there in the spring of 2025 and found it in scaffolding, behind a fence. In 2026 it was finished, it opened, and two months later it closed again. *It has been standing for eight hundred years. It’s in no hurry.*",
+    "Above it, Bél-kő looks as if somebody had carved a staircase for giants. People did that: for almost a hundred years they carried limestone from here to the cement works, some seven million cubic metres of it. Today it is a protected area, and the forest is taking it back step by step."
+   ],
+   "more": [
+    "Legend says King Béla IV gave the mountain to a warrior called Beél, who had saved him while he was hiding in the Bükk. *A whole mountain! Today he’d get a certificate and a pen.*"
+   ],
+   "why": "Because the church is worth seeing even from outside, and nobody can close the mountain.",
+   "knowTitle": "Good to know",
+   "know": [
+    "⛪ The abbey closed in the summer of 2026, and we haven’t found any news of it reopening yet. Check before you set off.",
+    "🥾 A nature trail leads up Bél-kő, with a viewpoint at the top.",
+    "💧 There’s a spring by the church, too. When we were there, drinking from it was forbidden because of the building work, so read the sign first."
+   ]
+  }
+ },
+ {
+  "id": "szilvasvarad",
+  "region": "bukk",
+  "day": 2,
+  "go": "48.095156,20.392199",
+  "photos": [
+   "fatyol-vizeses",
+   "szalajka-damok",
+   "szalajka-pisztrang",
+   "szalajka-to",
+   "szalajka-sziklavizeses",
+   "istallosko-barlang",
+   "szilvas-eso",
+   "szilvas-kilato",
+   "karpatok-ore"
+  ],
+  "wide": "szilvas-panorama",
+  "hu": {
+   "name": "Szilvásvárad",
+   "title": "Ahová vissza kell jönni",
+   "story": [
+    "Télen, esőben és nyáron is jártam itt, sokszor. *Még mindig nem végeztem vele.*",
+    "A Szalajka-völgyben a patak mellett sétáltok, és egyszer csak ott a Fátyol-vízesés. A víz lépcsőről lépcsőre csorog le, mintha ráérne. *Ti is érjetek rá.* A tóban annyi a pisztráng, hogy alig látni tőlük a kavicsot, a dámszarvasok pedig úgy fekszenek a fűben, mintha ők vettek volna belépőt.",
+    "Feljebb nyílik az Istállós-kői-barlang. Jégkorszaki vadászok tüzeltek benne, és egy barlangi medve csontjából készült furulyát is találtak itt. *Tűz, társaság, zene. A magyar kirándulás azóta se sokat változott.*",
+    "A falu fölött, a Millenniumi kilátóból az egész Bükk a lábatok előtt van. Ha jön az eső, azt is innen látni a legszebben. *Futni utána már kevésbé szép.*"
+   ],
+   "more": [
+    "Itt él a lipicai ménes, és a lovaknak saját múzeumuk is van egy régi grófi istállóban. *Nálunk a dolgozószoba sincs ilyen szép.*",
+    "A Kárpátok őre tölgyfából faragott katona. Egy 1915-ös kolozsvári szobor emlékét őrzi, amely 1918-ban elpusztult."
+   ],
+   "why": "Mert egy völgyben kaptok vízesést, barlangot, tavat, szarvast és pisztrángot. *Az utolsót tányéron is.*",
+   "knowTitle": "Jó tudni",
+   "know": [
+    "🅿️ A [parkoló](https://www.google.com/maps/search/?api=1&query=48.095156,20.392199) a völgy bejáratánál fizetős. Kérhettek olyan jegyet is, amivel autóval behajthattok, és így egészen a Millenniumi kilátó alatti parkolóig felmehettek. Onnan már csak egy rövid, de meredek séta van hátra. *A lábatok hálás lesz. A kocsi kevésbé.*",
+    "🚗 Az Olasz-kapuhoz is fel lehet hajtani, a feltételeket [itt](https://szilvasvarad.hu/hu/latnivalok/olasz-kapu) nézzétek meg.",
+    "🗼 A kilátó terasza 20 méter magasan van. A nyitvatartást [itt](https://www.szilvasvarad.hu/hu/latnivalok/milleniumi-kilato) találjátok.",
+    "🔦 A barlanghoz meredek az út, zárt cipő és lámpa jól jön.",
+    "💧 A vízesés eső vagy hóolvadás után a legszebb."
+   ]
+  },
+  "pl": {
+   "name": "Szilvásvárad",
+   "title": "Tu trzeba wrócić",
+   "story": [
+    "Byłem tu zimą, w deszczu i latem, wiele razy. *I wciąż nie skończyłem.*",
+    "W dolinie Szalajka idziecie wzdłuż potoku i nagle jest: wodospad Fátyol, czyli Welon. Woda spływa ze stopnia na stopień, jakby miała czas. *Wy też go sobie dajcie.* W jeziorze jest tyle pstrągów, że ledwo widać spod nich kamyki, a daniele leżą w trawie tak, jakby to one kupiły bilet.",
+    "Wyżej otwiera się jaskinia Istállós-kő. Łowcy z epoki lodowcowej palili w niej ogniska, a archeolodzy znaleźli tu też flet z kości niedźwiedzia jaskiniowego. *Ogień, towarzystwo, muzyka. Węgierska wycieczka od tamtej pory niewiele się zmieniła.*",
+    "Nad wsią, z Wieży Milenijnej, macie u stóp całe Góry Bukowe. Kiedy nadchodzi deszcz, też najładniej widać go stąd. *Ucieczka przed nim jest już mniej ładna.*"
+   ],
+   "more": [
+    "Mieszka tu stado lipicanów, a konie mają nawet własne muzeum w dawnej hrabiowskiej stajni. *U nas nawet gabinet nie jest taki ładny.*",
+    "Strażnik Karpat to żołnierz wyrzeźbiony z dębu. Przypomina o pomniku z 1915 roku z Kolozsváru (dziś Kluż-Napoka), który zniszczono w 1918 roku."
+   ],
+   "why": "Bo w jednej dolinie dostajecie wodospad, jaskinię, jezioro, daniele i pstrągi. *Te ostatnie także na talerzu.*",
+   "knowTitle": "Warto wiedzieć",
+   "know": [
+    "🅿️ [Parking](https://www.google.com/maps/search/?api=1&query=48.095156,20.392199) przy wejściu do doliny jest płatny. Możecie też poprosić o bilet, który pozwala wjechać samochodem, i dojechać aż na parking pod Wieżą Milenijną. Stamtąd zostaje już tylko krótki, ale stromy spacer. *Nogi wam podziękują. Samochód trochę mniej.*",
+    "🚗 Można też wjechać do Olasz-kapu, warunki sprawdźcie [tutaj](https://szilvasvarad.hu/hu/latnivalok/olasz-kapu).",
+    "🗼 Taras wieży jest na wysokości 20 metrów. Godziny otwarcia znajdziecie [tutaj](https://www.szilvasvarad.hu/hu/latnivalok/milleniumi-kilato).",
+    "🔦 Do jaskini prowadzi stroma ścieżka, przydadzą się pełne buty i latarka.",
+    "💧 Wodospad jest najpiękniejszy po deszczu albo po roztopach."
+   ]
+  },
+  "en": {
+   "name": "Szilvásvárad",
+   "title": "The place you have to come back to",
+   "story": [
+    "I’ve been here in winter, in the rain and in summer, many times. *I’m still not done with it.*",
+    "You walk along the stream in the Szalajka valley, and suddenly there it is: Fátyol, the Veil Waterfall. The water trickles down from step to step as if it had all day. *Take all day, too.* There are so many trout in the lake that you can hardly see the pebbles, and the fallow deer lie in the grass as if they were the ones who’d bought a ticket.",
+    "Further up is the mouth of Istállós-kő cave. Ice Age hunters lit their fires in it, and a flute made from a cave bear’s bone was found here, too. *Fire, friends, music. A Hungarian day out hasn’t changed much since.*",
+    "From the Millennium lookout above the village you have the whole Bükk at your feet. When rain is coming, this is the best place to watch that, too. *Running from it afterwards is less pretty.*"
+   ],
+   "more": [
+    "A Lipizzaner stud lives here, and the horses even have their own museum in an old count’s stable. *Not even my study is that nice.*",
+    "The Guardian of the Carpathians is a soldier carved from oak. He recalls a 1915 monument in Kolozsvár (today Cluj-Napoca) that was destroyed in 1918."
+   ],
+   "why": "Because one valley gives you a waterfall, a cave, a lake, deer and trout. *The last one on a plate, too.*",
+   "knowTitle": "Good to know",
+   "know": [
+    "🅿️ The [car park](https://www.google.com/maps/search/?api=1&query=48.095156,20.392199) at the entrance to the valley is paid. You can also ask for a ticket that lets you drive in, all the way to the car park below the Millennium lookout. From there it’s only a short but steep walk. *Your legs will be grateful. The car less so.*",
+    "🚗 You can also drive up to Olasz-kapu; check the conditions [here](https://szilvasvarad.hu/hu/latnivalok/olasz-kapu).",
+    "🗼 The terrace of the lookout is 20 metres up. You’ll find the opening hours [here](https://www.szilvasvarad.hu/hu/latnivalok/milleniumi-kilato).",
+    "🔦 The path to the cave is steep; closed shoes and a torch come in handy.",
+    "💧 The waterfall is at its best after rain or when the snow melts."
+   ]
+  }
  }
 ];
 // A képek mérete, leírása (alt) és képaláírása (cap) nyelvenként. big: van élesebb, …-nagy.webp változat is, ez csak nagyításkor töltődik le.
@@ -2938,6 +3245,501 @@ const PHOTOS = {
   "en": {
    "alt": "Large rocks with little plaques beside the lakeside path",
    "cap": "The rock park: every stone has a name"
+  }
+ },
+ "szarvasko-falu": {
+  "w": 1600,
+  "h": 900,
+  "small": 800,
+  "hu": {
+   "alt": "Piros tetős falu egy zöld völgyben, mögötte erdős domb, a tetején kilátótorony",
+   "cap": "A falu a várhegyről. A szemközti dombon még áll a kilátó."
+  },
+  "pl": {
+   "alt": "Wieś o czerwonych dachach w zielonej dolinie, za nią zalesione wzgórze z wieżą na szczycie",
+   "cap": "Wieś widziana ze wzgórza zamkowego. Naprzeciwko jeszcze stoi wieża."
+  },
+  "en": {
+   "alt": "Red-roofed village in a green valley, a wooded hill with a tower on top behind it",
+   "cap": "The village from the castle hill. On the hill opposite the tower is still standing."
+  }
+ },
+ "szarvasko-szikla": {
+  "w": 1600,
+  "h": 900,
+  "small": 800,
+  "hu": {
+   "alt": "Meredek, barna sziklatömb emelkedik ki az erdőből",
+   "cap": "A várszikla. Innen ugrott a szarvas."
+  },
+  "pl": {
+   "alt": "Stroma brązowa skała wyrastająca z lasu",
+   "cap": "Skała zamkowa. To stąd skoczył jeleń."
+  },
+  "en": {
+   "alt": "Steep brown rock rising out of the forest",
+   "cap": "The castle rock. This is where the stag leapt."
+  }
+ },
+ "szarvasko-kozpont": {
+  "w": 1600,
+  "h": 900,
+  "small": 800,
+  "hu": {
+   "alt": "Falusi tér faházzal és útjelző táblával, egy nő háttal sétál",
+   "cap": "Minden irányba van egy ok, hogy elinduljatok"
+  },
+  "pl": {
+   "alt": "Wiejski plac z drewnianym domem i drogowskazem, kobieta idzie tyłem do nas",
+   "cap": "W każdą stronę jest powód, żeby ruszyć"
+  },
+  "en": {
+   "alt": "Village square with a timber house and a signpost, a woman walking away from the camera",
+   "cap": "A reason to set off in every direction"
+  }
+ },
+ "szarvasko-osveny": {
+  "w": 1125,
+  "h": 2000,
+  "small": 600,
+  "hu": {
+   "alt": "Köves erdei ösvény mélyút aljában, a fán zöld turistajelzés",
+   "cap": "Az út felfelé. Lefelé gyorsabb."
+  },
+  "pl": {
+   "alt": "Kamienista leśna ścieżka w wąwozie, na drzewie zielony znak szlaku",
+   "cap": "Droga w górę. W dół idzie szybciej."
+  },
+  "en": {
+   "alt": "Stony forest path in a hollow, a green trail mark on a tree",
+   "cap": "The way up. Down is quicker."
+  }
+ },
+ "szarvasko-kilato": {
+  "w": 1125,
+  "h": 2000,
+  "small": 600,
+  "hu": {
+   "alt": "Magas, fából épült kilátótorony, a tetején mobilantennákkal",
+   "cap": "A Vodafone kilátó. 2026 nyarán lebontották."
+  },
+  "pl": {
+   "alt": "Wysoka drewniana wieża widokowa z antenami na szczycie",
+   "cap": "Wieża Vodafone. Latem 2026 roku ją rozebrano."
+  },
+  "en": {
+   "alt": "Tall timber lookout tower with phone antennas on top",
+   "cap": "The Vodafone lookout. It was taken down in the summer of 2026."
+  }
+ },
+ "szarvasko-tabla": {
+  "w": 1125,
+  "h": 1800,
+  "small": 600,
+  "hu": {
+   "alt": "Kis tábla egy oszlopon a füves sziklán: 5. Szarvaskői vár",
+   "cap": "A szarvaskői vár. Teljes egészében."
+  },
+  "pl": {
+   "alt": "Mała tabliczka na słupku na trawiastej skale: 5. Zamek w Szarvaskő",
+   "cap": "Zamek w Szarvaskő. W całej okazałości."
+  },
+  "en": {
+   "alt": "Small sign on a post on a grassy rock: 5. Szarvaskő Castle",
+   "cap": "Szarvaskő Castle. All of it."
+  }
+ },
+ "szarvasko-fal": {
+  "w": 1125,
+  "h": 1335,
+  "small": 600,
+  "hu": {
+   "alt": "Kőfallal kirakott üreg a benőtt szikla peremén, lent a völgyben vasút",
+   "cap": "Na jó, egy kis fal is maradt"
+  },
+  "pl": {
+   "alt": "Wnęka z kamiennym murem na skraju zarośniętej skały, w dolinie tory kolejowe",
+   "cap": "No dobrze, został też kawałek muru"
+  },
+  "en": {
+   "alt": "Hollow lined with masonry on the edge of an overgrown cliff, a railway in the valley below",
+   "cap": "All right, a bit of wall is left, too"
+  }
+ },
+ "szarvasko-sarkany": {
+  "w": 1600,
+  "h": 900,
+  "small": 800,
+  "hu": {
+   "alt": "Sárkányfejű sárgaréz kerti csap egy kőoszlopon",
+   "cap": "A falu sárkánya. Tüzet nem okád, csak vizet."
+  },
+  "pl": {
+   "alt": "Mosiężny kran w kształcie głowy smoka na kamiennym słupku",
+   "cap": "Smok z tej wsi. Nie zieje ogniem, tylko wodą."
+  },
+  "en": {
+   "alt": "Brass tap shaped like a dragon’s head on a stone post",
+   "cap": "The village dragon. It breathes no fire, only water."
+  }
+ },
+ "szarvasko-posta": {
+  "w": 1600,
+  "h": 900,
+  "small": 800,
+  "hu": {
+   "alt": "Rózsaszín, díszes homlokzatú régi ház kovácsoltvas kerítés mögött",
+   "cap": "A régi posta. Levelet már ne dobjatok be."
+  },
+  "pl": {
+   "alt": "Stary różowy dom ze zdobioną fasadą za kutym ogrodzeniem",
+   "cap": "Stara poczta. Listów już nie wrzucajcie."
+  },
+  "en": {
+   "alt": "Old pink house with a decorated front behind a wrought-iron fence",
+   "cap": "The old post office. No more letters, please."
+  }
+ },
+ "szarvasko-postatabla": {
+  "w": 1600,
+  "h": 1573,
+  "small": 800,
+  "hu": {
+   "alt": "Zöldes emléktábla: Magyar Királyi Posta, postamester Papp Endre, épült 1928",
+   "cap": "A postamesterre ma is emlékeznek"
+  },
+  "pl": {
+   "alt": "Zielonkawa tablica: Królewska Poczta Węgierska, poczmistrz Endre Papp, zbudowano w 1928",
+   "cap": "Ktoś o nim pamięta"
+  },
+  "en": {
+   "alt": "Pale green plaque: Royal Hungarian Post, postmaster Endre Papp, built 1928",
+   "cap": "Somebody remembers him"
+  }
+ },
+ "szarvasko-panorama": {
+  "big": 2000,
+  "w": 1600,
+  "h": 550,
+  "small": 800,
+  "hu": {
+   "alt": "Széles panoráma: erdős dombok között megbújó piros tetős falu",
+   "cap": "Kilátás a toronyból, amit azóta lebontottak. Ezt a képet már nem lehet megismételni."
+  },
+  "pl": {
+   "alt": "Szeroka panorama: wieś o czerwonych dachach ukryta między zalesionymi wzgórzami",
+   "cap": "Widok z wieży, której już nie ma. Tego zdjęcia nie da się powtórzyć."
+  },
+  "en": {
+   "alt": "Wide panorama: a red-roofed village tucked between wooded hills",
+   "cap": "The view from the tower that is no longer there. This picture can’t be taken again."
+  }
+ },
+ "monosbel-rakodo": {
+  "w": 1600,
+  "h": 900,
+  "small": 800,
+  "hu": {
+   "alt": "Magas, fekete, fából ácsolt ipari épület lábakon egy zöld réten, ellenfényben, szögesdrót mögött",
+   "cap": "Az Egercsehi Szénbánya szénrakodója"
+  },
+  "pl": {
+   "alt": "Wysoki, czarny drewniany budynek przemysłowy na palach pośród zielonej łąki, pod słońce, za drutem kolczastym",
+   "cap": "Ładownia węgla kopalni Egercsehi"
+  },
+  "en": {
+   "alt": "Tall black timber industrial building on stilts in a green meadow, against the light, behind barbed wire",
+   "cap": "The coal loader of the Egercsehi mine"
+  }
+ },
+ "apatsag-oldal": {
+  "w": 1600,
+  "h": 900,
+  "small": 800,
+  "hu": {
+   "alt": "Román stílusú kőtemplom oldalról, kék ég alatt, előtte feltúrt föld",
+   "cap": "2025 tavasza: még javában csinálták"
+  },
+  "pl": {
+   "alt": "Romański kamienny kościół z boku, pod błękitnym niebem, przed nim rozkopana ziemia",
+   "cap": "Wiosna 2025: prace w pełnym toku"
+  },
+  "en": {
+   "alt": "Romanesque stone church from the side under a blue sky, with dug-up ground in front",
+   "cap": "Spring 2025: work still in full swing"
+  }
+ },
+ "belko": {
+  "w": 1600,
+  "h": 900,
+  "small": 800,
+  "hu": {
+   "alt": "Fehér mészkőhegy lépcsőzetesen lefejtett oldala, alatta zöld erdő",
+   "cap": "A Bél-kő. Lépcső óriásoknak."
+  },
+  "pl": {
+   "alt": "Biała wapienna góra ze zboczem wyrobionym w stopnie, poniżej zielony las",
+   "cap": "Bél-kő. Schody dla olbrzymów."
+  },
+  "en": {
+   "alt": "White limestone mountain quarried into steps, green forest below",
+   "cap": "Bél-kő. A staircase for giants."
+  }
+ },
+ "belapatfalva-utca": {
+  "w": 1600,
+  "h": 900,
+  "small": 800,
+  "hu": {
+   "alt": "Csendes falusi utca, a házak fölött a fehér Bél-kő",
+   "cap": "Itt ez látszik az utca végén. Mindennap."
+  },
+  "pl": {
+   "alt": "Cicha ulica, a nad domami biała góra Bél-kő",
+   "cap": "Tu taki widok jest na końcu ulicy. Codziennie."
+  },
+  "en": {
+   "alt": "Quiet street with the white cliffs of Bél-kő above the houses",
+   "cap": "This is what’s at the end of the street here. Every day."
+  }
+ },
+ "apatsag-allvany": {
+  "w": 1125,
+  "h": 1455,
+  "small": 600,
+  "hu": {
+   "alt": "A templom homlokzata állványok mögött, a kerítésen tábla: Felújítás alatt",
+   "cap": "2025 tavasza. A táblát 1241-ben is kitehették volna."
+  },
+  "pl": {
+   "alt": "Fasada kościoła za rusztowaniem, na ogrodzeniu tabliczka: w remoncie",
+   "cap": "Wiosna 2025. Tabliczka „W remoncie” pasowałaby i w 1241 roku."
+  },
+  "en": {
+   "alt": "The church front behind scaffolding, a sign on the fence reads: under renovation",
+   "cap": "Spring 2025. The “under renovation” sign would have suited 1241, too."
+  }
+ },
+ "apatsag-rozsa": {
+  "w": 1125,
+  "h": 2000,
+  "small": 600,
+  "hu": {
+   "alt": "Kőfal kerek rózsaablakkal és két keskeny, íves ablakkal",
+   "cap": "A rózsaablak, kerítésen át"
+  },
+  "pl": {
+   "alt": "Kamienna ściana z okrągłą rozetą i dwoma wąskimi łukowatymi oknami",
+   "cap": "Rozeta, zza ogrodzenia"
+  },
+  "en": {
+   "alt": "Stone wall with a round rose window and two narrow arched windows",
+   "cap": "The rose window, over the fence"
+  }
+ },
+ "apatsag-forras": {
+  "w": 1125,
+  "h": 2000,
+  "small": 600,
+  "hu": {
+   "alt": "Kőfal tövéből kibukkanó forrás, fölötte ivást tiltó tábla",
+   "cap": "A forrás. 2025-ben csak nézni volt szabad."
+  },
+  "pl": {
+   "alt": "Źródło wypływające spod kamiennego muru, nad nim zakaz picia",
+   "cap": "Źródło. W 2025 roku wolno było tylko patrzeć."
+  },
+  "en": {
+   "alt": "Spring flowing from under a stone wall, a no-drinking sign above it",
+   "cap": "The spring. In 2025 you could look but not drink."
+  }
+ },
+ "apatsag-erdo": {
+  "w": 1600,
+  "h": 900,
+  "small": 800,
+  "hu": {
+   "alt": "Napfoltos, sűrű zöld erdő egy kis völgyben",
+   "cap": "Az erdő az apátság mellett. A szerzetesek tudták, hova kell építkezni."
+  },
+  "pl": {
+   "alt": "Gęsty zielony las w małej dolinie, plamy słońca",
+   "cap": "Las przy opactwie. Mnisi wiedzieli, gdzie budować."
+  },
+  "en": {
+   "alt": "Dense green forest in a small valley, dappled with sunlight",
+   "cap": "The forest by the abbey. The monks knew where to build."
+  }
+ },
+ "fatyol-vizeses": {
+  "w": 1125,
+  "h": 1500,
+  "small": 600,
+  "hu": {
+   "alt": "Lépcsőzetes vízesés az erdőben, mellette ösvény",
+   "cap": "A Fátyol-vízesés. Ráér."
+  },
+  "pl": {
+   "alt": "Kaskadowy wodospad w lesie, obok ścieżka",
+   "cap": "Wodospad Fátyol. Ma czas."
+  },
+  "en": {
+   "alt": "Stepped waterfall in the forest with a path beside it",
+   "cap": "The Veil Waterfall. In no hurry."
+  }
+ },
+ "szalajka-damok": {
+  "w": 1600,
+  "h": 900,
+  "small": 800,
+  "hu": {
+   "alt": "Két pettyes dámszarvas a napos réten, az egyik fekszik",
+   "cap": "Az egyik dolgozik, a másik felügyel"
+  },
+  "pl": {
+   "alt": "Dwa cętkowane daniele na słonecznej łące, jeden leży",
+   "cap": "Jeden pracuje, drugi nadzoruje"
+  },
+  "en": {
+   "alt": "Two spotted fallow deer on a sunny meadow, one lying down",
+   "cap": "One works, the other supervises"
+  }
+ },
+ "szalajka-pisztrang": {
+  "w": 1600,
+  "h": 958,
+  "small": 800,
+  "hu": {
+   "alt": "Sekély, átlátszó víz tele pisztrángokkal, három kacsával",
+   "cap": "Pisztrángok, felettük három kacsa. Csúcsforgalom."
+  },
+  "pl": {
+   "alt": "Płytka, przejrzysta woda pełna pstrągów i trzy kaczki",
+   "cap": "Pstrągi, a nad nimi trzy kaczki. Godziny szczytu."
+  },
+  "en": {
+   "alt": "Shallow clear water full of trout, with three ducks",
+   "cap": "Trout below, three ducks above. Rush hour."
+  }
+ },
+ "szalajka-to": {
+  "w": 1600,
+  "h": 900,
+  "small": 800,
+  "hu": {
+   "alt": "Nyugodt tó erdős dombok között, a vízben felhők tükröződnek",
+   "cap": "A pisztrángos tó, amikor a halak hagyják tükröződni"
+  },
+  "pl": {
+   "alt": "Spokojne jezioro między zalesionymi wzgórzami, w wodzie odbijają się chmury",
+   "cap": "Jezioro z pstrągami, kiedy ryby pozwalają mu odbijać niebo"
+  },
+  "en": {
+   "alt": "Calm lake between wooded hills, clouds reflected in the water",
+   "cap": "The trout lake, when the fish let it reflect the sky"
+  }
+ },
+ "szalajka-sziklavizeses": {
+  "w": 1600,
+  "h": 900,
+  "small": 800,
+  "hu": {
+   "alt": "Vízesés zúdul egy sötét sziklahasadékból a tóba",
+   "cap": "A hegy megnyitotta a csapot"
+  },
+  "pl": {
+   "alt": "Wodospad tryska z ciemnej szczeliny skalnej do stawu",
+   "cap": "Góra odkręciła kran"
+  },
+  "en": {
+   "alt": "Waterfall pouring from a dark cleft in the rock into a pool",
+   "cap": "The mountain left the tap on"
+  }
+ },
+ "istallosko-barlang": {
+  "w": 1600,
+  "h": 900,
+  "small": 800,
+  "hu": {
+   "alt": "Sötét barlang belülről, a világos bejáratnál emberek sziluettjei",
+   "cap": "Az Istállós-kői-barlang. Jégkorszaki panorámaablak."
+  },
+  "pl": {
+   "alt": "Ciemna jaskinia od środka, w jasnym wejściu sylwetki ludzi",
+   "cap": "Jaskinia Istállós-kő. Okno z widokiem z epoki lodowcowej."
+  },
+  "en": {
+   "alt": "Dark cave from the inside, silhouettes of people at the bright entrance",
+   "cap": "Istállós-kő cave. A picture window from the Ice Age."
+  }
+ },
+ "szilvas-eso": {
+  "w": 1600,
+  "h": 900,
+  "small": 800,
+  "hu": {
+   "alt": "Erdős hegygerincek, mögöttük esőfüggöny",
+   "cap": "2016 májusa: az eső odaát már esik"
+  },
+  "pl": {
+   "alt": "Zalesione grzbiety gór, za nimi kurtyna deszczu",
+   "cap": "Maj 2016: tam już pada"
+  },
+  "en": {
+   "alt": "Wooded ridges with a curtain of rain behind them",
+   "cap": "May 2016: over there it’s already raining"
+  }
+ },
+ "szilvas-kilato": {
+  "w": 1125,
+  "h": 2000,
+  "small": 600,
+  "hu": {
+   "alt": "Fa kilátótorony kék ég alatt, a fűből fotózva",
+   "cap": "A Millenniumi kilátó, hangyaszemmel"
+  },
+  "pl": {
+   "alt": "Drewniana wieża widokowa na tle błękitnego nieba, zdjęcie z trawy",
+   "cap": "Wieża Milenijna okiem mrówki"
+  },
+  "en": {
+   "alt": "Timber lookout tower under a blue sky, photographed from the grass",
+   "cap": "The Millennium lookout, as an ant sees it"
+  }
+ },
+ "karpatok-ore": {
+  "w": 1125,
+  "h": 1879,
+  "small": 600,
+  "hu": {
+   "alt": "Fából faragott katonaszobor faragott tető alatt",
+   "cap": "A Kárpátok őre"
+  },
+  "pl": {
+   "alt": "Drewniana rzeźba żołnierza pod rzeźbionym daszkiem",
+   "cap": "Strażnik Karpat"
+  },
+  "en": {
+   "alt": "Wooden statue of a soldier under a carved canopy",
+   "cap": "The Guardian of the Carpathians"
+  }
+ },
+ "szilvas-panorama": {
+  "big": 2400,
+  "w": 1600,
+  "h": 490,
+  "small": 800,
+  "hu": {
+   "alt": "Széles panoráma a zöld hegyek fölött, jobbra lent a falu",
+   "cap": "Kilátás a Millenniumi kilátóból. Jobbra lent Szilvásvárad."
+  },
+  "pl": {
+   "alt": "Szeroka panorama zielonych gór, na dole po prawej wieś",
+   "cap": "Widok z Wieży Milenijnej. Na dole po prawej Szilvásvárad."
+  },
+  "en": {
+   "alt": "Wide panorama over green hills, the village at the bottom right",
+   "cap": "The view from the Millennium lookout. Szilvásvárad is at the bottom right."
   }
  }
 };
