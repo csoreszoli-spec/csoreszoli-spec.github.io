@@ -697,6 +697,260 @@ const PLACES = [
     "🍕 [Royal Büfé & Bár](https://maps.app.goo.gl/PQSEezxP2athMBjt6), Ábrányi út 2. Check the opening hours before you set off."
    ]
   }
+ },
+ {
+  "id": "onod",
+  "region": "bukkalja",
+  "day": 3,
+  "go": "%C3%93nodi%20v%C3%A1r%2C%20%C3%93nod",
+  "photos": [
+   "onod",
+   "onod-udvar",
+   "onod-tabla",
+   "onod-lepcso",
+   "onod-teto",
+   "onod-falak",
+   "onod-goldyka"
+  ],
+  "hu": {
+   "name": "Ónod",
+   "title": "„Eb ura fakó!”",
+   "story": [
+    "A vár a Sajó partján áll. A török kétszer ostromolta, 1639-ben fel is gyújtotta, később Thököly is, végül a krími tatárok. Ami maradt, abból kastély és templom épült a faluban. *Nálunk már akkor is volt újrahasznosítás.*",
+    "Mára egyetlen bástya maradt meg a Sajó partján, de abba be is lehet menni. *Goldyka a hűvös téglapadlót értékelte a legtöbbre.*",
+    "1707-ben Rákóczi ide hívta össze az országgyűlést. Az árvíz miatt a túlparton tartották, és nem volt unalmas: a vitában egy követet lekaszaboltak, társát pár nap múlva kivégezték. Aztán „Eb ura fakó, József császár nem királyunk!” kiáltással letették a Habsburgokat. *Szabadon fordítva: kutyának parancsolj, ne nekünk!*",
+    "Ugyanebben az évben Rákóczi neve lengyel királyjelöltként is szóba került. *Majdnem közös főnökünk lett.*"
+   ],
+   "more": [
+    "A várat a Czudar család kezdte építeni 1350 körül, a falu templomát vették körül kőfallal. A király engedélyét Czudar Péter nem kérte meg, azt már csak a fiai szerezték be. *A fennmaradási engedély tehát nem mai találmány.*",
+    "A bástyákat egy olasz hadmérnök, Alessandro Vedani tervezte. Eger eleste után, 1596-tól Ónod lett az első vonal: később négyszáz gyalogos és ötszáz lovas is elfért itt. A török után a falusiak bontották tovább, és a Sajó két nagy árvize is besegített.",
+    "Az 1707-es vita a rézpénzről szólt, amely napról napra kevesebbet ért. Turóc vármegye követei a háború végét sürgették. Rakovszky Menyhért a helyszínen meghalt, Okolicsányi Kristófot kivégezték, Turóc zászlaját és pecsétjét pedig eltörölték. Ez június 6-án kezdődött. A bástyában készült képeim is június 6-iak, csak 311 évvel későbbről. *Mi békésen tárgyaltunk, a mopsz is velünk szavazott.*"
+   ],
+   "why": "Mert itt egy egész dinasztiának mondtak fel.",
+   "knowTitle": "Jó tudni",
+   "know": [
+    "🅿️ A vár mellett meg lehet állni.",
+    "🏰 A bástyába be lehet menni.",
+    "🛒 Minden hónap első csütörtökén nagy vásár van a faluban, délelőtt érdemes jönni.",
+    "🥪 A harmadik napra pakoljatok szendvicset! Jó étkezdét egyik helyen sem tudunk ajánlani."
+   ]
+  },
+  "pl": {
+   "name": "Ónod",
+   "title": "„Eb ura fakó!”",
+   "story": [
+    "Zamek stoi nad rzeką Sajó. Turcy oblegali go dwa razy, a w 1639 roku podpalili. Później podpalił go też Thököly, a na końcu Tatarzy krymscy. Z tego, co zostało, zbudowano we wsi pałac i kościół. *Recykling mieliśmy już wtedy.*",
+    "Do dziś nad Sajó przetrwała tylko jedna baszta, ale można wejść do środka. *Goldyka najbardziej doceniła chłodną ceglaną podłogę.*",
+    "W 1707 roku Rakoczy zwołał tu sejm. Z powodu powodzi obradowano na drugim brzegu i nie było nudno: w czasie kłótni jednego posła zarąbano szablami, a drugiego kilka dni później stracono. Potem z okrzykiem „Eb ura fakó, cesarz Józef nie jest naszym królem!” zdetronizowano Habsburgów. *W wolnym tłumaczeniu: rozkazuj psu, a nie nam!*",
+    "W tym samym roku Rakoczego wymieniano też jako kandydata na króla Polski. *Mało brakowało, a mielibyśmy wspólnego szefa.*"
+   ],
+   "more": [
+    "Budowę zamku zaczęła około 1350 roku rodzina Czudar: otoczyła murem wiejski kościół. Péter Czudar nie zapytał króla o zgodę, pozwolenie załatwili dopiero jego synowie. *Legalizacja samowoli budowlanej to więc nie jest nowy wynalazek.*",
+    "Bastiony zaprojektował włoski inżynier Alessandro Vedani. Po upadku Egeru w 1596 roku Ónod znalazł się na pierwszej linii: później mieściło się tu czterystu piechurów i pięciuset jeźdźców. Po Turkach zamek rozbierali dalej mieszkańcy, a pomogły im dwie wielkie powodzie na Sajó.",
+    "Kłótnia z 1707 roku dotyczyła miedzianych pieniędzy, które z dnia na dzień traciły wartość. Posłowie komitatu Turóc domagali się końca wojny. Menyhért Rakovszky zginął na miejscu, Kristófa Okolicsányiego stracono, a chorągiew i pieczęć komitatu zniesiono. Zaczęło się to 6 czerwca. Moje zdjęcia z wnętrza baszty też są z 6 czerwca, tylko 311 lat późniejsze. *My obradowaliśmy spokojnie, mops głosował razem z nami.*"
+   ],
+   "why": "Bo tutaj wręczono wypowiedzenie całej dynastii.",
+   "knowTitle": "Warto wiedzieć",
+   "know": [
+    "🅿️ Można stanąć obok zamku.",
+    "🏰 Do baszty można wejść.",
+    "🛒 W pierwszy czwartek każdego miesiąca we wsi jest duży targ, najlepiej przyjechać przed południem.",
+    "🥪 Na trzeci dzień spakujcie kanapki! W żadnym z tych miejsc nie umiemy polecić dobrej restauracji."
+   ]
+  },
+  "en": {
+   "name": "Ónod",
+   "title": "“Eb ura fakó!”",
+   "story": [
+    "The castle stands on the bank of the Sajó river. The Ottomans besieged it twice and set it on fire in 1639. Later Thököly burned it too, and finally the Crimean Tatars. What was left became a mansion and a church in the village. *We were already recycling back then.*",
+    "Only one bastion is left by the Sajó today, but you can go inside. *What Goldyka appreciated most was the cool brick floor.*",
+    "In 1707 Rákóczi called the diet here. Because of a flood it was held on the far bank, and it was not dull: during the debate one delegate was cut down with sabres, and his companion was executed a few days later. Then, shouting “Eb ura fakó, Emperor Joseph is not our king!”, they dethroned the Habsburgs. *Loosely translated: give orders to your dog, not to us!*",
+    "In the same year Rákóczi’s name also came up as a candidate for King of Poland. *We nearly shared a boss.*"
+   ],
+   "more": [
+    "The Czudar family began the castle around 1350 by putting a stone wall around the village church. Péter Czudar did not ask the king for permission, and it was his sons who finally got it. *So retrospective planning permission is nothing new.*",
+    "The bastions were designed by an Italian engineer, Alessandro Vedani. After Eger fell in 1596, Ónod became the front line: later it could hold four hundred foot soldiers and five hundred horsemen. After the Ottomans, the locals went on dismantling it, with some help from two great floods of the Sajó.",
+    "The quarrel of 1707 was about copper money that was losing value by the day. The delegates of Turóc county were pressing for an end to the war. Menyhért Rakovszky died on the spot, Kristóf Okolicsányi was executed, and the county’s flag and seal were abolished. It began on 6 June. My photos inside the bastion were also taken on 6 June, just 311 years later. *Our debate was peaceful, and the pug voted with us.*"
+   ],
+   "why": "Because this is where an entire dynasty was given notice.",
+   "knowTitle": "Good to know",
+   "know": [
+    "🅿️ You can park next to the castle.",
+    "🏰 You can go inside the bastion.",
+    "🛒 There is a big market in the village on the first Thursday of every month; come in the morning.",
+    "🥪 Pack sandwiches for day three! We don’t know a good place to eat at any of these stops."
+   ]
+  }
+ },
+ {
+  "id": "muhi",
+  "region": "bukkalja",
+  "day": 3,
+  "go": "47.977990,20.912106",
+  "photos": [
+   "muhi",
+   "muhi-domb",
+   "muhi-mely",
+   "muhi-kereszt",
+   "muhi-kopjafa",
+   "muhi-kalman",
+   "muhi-goldyka",
+   "muhi-tetejen",
+   "muhi-rozsa"
+  ],
+  "hu": {
+   "name": "Muhi",
+   "title": "Két nap, két vereség",
+   "story": [
+    "1241. április 9-én a lengyelek Legnicánál vesztettek csatát a tatárok ellen. Két nappal később mi következtünk, itt. A dombon hetven körüli fakereszt áll, összevissza dőlve, mint egy szétvert sereg. *Itt mi sem viccelünk.*",
+    "A magyar tábort összeláncolt szekerekkel vették körül, a sátrak kötelei közt mozdulni sem lehetett. Ami védelemnek készült, csapda lett.",
+    "Keressétek meg Kálmán herceg tábláját! A király öccse volt, és az itt kapott sebeibe halt bele. A felesége Boldog Salomea volt, a krakkói herceg lánya."
+   ],
+   "more": [
+    "Salomea apja Fehér Leszek volt, az öccse pedig Szemérmes Boleszláv, aki később IV. Béla lányát, Szent Kingát vette feleségül. A két család tehát kétszer is összeházasodott. Salomea özvegyen hazament, klarissza apáca lett, és 1673-ban boldoggá avatták.",
+    "A krónikás így írta le a tábort: mindenki mintha hálóba lett volna szorítva. A magyarok azt hitték, ez az erősségük, „pedig ez vált legnagyobb veszedelmükre”. Elesett a kalocsai és az esztergomi érsek is. A királyt viszont nem sikerült elfogni. Merre ment? *A következő megállónál kiderül.*",
+    "A csata pontos helyét ma is kutatják. A Sajó azóta odébb kanyarodott, és a híd, amelyért a harc folyt, a legújabb kutatások szerint valahol Ónod, Tiszalúc és Muhi között állhatott. Az emlékhely 1991-ben épült, mesterséges dombra."
+   ],
+   "why": "Mert ez a vereség közös.",
+   "knowTitle": "Jó tudni",
+   "know": [
+    "🅿️ Ingyenes parkoló az emlékhely mellett: 47.977990, 20.912106.",
+    "🎟️ Egész évben látogatható, belépő nincs.",
+    "🚻 Mosdó van.",
+    "🐶 Goldyka pórázon járta végig. Félúton lefeküdt, őt is megviselte a történelem."
+   ]
+  },
+  "pl": {
+   "name": "Muhi",
+   "title": "Dwa dni, dwie klęski",
+   "story": [
+    "9 kwietnia 1241 roku Polacy przegrali z Tatarami pod Legnicą. Dwa dni później przyszła kolej na nas, właśnie tutaj. Na kopcu stoi około siedemdziesięciu drewnianych krzyży, pochylonych na wszystkie strony jak rozbite wojsko. *Tutaj nawet my nie żartujemy.*",
+    "Węgierski obóz otoczono wozami spiętymi łańcuchem, a między linami namiotów nie dało się ruszyć. To, co miało chronić, stało się pułapką.",
+    "Odszukajcie tablicę księcia Kolomana! Był młodszym bratem króla i zmarł od ran, które tu odniósł. Jego żoną była błogosławiona Salomea, córka księcia krakowskiego."
+   ],
+   "more": [
+    "Ojcem Salomei był Leszek Biały, a jej młodszym bratem Bolesław Wstydliwy, który później ożenił się ze świętą Kingą, córką Beli IV. Te dwie rodziny połączyły się więc małżeństwem dwa razy. Owdowiała Salomea wróciła do domu, została klaryską, a w 1673 roku ogłoszono ją błogosławioną.",
+    "Kronikarz opisał obóz tak: wszyscy byli jakby złapani w sieć. Węgrzy myśleli, że to ich siła, a stało się to ich największą zgubą. Zginęli też arcybiskupi Kalocsy i Ostrzyhomia. Króla jednak nie udało się schwytać. Dokąd uciekł? *Okaże się na następnym przystanku.*",
+    "Dokładnego miejsca bitwy szuka się do dziś. Sajó płynie już innym korytem, a most, o który walczono, według najnowszych badań stał gdzieś między Ónodem, Tiszalúc i Muhi. Miejsce pamięci powstało w 1991 roku na sztucznym kopcu."
+   ],
+   "why": "Bo ta klęska jest wspólna.",
+   "knowTitle": "Warto wiedzieć",
+   "know": [
+    "🅿️ Bezpłatny parking obok miejsca pamięci: 47.977990, 20.912106.",
+    "🎟️ Otwarte przez cały rok, wstęp wolny.",
+    "🚻 Jest toaleta.",
+    "🐶 Goldyka przeszła całość na smyczy. W połowie drogi się położyła, historia zmęczyła i ją."
+   ]
+  },
+  "en": {
+   "name": "Muhi",
+   "title": "Two days, two defeats",
+   "story": [
+    "On 9 April 1241 the Poles lost to the Mongols at Legnica. Two days later it was our turn, right here. Around seventy wooden crosses stand on the mound, leaning in every direction like a scattered army. *Even we don’t joke here.*",
+    "The Hungarian camp was ringed with wagons chained together, and between the tent ropes nobody could move. What was meant as protection became a trap.",
+    "Look for Prince Coloman’s plaque! He was the king’s younger brother, and he died of the wounds he received here. His wife was Blessed Salomea, daughter of the Duke of Kraków."
+   ],
+   "more": [
+    "Salomea’s father was Leszek the White, and her younger brother was Bolesław the Chaste, who later married Saint Kinga, the daughter of Béla IV. So the two families were joined by marriage twice. As a widow Salomea went home and became a Poor Clare, and she was beatified in 1673.",
+    "The chronicler described the camp like this: everyone was caught as if in a net. The Hungarians thought it was their strength, but it became their greatest danger. The archbishops of Kalocsa and Esztergom also fell. The king, however, got away. Where did he go? *You’ll find out at the next stop.*",
+    "The exact site of the battle is still being researched. The Sajó has shifted its bends since then, and according to the latest research the bridge they fought over stood somewhere between Ónod, Tiszalúc and Muhi. The memorial was built in 1991 on an artificial mound."
+   ],
+   "why": "Because this defeat is one we share.",
+   "knowTitle": "Good to know",
+   "know": [
+    "🅿️ Free car park next to the memorial: 47.977990, 20.912106.",
+    "🎟️ Open all year, no entrance fee.",
+    "🚻 There is a toilet.",
+    "🐶 Goldyka did the whole walk on a lead. Halfway round she lay down; history wore her out too."
+   ]
+  }
+ },
+ {
+  "id": "kisgyor",
+  "region": "bukkalja",
+  "day": 3,
+  "go": "48.013046,20.675787",
+  "photos": [
+   "kisgyor",
+   "kisgyor-betlehem",
+   "kisgyor-kiralyok",
+   "kisgyor-istvan",
+   "kisgyor-andras",
+   "kisgyor-lepcso",
+   "kisgyor-56",
+   "kisgyor-harang",
+   "kisgyor-oszlop"
+  ],
+  "wide": "kisgyor-panorama",
+  "hu": {
+   "name": "Kisgyőr",
+   "title": "Ahol a király leült",
+   "story": [
+    "A legenda szerint IV. Béla Muhitól menekülve itt pihent meg, és ide tetette a székét. A dűlő neve ma is Király széke.",
+    "A falu tele van faszobrokkal. A kilátóhoz vezető úton királyok állnak: a tekercses II. András, Béla apja, Szent Kinga nagyapja. *Béla is itt van valahol, de nekem nem sikerült lefotóznom. Aki megtalálja, szóljon!*",
+    "A központban augusztusban is áll a betlehem. A három király mögött bicikli. *Régen tevével jöttek.*",
+    "A Szent Korona-kilátó 16 méter magas, ingyenes, és közvetlenül alatta lehet parkolni."
+   ],
+   "more": [
+    "A faluban több mint száz faszobor áll, a legtöbbet Kékedi László faragta, aki 2010 óta a polgármester is. *Nálunk a legtöbb polgármester csak az ígéreteket faragja.*",
+    "A kilátót 2021. augusztus 28-án avatták fel. A nálam lévő videó 2022. augusztus 28-án készült, vagyis véletlenül pont az első születésnapjára értünk oda. *Tortát nem vittünk.*",
+    "II. András kezében az Aranybulla van, amelyet 1222-ben adott ki, és a nemesek jogait foglalta írásba. A falu neve a környék gyűrű alakú földváraiból jön, a „kis” pedig valószínűleg azért került elé, hogy ne keverjék össze Diósgyőrrel. Az 1956-os emlékhelynél is álljatok meg egy percre. *Azt a lengyeleknek nem kell magyarázni.*"
+   ],
+   "why": "Mert egy menekülő király is megállt itt.",
+   "knowTitle": "Jó tudni",
+   "know": [
+    "🅿️ Parkoló közvetlenül a kilátó alatt: 48.013046, 20.675787.",
+    "👑 A kilátó ingyenes.",
+    "🚲 Biciklivel is fel lehet jutni.",
+    "🎄 A betlehem lent, a falu közepén van, nyáron is."
+   ]
+  },
+  "pl": {
+   "name": "Kisgyőr",
+   "title": "Gdzie usiadł król",
+   "story": [
+    "Według legendy Bela IV, uciekając spod Muhi, odpoczął właśnie tutaj i kazał postawić sobie krzesło. To miejsce do dziś nazywa się Király széke, czyli Krzesło Króla.",
+    "Wieś jest pełna drewnianych rzeźb. Przy drodze do wieży stoją królowie: ten ze zwojem to Andrzej II, ojciec Beli i dziadek świętej Kingi. *Bela też gdzieś tu jest, ale nie udało mi się go sfotografować. Kto go znajdzie, niech da znać!*",
+    "W centrum szopka stoi nawet w sierpniu. Za trzema królami rower. *Dawniej przyjeżdżali na wielbłądach.*",
+    "Wieża Świętej Korony ma 16 metrów, wstęp jest bezpłatny, a zaparkować można tuż pod nią."
+   ],
+   "more": [
+    "We wsi stoi ponad sto drewnianych rzeźb. Większość wyrzeźbił László Kékedi, który od 2010 roku jest też wójtem. *U nas większość wójtów umie tylko strugać obietnice.*",
+    "Wieżę otwarto 28 sierpnia 2021 roku. Moje nagranie jest z 28 sierpnia 2022, czyli przypadkiem trafiliśmy dokładnie na jej pierwsze urodziny. *Tortu nie przywieźliśmy.*",
+    "Andrzej II trzyma Złotą Bullę, którą wydał w 1222 roku i w której spisał prawa szlachty. Nazwa wsi pochodzi od okolicznych grodzisk w kształcie pierścienia, a „kis”, czyli „mały”, dodano prawdopodobnie po to, żeby nie mylić jej z Diósgyőrem. Zatrzymajcie się też na chwilę w miejscu pamięci 1956 roku. *Polakom nie trzeba tego tłumaczyć.*"
+   ],
+   "why": "Bo zatrzymał się tu nawet uciekający król.",
+   "knowTitle": "Warto wiedzieć",
+   "know": [
+    "🅿️ Parking tuż pod wieżą: 48.013046, 20.675787.",
+    "👑 Wstęp na wieżę jest bezpłatny.",
+    "🚲 Można tu też dojechać rowerem.",
+    "🎄 Szopka stoi na dole, w środku wsi, także latem."
+   ]
+  },
+  "en": {
+   "name": "Kisgyőr",
+   "title": "Where the king sat down",
+   "story": [
+    "Legend says that Béla IV, fleeing from Muhi, stopped to rest here and had his chair set down. The place is still called Király széke, the King’s Chair.",
+    "The village is full of wooden statues. Kings line the road to the tower: the one with the scroll is Andrew II, Béla’s father and Saint Kinga’s grandfather. *Béla is here somewhere too, but I never managed to photograph him. If you find him, let me know!*",
+    "In the centre, the nativity scene stands even in August. Behind the Three Kings: a bicycle. *They used to come by camel.*",
+    "The Holy Crown lookout tower is 16 metres tall and free, and you can park right below it."
+   ],
+   "more": [
+    "There are more than a hundred wooden sculptures in the village, most of them carved by László Kékedi, who has also been the mayor since 2010. *Most of our mayors only carve out promises.*",
+    "The tower was opened on 28 August 2021. My video is dated 28 August 2022, so by pure chance we arrived exactly on its first birthday. *We didn’t bring a cake.*",
+    "Andrew II is holding the Golden Bull, which he issued in 1222 to set down the rights of the nobles. The village takes its name from the ring-shaped earthworks nearby, and “kis”, meaning “little”, was probably added so nobody would mix it up with Diósgyőr. Stop for a minute at the 1956 memorial too. *Poles won’t need it explained.*"
+   ],
+   "why": "Because even a king on the run stopped here.",
+   "knowTitle": "Good to know",
+   "know": [
+    "🅿️ Car park right below the tower: 48.013046, 20.675787.",
+    "👑 The tower is free.",
+    "🚲 You can get up there by bike too.",
+    "🎄 The nativity scene is down in the middle of the village, in summer too."
+   ]
+  }
  }
 ];
 // A képek mérete, leírása (alt) és képaláírása (cap) nyelvenként. big: van élesebb, …-nagy.webp változat is, ez csak nagyításkor töltődik le.
@@ -1213,6 +1467,449 @@ const PHOTOS = {
   "en": {
    "alt": "Wide view from the hilltop: a village of red roofs with a church, a Hungarian flag and the white statue in front",
    "cap": "Tibolddaróc from the lookout"
+  }
+ },
+ "onod": {
+  "w": 1600,
+  "h": 900,
+  "small": 800,
+  "hu": {
+   "alt": "Piros cseréptetős, vaskos kőbástya lőrésekkel, a zöld várárok szélén",
+   "cap": "Az egyetlen megmaradt bástya"
+  },
+  "pl": {
+   "alt": "Masywna kamienna baszta z czerwonym dachem i strzelnicami, nad zieloną fosą",
+   "cap": "Jedyna ocalała baszta"
+  },
+  "en": {
+   "alt": "A stout stone bastion with a red tiled roof and gun ports above a green moat",
+   "cap": "The only bastion left standing"
+  }
+ },
+ "onod-udvar": {
+  "w": 1600,
+  "h": 900,
+  "small": 800,
+  "hu": {
+   "alt": "Kavicsos udvar alacsony kőfalak között, a végében boltíves ajtó a bástyán",
+   "cap": "Erre tessék, nyitva van"
+  },
+  "pl": {
+   "alt": "Żwirowy dziedziniec między niskimi murami, na końcu łukowe drzwi baszty",
+   "cap": "Proszę wejść, otwarte"
+  },
+  "en": {
+   "alt": "Gravel yard between low stone walls leading to the arched door of the bastion",
+   "cap": "This way, it’s open"
+  }
+ },
+ "onod-tabla": {
+  "w": 1600,
+  "h": 900,
+  "small": 800,
+  "hu": {
+   "alt": "Fekete emléktábla arany betűkkel a kőfalon, rajta az 1707-es országgyűlés és az „Eb ura fakó” kiáltás",
+   "cap": "A felmondólevél"
+  },
+  "pl": {
+   "alt": "Czarna tablica ze złotymi literami o sejmie z 1707 roku i okrzyku „Eb ura fakó”",
+   "cap": "Wypowiedzenie na piśmie"
+  },
+  "en": {
+   "alt": "Black plaque with gold lettering about the 1707 diet and the cry “Eb ura fakó”",
+   "cap": "The letter of dismissal"
+  }
+ },
+ "onod-lepcso": {
+  "w": 1200,
+  "h": 2133,
+  "small": 600,
+  "hu": {
+   "alt": "Csigalépcső egy boltíves, fehérre meszelt teremben, téglapadlóval",
+   "cap": "Fel a padlásra"
+  },
+  "pl": {
+   "alt": "Kręcone schody w sklepionej, bielonej sali z ceglaną podłogą",
+   "cap": "Na górę, pod dach"
+  },
+  "en": {
+   "alt": "Spiral staircase in a vaulted whitewashed room with a brick floor",
+   "cap": "Up to the roof space"
+  }
+ },
+ "onod-teto": {
+  "w": 1200,
+  "h": 2133,
+  "small": 600,
+  "hu": {
+   "alt": "A bástya tetőszerkezete belülről: középen egy oszlop, amelyből legyezőként ágaznak szét a gerendák",
+   "cap": "Fejjel lefelé fordított esernyő"
+  },
+  "pl": {
+   "alt": "Więźba dachowa od środka: z jednego słupa rozchodzą się belki jak wachlarz",
+   "cap": "Parasol dla baszty"
+  },
+  "en": {
+   "alt": "The roof from inside: beams fanning out from a single central post",
+   "cap": "An umbrella for a bastion"
+  }
+ },
+ "onod-falak": {
+  "w": 1600,
+  "h": 900,
+  "small": 800,
+  "hu": {
+   "alt": "Magas kőfal a fák között, a tetején fű és romos téglafal",
+   "cap": "A többi bástyából ennyi maradt"
+  },
+  "pl": {
+   "alt": "Wysoki kamienny mur wśród drzew, na nim trawa i ruiny z cegły",
+   "cap": "Tyle zostało z reszty"
+  },
+  "en": {
+   "alt": "A tall stone wall among trees, with grass and brick ruins on top",
+   "cap": "What is left of the rest"
+  }
+ },
+ "onod-goldyka": {
+  "w": 1600,
+  "h": 900,
+  "small": 800,
+  "hu": {
+   "alt": "Mopsz hason elterülve a vörös téglapadlón",
+   "cap": "Goldyka elfoglalta a várat. A török is így csinálta, csak hangosabban."
+  },
+  "pl": {
+   "alt": "Mops rozpłaszczony na czerwonej ceglanej podłodze",
+   "cap": "Goldyka zdobyła zamek. Turcy robili to głośniej."
+  },
+  "en": {
+   "alt": "A pug lying flat on a red brick floor",
+   "cap": "Goldyka has taken the castle. The Ottomans were louder about it."
+  }
+ },
+ "muhi": {
+  "w": 1600,
+  "h": 900,
+  "small": 800,
+  "hu": {
+   "alt": "Hosszú fapalló vezet egy dombhoz, amelyen tucatnyi megdőlt fakereszt áll, középen magas kettős kereszttel",
+   "cap": "A muhi emlékhely"
+  },
+  "pl": {
+   "alt": "Długi drewniany pomost prowadzi do kopca z dziesiątkami pochylonych krzyży i wysokim podwójnym krzyżem pośrodku",
+   "cap": "Miejsce pamięci w Muhi"
+  },
+  "en": {
+   "alt": "A long wooden walkway leads to a mound covered in leaning wooden crosses, with a tall double cross in the middle",
+   "cap": "The memorial at Muhi"
+  }
+ },
+ "muhi-domb": {
+  "w": 1600,
+  "h": 900,
+  "small": 800,
+  "hu": {
+   "alt": "Megdőlt fakeresztek a domb gerincén, a kék ég előtt",
+   "cap": "Mint egy szétvert sereg"
+  },
+  "pl": {
+   "alt": "Pochylone drewniane krzyże na grzbiecie kopca, na tle nieba",
+   "cap": "Jak rozbite wojsko"
+  },
+  "en": {
+   "alt": "Leaning wooden crosses along the top of the mound against the sky",
+   "cap": "Like a scattered army"
+  }
+ },
+ "muhi-mely": {
+  "w": 1600,
+  "h": 900,
+  "small": 800,
+  "hu": {
+   "alt": "Kilátás felfelé egy mély, kővel bélelt gödörből, középen oszlop a kettős kereszttel, körben az ég",
+   "cap": "A domb belseje. Innen csak az eget látni."
+  },
+  "pl": {
+   "alt": "Widok w górę z głębokiego, wyłożonego kamieniem dołu: kolumna z podwójnym krzyżem i niebo",
+   "cap": "Wnętrze kopca. Stąd widać tylko niebo."
+  },
+  "en": {
+   "alt": "Looking up from a deep stone-lined pit to a column with the double cross and the sky",
+   "cap": "Inside the mound. All you see is sky."
+  }
+ },
+ "muhi-kereszt": {
+  "w": 1125,
+  "h": 2000,
+  "small": 600,
+  "hu": {
+   "alt": "Fából faragott feszület, mögötte a domb a keresztekkel és a fapalló",
+   "cap": "Faragott feszület a domb lábánál"
+  },
+  "pl": {
+   "alt": "Rzeźbiony drewniany krucyfiks, za nim kopiec z krzyżami i pomost",
+   "cap": "Rzeźbiony krucyfiks u stóp kopca"
+  },
+  "en": {
+   "alt": "Carved wooden crucifix with the mound of crosses and the walkway behind",
+   "cap": "A carved crucifix at the foot of the mound"
+  }
+ },
+ "muhi-kopjafa": {
+  "w": 1125,
+  "h": 2000,
+  "small": 600,
+  "hu": {
+   "alt": "Faragott faoszlop, rajta piros-fehér-zöld szalagok és koszorúk",
+   "cap": "A szalagokat ma is hozzák"
+  },
+  "pl": {
+   "alt": "Rzeźbiony drewniany słup z wieńcami i czerwono-biało-zielonymi wstążkami",
+   "cap": "Wstążki przynosi się do dziś"
+  },
+  "en": {
+   "alt": "Carved wooden post with wreaths and red, white and green ribbons",
+   "cap": "People still bring ribbons"
+  }
+ },
+ "muhi-kalman": {
+  "w": 1600,
+  "h": 900,
+  "small": 800,
+  "hu": {
+   "alt": "Fémkeretes emléktábla: a gödöllői premontreiek állították Kálmán hercegnek 2000-ben",
+   "cap": "Kálmán herceg táblája"
+  },
+  "pl": {
+   "alt": "Tablica pamiątkowa księcia Kolomana, ufundowana w 2000 roku przez premonstratensów z Gödöllő",
+   "cap": "Tablica księcia Kolomana"
+  },
+  "en": {
+   "alt": "Plaque to Prince Coloman, placed in 2000 by the Premonstratensians of Gödöllő",
+   "cap": "Prince Coloman’s plaque"
+  }
+ },
+ "muhi-goldyka": {
+  "w": 1600,
+  "h": 900,
+  "small": 800,
+  "hu": {
+   "alt": "Mopsz fekszik a fapallón, mohos kövek mellett",
+   "cap": "Goldyka félúton pihenőt kért"
+  },
+  "pl": {
+   "alt": "Mops leży na drewnianym pomoście obok omszałych kamieni",
+   "cap": "Goldyka w połowie drogi poprosiła o przerwę"
+  },
+  "en": {
+   "alt": "A pug lying on the wooden walkway beside mossy stones",
+   "cap": "Goldyka asked for a break halfway"
+  }
+ },
+ "muhi-tetejen": {
+  "w": 1600,
+  "h": 918,
+  "small": 800,
+  "hu": {
+   "alt": "A domb tetején korlát és kőfal veszi körül a mélyedést, fölötte a kettős kereszt a haranggal",
+   "cap": "Fent, a harang alatt"
+  },
+  "pl": {
+   "alt": "Na szczycie kopca zagłębienie otoczone kamiennym murem i barierką, nad nim podwójny krzyż z dzwonem",
+   "cap": "Na górze, pod dzwonem"
+  },
+  "en": {
+   "alt": "The top of the mound: a railing and stone wall around the pit, the double cross with its bell above",
+   "cap": "At the top, beneath the bell"
+  }
+ },
+ "muhi-rozsa": {
+  "w": 1125,
+  "h": 2000,
+  "small": 600,
+  "hu": {
+   "alt": "Piros rózsabimbó közelről, mögötte elmosódva a keresztes domb",
+   "cap": "A keresztek előtt rózsák nyílnak"
+  },
+  "pl": {
+   "alt": "Pąk czerwonej róży z bliska, w tle rozmyty kopiec z krzyżami",
+   "cap": "Przed krzyżami kwitną róże"
+  },
+  "en": {
+   "alt": "Close-up of a red rosebud with the mound of crosses blurred behind",
+   "cap": "Roses bloom in front of the crosses"
+  }
+ },
+ "kisgyor": {
+  "w": 1125,
+  "h": 2000,
+  "small": 600,
+  "hu": {
+   "alt": "Korona alakú, háromszintes fakilátó faragott oszlopokkal, a bejárat mellett biciklik",
+   "cap": "A Szent Korona-kilátó. Tényleg korona van a tetején."
+  },
+  "pl": {
+   "alt": "Trzypoziomowa drewniana wieża widokowa zwieńczona koroną, przy wejściu rowery",
+   "cap": "Wieża Świętej Korony. Naprawdę ma koronę."
+  },
+  "en": {
+   "alt": "Three-level wooden lookout tower topped with a crown, bicycles by the door",
+   "cap": "The Holy Crown tower. It really does wear a crown."
+  }
+ },
+ "kisgyor-betlehem": {
+  "w": 1600,
+  "h": 900,
+  "small": 800,
+  "hu": {
+   "alt": "Életnagyságú fa betlehem szabad téren, fészerrel, faragott alakokkal és kis tornyokkal, nyári zöldben",
+   "cap": "Karácsony, augusztusban"
+  },
+  "pl": {
+   "alt": "Drewniana szopka naturalnej wielkości pod gołym niebem, wśród letniej zieleni",
+   "cap": "Boże Narodzenie w sierpniu"
+  },
+  "en": {
+   "alt": "Life-size wooden nativity scene outdoors, surrounded by summer greenery",
+   "cap": "Christmas in August"
+  }
+ },
+ "kisgyor-kiralyok": {
+  "w": 1600,
+  "h": 900,
+  "small": 800,
+  "hu": {
+   "alt": "A három király fából faragva, az egyik mögött bicikli támaszkodik",
+   "cap": "Napkeletről, két keréken"
+  },
+  "pl": {
+   "alt": "Trzej królowie wyrzeźbieni w drewnie, za jednym stoi oparty rower",
+   "cap": "Ze Wschodu, na dwóch kółkach"
+  },
+  "en": {
+   "alt": "The Three Kings carved in wood, a bicycle leaning behind one of them",
+   "cap": "From the East, on two wheels"
+  }
+ },
+ "kisgyor-istvan": {
+  "w": 1125,
+  "h": 2000,
+  "small": 600,
+  "hu": {
+   "alt": "Szakállas király faragott faszobra palástban, kezében kettős keresztes bottal",
+   "cap": "Szent István, az első"
+  },
+  "pl": {
+   "alt": "Drewniana rzeźba brodatego króla w płaszczu, z laską zakończoną podwójnym krzyżem",
+   "cap": "Święty Stefan, pierwszy król"
+  },
+  "en": {
+   "alt": "Wooden statue of a bearded king in a cloak holding a staff with a double cross",
+   "cap": "Saint Stephen, the first king"
+  }
+ },
+ "kisgyor-andras": {
+  "w": 1125,
+  "h": 2000,
+  "small": 600,
+  "hu": {
+   "alt": "Koronás király faragott faszobra, kezében tekerccsel",
+   "cap": "II. András, Szent Kinga nagyapja"
+  },
+  "pl": {
+   "alt": "Drewniana rzeźba króla w koronie, ze zwojem w dłoni",
+   "cap": "Andrzej II, dziadek świętej Kingi"
+  },
+  "en": {
+   "alt": "Wooden statue of a crowned king holding a scroll",
+   "cap": "Andrew II, grandfather of Saint Kinga"
+  }
+ },
+ "kisgyor-lepcso": {
+  "w": 1600,
+  "h": 900,
+  "small": 800,
+  "hu": {
+   "alt": "A kilátó fa csigalépcsője alulról nézve",
+   "cap": "Felfelé csak egy irány van"
+  },
+  "pl": {
+   "alt": "Drewniane kręcone schody wieży widziane od dołu",
+   "cap": "W górę prowadzi tylko jedna droga"
+  },
+  "en": {
+   "alt": "The tower’s wooden spiral staircase seen from below",
+   "cap": "Only one way up"
+  }
+ },
+ "kisgyor-harang": {
+  "w": 1125,
+  "h": 2000,
+  "small": 600,
+  "hu": {
+   "alt": "Faragott fa harangláb zsindelyes csúccsal, muskátlikkal",
+   "cap": "A harangláb a falu közepén"
+  },
+  "pl": {
+   "alt": "Rzeźbiona drewniana dzwonnica z gontowym hełmem i pelargoniami",
+   "cap": "Dzwonnica w środku wsi"
+  },
+  "en": {
+   "alt": "Carved wooden belfry with a shingled spire and flowers",
+   "cap": "The belfry in the middle of the village"
+  }
+ },
+ "kisgyor-56": {
+  "w": 1600,
+  "h": 1011,
+  "small": 800,
+  "hu": {
+   "alt": "Két faragott faszobor a fák alatt, az 1956-os emlékhelyen",
+   "cap": "Az 1956-os emlékhely"
+  },
+  "pl": {
+   "alt": "Dwie drewniane rzeźby pod drzewami w miejscu pamięci 1956 roku",
+   "cap": "Miejsce pamięci 1956 roku"
+  },
+  "en": {
+   "alt": "Two carved wooden sculptures under the trees at the 1956 memorial",
+   "cap": "The 1956 memorial"
+  }
+ },
+ "kisgyor-oszlop": {
+  "w": 1125,
+  "h": 2000,
+  "small": 600,
+  "hu": {
+   "alt": "Hosszú hajú férfi alakja a harangláb oszlopába faragva, korsóval",
+   "cap": "Itt az oszlopnak is arca van"
+  },
+  "pl": {
+   "alt": "Postać długowłosego mężczyzny z dzbanem wyrzeźbiona w słupie dzwonnicy",
+   "cap": "Tu nawet słup ma twarz"
+  },
+  "en": {
+   "alt": "A long-haired man with a jug carved into a post of the belfry",
+   "cap": "Even the posts have faces here"
+  }
+ },
+ "kisgyor-panorama": {
+  "w": 1600,
+  "h": 702,
+  "small": 800,
+  "big": 2000,
+  "hu": {
+   "alt": "Széles kilátás a toronyból: erdős hegyoldal, a távolban a síkság, lent a kavicsos parkoló",
+   "cap": "A kilátás. Balra lent a parkoló, ennél közelebb nem lehet."
+  },
+  "pl": {
+   "alt": "Szeroki widok z wieży: zalesione zbocze, w oddali równina, na dole żwirowy parking",
+   "cap": "Widok z wieży. Na dole parking, bliżej się nie da."
+  },
+  "en": {
+   "alt": "Wide view from the tower: wooded slope, the plain in the distance, the gravel car park below",
+   "cap": "The view. That’s the car park below, it doesn’t get any closer."
   }
  }
 };
