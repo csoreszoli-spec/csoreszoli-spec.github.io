@@ -106,7 +106,7 @@ const PLACES = [
     "Itt lakom. Ezért van a városról három képem, a kutyákról meg nyolcezer. A turista a várost fotózza, a helyi a kutyáját.",
     "A monda szerint az ördög elrabolta egy matyó lány vőlegényét, és csak akkor akarta visszaadni, ha a lány kötényben elviszi neki a nyár legszebb virágait. Csakhogy tél volt. A lány erre ráhímezte a rózsákat a kötényére. Az ördög meg volt elégedve, a vőlegény hazakerült, a világ pedig kapott egy hímzést, amely 2012 óta az UNESCO listáján van.",
     "A Hadas városrészben régi házakat és kézműves műhelyeket találtok, köztük Kis Jankó Bori emlékházát. Az ő rózsáit akkor is láttátok már, ha a nevét most halljátok először.",
-    "A Kavicsos-tó partján áll a Jézus Szíve templom. Az alapkövét 1922-ben tették le, felszentelni 1995-ben szentelték fel. *73 év. Aki csinált már felújítást, megérti.*",
+    "A Kavicsos-tó partján áll a Jézus Szíve templom. Az alapkövét 1922-ben tették le, a templomot 1995-ben szentelték fel. *73 év. Aki csinált már felújítást, megérti.*",
     "És végül a Zsóry. A hévíz 1939-ben tört fel Zsóry Lajos birtokán, azóta lehet benne ázni. Mezőkövesd lengyel testvérvárosa pedig, nem viccelek, Żory. *Nektek Żorytok van, nekünk Zsórynk. A miénk melegebb.*"
    ],
    "more": [
