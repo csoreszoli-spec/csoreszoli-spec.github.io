@@ -2,35 +2,59 @@
 const T={
 hu:{skip:"Ugrás a helyekhez",back:"← Projektek",title:"Itt fordulj le!",
   lead:"Az autópályáról Magyarország egyenes, lapos és tele van kamionokkal. Aztán az ember lefordul, és tíz perc múlva egy barlanglakás előtt áll, ahol sci-fit forgattak. Errefelé lakom, és ezeket a helyeket mutatnám meg nektek, ha beülnétek mellém. Nem a legismertebbek. Pont ezért érdemes megállni.",
-  tourTitle:"Bükkalja három nap alatt",toMap:"← Térkép",listTitle:"Hova forduljunk?",soon:"A többi részre még nem fordultunk le. De közeledünk.",blank:"Ide még nem\nfordultunk le.",atlasNote:"Koppints egy táblára. A foltok nagyjából mutatják a területet. Térképadat: Natural Earth.",krakow:"Erre van Krakkó",
-  stops:(n,m)=>m?`Eddig ${n} megálló, és bővül`:`${n} megálló`,open1:"Megnézem",soFar:"Eddig tizenegy megállónál fordultunk le. A Bükkalja ennél jóval nagyobb, úgyhogy ez a lista még bővül.",cities:["Budapest","Győr","Pécs","Szeged","Debrecen","Miskolc","Balaton"],
-  tourText:"Kényelmes kör: az első este Bogácson alszunk, a második végén visszaérünk Mezőkövesdre. A harmadik nap kiruccanás a Bükkalja szélére, egy menekülő király nyomában.",
-  day3:"A király nyomában",food:"🥪 Erre a napra pakoljatok szendvicset! Jó étkezdét egyik helyen sem tudunk ajánlani. *A király is éhesen menekült.*",
-  day:n=>`${n}. nap`,open:n=>`A ${n}. nap útvonala a Google Térképen`,mapNote:"Vázlat: a sorrendet mutatja, nem a pontos utakat.",
+  toMap:"← Térkép",listTitle:"Hova forduljunk?",soon:"A többi részre még nem fordultunk le. De közeledünk.",blank:"Ide még nem\nfordultunk le.",atlasNote:"Koppints egy táblára. A foltok nagyjából mutatják a területet. Térképadat: Natural Earth.",krakow:"Erre van Krakkó",
+  stops:(n,m)=>m?`Eddig ${n} megálló, és bővül`:`${n} megálló`,open1:"Megnézem",cities:["Budapest","Győr","Pécs","Szeged","Debrecen","Miskolc","Balaton"],
+  day:n=>`${n}. nap`,open:n=>n?`${n===1?"Az":"A"} ${n}. nap útvonala a Google Térképen`:"Az útvonal a Google Térképen",mapNote:"Vázlat: a sorrendet mutatja, nem a pontos utakat.",
   big:"megnyitás nagyban",shut:"Bezárás",prev:"Előző kép",next:"Következő kép",tell:"Mesélek még",why:"Miért fordulj le itt?",go:"Útvonal ide",m3:"M3 autópálya",onMap:"Derenk a Bratanki-térképen",newtab:"új lapon nyílik",
   staff:"Helyi szerkesztőség: Goldyka (terepszemle, fűminőség), Archie (terepszemle, Goldyka ellenőrzése) és Buksi (gasztronómiai rovat, asztal alatti kóstolás).",bye:"Ha valamelyik helyre eljuttok, küldjetek egy képet. Cserébe megmutatom, hova forduljatok le legközelebb.",broken:"A helyek most nem töltenek be. Valószínűleg elírás van a places.js fájlban."},
 pl:{skip:"Przejdź do miejsc",back:"← Projekty",title:"Skręć tutaj!",
   lead:"Z autostrady Węgry są proste, płaskie i pełne ciężarówek. A potem człowiek skręca i po dziesięciu minutach stoi przed domem wykutym w skale, w którym kręcono science fiction. Mieszkam w tych stronach i właśnie te miejsca pokazałbym wam, gdybyście wsiedli do mojego auta. Nie są najsłynniejsze. Właśnie dlatego warto się zatrzymać.",
-  tourTitle:"Bükkalja w trzy dni",toMap:"← Mapa",listTitle:"Gdzie skręcamy?",soon:"W inne strony jeszcze nie skręciliśmy. Ale się zbliżamy.",blank:"Tu jeszcze nie\nskręciliśmy.",atlasNote:"Dotknij tablicy. Plamy pokazują obszar w przybliżeniu. Dane mapy: Natural Earth.",krakow:"Tędy do Krakowa",
-  stops:(n,m)=>m?`Na razie ${n} przystanków, będzie więcej`:n===1?"1 przystanek":`Przystanki: ${n}`,open1:"Zobacz",soFar:"Na razie skręciliśmy w jedenastu miejscach. Bükkalja jest dużo większa, więc ta lista będzie rosła.",cities:["Budapeszt","Győr","Pecz","Segedyn","Debreczyn","Miszkolc","Balaton"],
-  tourText:"Spokojna pętla: pierwszą noc spędzamy w Bogácsu, a pod koniec drugiego dnia wracamy do Mezőkövesd. Trzeci dzień to wypad na skraj Bükkalji, śladami uciekającego króla.",
-  day3:"Śladami króla",food:"🥪 Na ten dzień spakujcie kanapki! W żadnym z tych miejsc nie umiemy polecić dobrej restauracji. *Król też uciekał głodny.*",
-  day:n=>`Dzień ${n}`,open:n=>`Trasa na dzień ${n} w Mapach Google`,mapNote:"Szkic: pokazuje kolejność, a nie dokładne drogi.",
+  toMap:"← Mapa",listTitle:"Gdzie skręcamy?",soon:"W inne strony jeszcze nie skręciliśmy. Ale się zbliżamy.",blank:"Tu jeszcze nie\nskręciliśmy.",atlasNote:"Dotknij tablicy. Plamy pokazują obszar w przybliżeniu. Dane mapy: Natural Earth.",krakow:"Tędy do Krakowa",
+  stops:(n,m)=>m?`Na razie ${n} przystanków, będzie więcej`:n===1?"1 przystanek":`Przystanki: ${n}`,open1:"Zobacz",cities:["Budapeszt","Győr","Pecz","Segedyn","Debreczyn","Miszkolc","Balaton"],
+  day:n=>`Dzień ${n}`,open:n=>n?`Trasa na dzień ${n} w Mapach Google`:"Trasa w Mapach Google",mapNote:"Szkic: pokazuje kolejność, a nie dokładne drogi.",
   big:"powiększ",shut:"Zamknij",prev:"Poprzednie zdjęcie",next:"Następne zdjęcie",tell:"Opowiem wam więcej",why:"Dlaczego warto tu skręcić?",go:"Wyznacz trasę",m3:"autostrada M3",onMap:"Derenk na mapie bratanków",newtab:"otwiera się w nowej karcie",
   staff:"Lokalna redakcja: Goldyka i Archie (inspekcja terenu) oraz Buksi (dział kulinarny, degustacja pod stołem).",bye:"Jeśli dotrzecie w któreś z tych miejsc, przyślijcie mi zdjęcie. W zamian pokażę wam, gdzie skręcić następnym razem.",broken:"Miejsca chwilowo się nie wczytują."},
 en:{skip:"Skip to the places",back:"← Projects",title:"Turn off here!",
   lead:"From the motorway, Hungary is straight, flat and full of lorries. Then you turn off, and ten minutes later you are standing in front of a cave house where they filmed science fiction. I live around here, and these are the places I would show you if you hopped into my car. They are not the most famous ones. That is exactly why they are worth a stop.",
-  tourTitle:"Bükkalja in three days",toMap:"← Map",listTitle:"Where shall we turn off?",soon:"We haven’t turned off anywhere else yet. But we’re getting closer.",blank:"We haven’t turned\noff here yet.",atlasNote:"Tap a sign. The patches show each area roughly. Map data: Natural Earth.",krakow:"This way to Kraków",
-  stops:(n,m)=>m?`${n} stops so far, more to come`:n===1?"1 stop":`${n} stops`,open1:"Take a look",soFar:"So far we have turned off at eleven places. Bükkalja is much bigger than that, so this list will grow.",cities:["Budapest","Győr","Pécs","Szeged","Debrecen","Miskolc","Balaton"],
-  tourText:"An easy loop: we spend the first night in Bogács and get back to Mezőkövesd at the end of the second day. Day three is an outing to the edge of Bükkalja, on the trail of a fleeing king.",
-  day3:"On the king’s trail",food:"🥪 Pack sandwiches for this day! We don’t know a good place to eat at any of the stops. *The king fled hungry too.*",
-  day:n=>`Day ${n}`,open:n=>`Day ${n} route on Google Maps`,mapNote:"A sketch: it shows the order, not the exact roads.",
+  toMap:"← Map",listTitle:"Where shall we turn off?",soon:"We haven’t turned off anywhere else yet. But we’re getting closer.",blank:"We haven’t turned\noff here yet.",atlasNote:"Tap a sign. The patches show each area roughly. Map data: Natural Earth.",krakow:"This way to Kraków",
+  stops:(n,m)=>m?`${n} stops so far, more to come`:n===1?"1 stop":`${n} stops`,open1:"Take a look",cities:["Budapest","Győr","Pécs","Szeged","Debrecen","Miskolc","Balaton"],
+  day:n=>`Day ${n}`,open:n=>n?`Day ${n} route on Google Maps`:"The route on Google Maps",mapNote:"A sketch: it shows the order, not the exact roads.",
   big:"view larger",shut:"Close",prev:"Previous photo",next:"Next photo",tell:"Tell me more",why:"Why turn off here?",go:"Directions",m3:"M3 motorway",onMap:"Derenk on the Bratanki map",newtab:"opens in a new tab",
   staff:"Local staff: Goldyka (field inspection, grass quality), Archie (field inspection, inspecting Goldyka) and Buksi (food desk, under-the-table tasting).",bye:"If you make it to any of these places, send me a photo. In return, I’ll show you where to turn off next time.",broken:"The places can’t be loaded right now."}};
+/* a több megállós tájegységek köre: szövegek (titles, notes: napi alcím és megjegyzés), a vázlat pontjai [x, y, a felirat oldala], vonalai, és a napi Google-útvonal pontjai */
+const TOURS={
+bukkalja:{
+  hu:{tourTitle:"Bükkalja három nap alatt",soFar:"Eddig tizenegy megállónál fordultunk le. A Bükkalja ennél jóval nagyobb, úgyhogy ez a lista még bővül.",
+    tourText:"Kényelmes kör: az első este Bogácson alszunk, a második végén visszaérünk Mezőkövesdre. A harmadik nap kiruccanás a Bükkalja szélére, egy menekülő király nyomában.",
+    titles:{3:"A király nyomában"},notes:{3:"🥪 Erre a napra pakoljatok szendvicset! Jó étkezdét egyik helyen sem tudunk ajánlani. *A király is éhesen menekült.*"}},
+  pl:{tourTitle:"Bükkalja w trzy dni",soFar:"Na razie skręciliśmy w jedenastu miejscach. Bükkalja jest dużo większa, więc ta lista będzie rosła.",
+    tourText:"Spokojna pętla: pierwszą noc spędzamy w Bogácsu, a pod koniec drugiego dnia wracamy do Mezőkövesd. Trzeci dzień to wypad na skraj Bükkalji, śladami uciekającego króla.",
+    titles:{3:"Śladami króla"},notes:{3:"🥪 Na ten dzień spakujcie kanapki! W żadnym z tych miejsc nie umiemy polecić dobrej restauracji. *Król też uciekał głodny.*"}},
+  en:{tourTitle:"Bükkalja in three days",soFar:"So far we have turned off at eleven places. Bükkalja is much bigger than that, so this list will grow.",
+    tourText:"An easy loop: we spend the first night in Bogács and get back to Mezőkövesd at the end of the second day. Day three is an outing to the edge of Bükkalja, on the trail of a fleeing king.",
+    titles:{3:"On the king’s trail"},notes:{3:"🥪 Pack sandwiches for this day! We don’t know a good place to eat at any of the stops. *The king fled hungry too.*"}},
+  at:{"mezokovesd":[430,520,"l"],"szomolya":[170,350,"l"],"noszvaj":[150,150,"l"],"bogacsi-to":[300,232,"b"],"bogacs":[400,300,"r"],"cserepfalu":[440,176,"r"],"suba-lyuk":[380,60,"l"],"tibolddaroc":[540,370,"l"],"onod":[560,-160,"l"],"muhi":[510,-20,"r"],"kisgyor":[230,-110,"l"]},
+  lines:t=>`<path class="m3" d="M-20 606Q300 566 700 606"/><path class="m3d" d="M-20 606Q300 566 700 606"/><text class="m" x="24" y="574">${t.m3}</text>
+<path class="r1" d="M430 588V520Q400 410 300 400T170 350Q90 250 150 150Q210 150 300 232Q360 250 400 300"/><path class="r2" d="M400 300Q470 250 440 176Q430 110 380 60C500 20 612 90 612 220Q612 320 540 370"/><path class="back2" d="M540 370Q500 470 430 520"/><path class="back3" d="M430 520C600 530 655 400 655 200C655 0 650 -140 560 -160"/><path class="r3" d="M560 -160Q570 -80 510 -20Q360 -20 230 -110"/>`,
+  route:(d,s)=>d===2?["Bog%C3%A1cs",...s,"47.80475,20.56150"]:d===3?["47.80475,20.56150",...s]:s},
+bukk:{
+  hu:{tourTitle:"A Bükk két nap alatt",soFar:"A Bükkalja fölött kezdődik az igazi hegy. Tizenkét megálló, két nap, és közben olyan utak, amikért magukért is érdemes elindulni.",
+    tourText:"Az első nap vas, víz, egy palota, egy gyógyító kő, aztán a kanyarok, és a végén egy tó. Induljatok reggel, és belefér egy napba, mi is így mentünk végig. A második nap a hegy másik oldala: egy eltűnt kilátó, repülő szén, egy türelmes templom, Szilvásvárad, és egy tó, amihez hozzá se szabad nyúlni.",
+    titles:{1:"Víz és kanyarok",2:"A hegy másik oldala"},notes:{1:"🌙 Ha a csillagdát sötétben is látnátok, vagy csónakáznátok egy nagyot, maradjatok estére is.",2:"🌲 Az út itt is vadregényes. *Aki vezet, kérjen külön megállót a nézelődésre.*"}},
+  pl:{tourTitle:"Góry Bukowe w dwa dni",soFar:"Nad Bükkalją zaczynają się prawdziwe góry. Dwanaście przystanków, dwa dni, a po drodze trasy, dla których samych warto wyruszyć.",
+    tourText:"Pierwszy dzień to żelazo, woda, pałac, uzdrawiający kamień, potem zakręty, a na końcu jezioro. Wyruszcie rano, a wszystko zmieści się w jednym dniu, my też tak przejechaliśmy. Drugi dzień to druga strona gór: wieża, której już nie ma, latający węgiel, cierpliwy kościół, Szilvásvárad i jezioro, którego nie wolno nawet dotknąć.",
+    titles:{1:"Woda i zakręty",2:"Druga strona gór"},notes:{1:"🌙 Jeśli chcecie zobaczyć obserwatorium po zmroku albo długo popływać łódką, zostańcie też na wieczór.",2:"🌲 Tu droga też jest dzika i malownicza. *Kierowca niech poprosi o osobny postój na podziwianie.*"}},
+  en:{tourTitle:"The Bükk in two days",soFar:"Above Bükkalja the real hills begin. Twelve stops, two days, and along the way roads that are worth the trip all by themselves.",
+    tourText:"Day one is iron, water, a palace, a healing stone, then the bends in the road, and a lake at the end. Set off in the morning and it all fits into one day; that’s how we did it, too. Day two is the other side of the hills: a vanished lookout, flying coal, a patient church, Szilvásvárad, and a lake you mustn’t even touch.",
+    titles:{1:"Water and bends",2:"The other side of the hills"},notes:{1:"🌙 If you’d like to see the observatory after dark or spend a long time in a rowing boat, stay for the evening, too.",2:"🌲 The road is wild and beautiful here, too. *Drivers should ask for an extra stop just to look around.*"}},
+  at:{"ujmassa":[200,90,"b"],"hamori-to":[500,90,"l"],"lillafured":[400,215,"l"],"bukkszentkereszt":[520,350,"l"],"repashuta":[340,440,"l"],"az-ut":[290,570,"r"],"felsotarkany":[110,650,"r"],"szarvasko":[-50,545,"r"],"monosbel":[-40,415,"r"],"belapatfalva":[-30,310,"r"],"szilvasvarad":[10,200,"r"],"lazberc":[80,15,"r"]},
+  lines:()=>`<path class="r1" d="M200 90Q290 160 400 215Q480 190 500 90"/><path class="r1" d="M400 215Q540 230 520 350"/><path class="r1" d="M520 350Q470 430 340 440C340 510 290 500 290 570C330 640 200 600 110 650"/><path class="back2" d="M110 650Q-30 660 -50 545"/><path class="r2" d="M-50 545Q-75 480 -40 415Q-60 360 -30 310Q-30 240 10 200Q10 90 80 15"/>`,
+  /* az út maga nem célpont, a Google úgyis azon visz; a Hámori-tó Lillafüred mellett van, és telefonos böngészőben legfeljebb három köztes pont lehet */
+  route:(d,s)=>s.filter(x=>!x.includes("&")&&!x.startsWith("H%C3%A1mori"))}};
 const $=i=>document.getElementById(i),esc=s=>s.replace(/[&<>"']/g,c=>"&#"+c.charCodeAt(0)+";");
 const store={get(k){try{return localStorage.getItem(k)}catch{return null}},set(k,v){try{localStorage.setItem(k,v)}catch{}}};
 const here=document.body.dataset.region,BASE=here?"../":""; /* üres: a térképes nyitóoldal */
-const ok=typeof PLACES!=="undefined"&&typeof PHOTOS!=="undefined"&&typeof REGIONS!=="undefined",all=ok?PLACES.filter(p=>p.region===here):[],tour=all.filter(p=>p.day);
+const ok=typeof PLACES!=="undefined"&&typeof PHOTOS!=="undefined"&&typeof REGIONS!=="undefined",all=ok?PLACES.filter(p=>p.region===here):[],tour=all.filter(p=>p.day),TOUR=TOURS[here];
 /* a régi, egyoldalas változat linkjei (…/itt-fordulj-le/#szomolya) a megfelelő tájegységre visznek */
 if(ok&&!here&&location.hash){const p=PLACES.find(p=>"#"+p.id===location.hash);if(p)location.replace(p.region+"/"+location.search+(p.id===p.region?"":location.hash))}
 const DIR="https://www.google.com/maps/dir/?api=1&destination=";
@@ -58,15 +82,13 @@ ${H==="h1"?"<h2>":"<h3>"}${esc(x.knowTitle)}${H==="h1"?"</h2>":"</h3>"}<ul class
 ${rest.length?`<div class="more">${rows(rest)}</div>`:""}${p.wide?`<div class="wide">${pic(p.wide,"(max-width:1180px) 92vw, 1100px")}</div>`:""}</article>`}
 
 /* ---- útvonalvázlat ---- */
-const AT={"mezokovesd":[430,520,"l"],"szomolya":[170,350,"l"],"noszvaj":[150,150,"l"],"bogacsi-to":[300,232,"b"],"bogacs":[400,300,"r"],"cserepfalu":[440,176,"r"],"suba-lyuk":[380,60,"l"],"tibolddaroc":[540,370,"l"],"onod":[560,-160,"l"],"muhi":[510,-20,"r"],"kisgyor":[230,-110,"l"]};
-function drawMap(){const t=T[lang],pin=p=>{const [x,y,s]=AT[p.id],n=tour.indexOf(p)+1,dx=s==="r"?30:s==="l"?-30:28;
+function drawMap(){const t=T[lang],pin=p=>{const [x,y,s]=TOUR.at[p.id],n=tour.indexOf(p)+1,dx=s==="r"?30:s==="l"?-30:28;
     return `<a href="#${p.id}" tabindex="-1"><circle class="d${p.day}" cx="${x}" cy="${y}" r="21"/><text class="n" x="${x}" y="${y+8}">${n}</text><text class="l" x="${x+dx}" y="${y+(s==="b"?52:7)}" text-anchor="${s==="r"?"start":"end"}">${esc(p[lang].name)}</text></a>`};
-  $("map").innerHTML=`<path class="m3" d="M-20 606Q300 566 700 606"/><path class="m3d" d="M-20 606Q300 566 700 606"/><text class="m" x="24" y="574">${t.m3}</text>
-<path class="r1" d="M430 588V520Q400 410 300 400T170 350Q90 250 150 150Q210 150 300 232Q360 250 400 300"/><path class="r2" d="M400 300Q470 250 440 176Q430 110 380 60C500 20 612 90 612 220Q612 320 540 370"/><path class="back2" d="M540 370Q500 470 430 520"/><path class="back3" d="M430 520C600 530 655 400 655 200C655 0 650 -140 560 -160"/><path class="r3" d="M560 -160Q570 -80 510 -20Q360 -20 230 -110"/>${tour.map(pin).join("")}`}
+  $("map").innerHTML=TOUR.lines(t)+tour.map(pin).join("")}
 const Q={"bogacs":"Bog%C3%A1cs","cserepfalu":"Cser%C3%A9pfalu"},spot=p=>Q[p.id]||p.go;
-function route(d){const s=tour.filter(p=>p.day===d).map(spot);if(d===2){s.unshift(Q.bogacs);s.push(spot(tour[0]))}if(d===3)s.unshift(spot(tour[0]));
+function route(d){const s=TOUR.route(d,tour.filter(p=>p.day===d).map(spot));
   return `https://www.google.com/maps/dir/?api=1&origin=${s[0]}&destination=${s.at(-1)}&waypoints=${s.slice(1,-1).join("%7C")}&travelmode=driving`}
-function drawDays(){const t=T[lang];$("days").innerHTML=[1,2,3].map(d=>`<h3 class="d${d}">${t.day(d)}${d===3?": "+t.day3:""}</h3><ol start="${tour.findIndex(p=>p.day===d)+1}">${tour.filter(p=>p.day===d).map(p=>`<li><a href="#${p.id}">${esc(p[lang].name)}</a></li>`).join("")}</ol>${d===3?`<p>${md(t.food)}</p>`:""}<p>${ext(route(d),t.open(d))}</p>`).join("")}
+function drawDays(){const t=T[lang],{titles={},notes={}}=TOUR[lang];const days=[...new Set(tour.map(p=>p.day))],one=days.length<2;$("days").innerHTML=days.map(d=>`${one?"":`<h3 class="d${d}">${t.day(d)}${titles[d]?": "+titles[d]:""}</h3>`}<ol start="${tour.findIndex(p=>p.day===d)+1}">${tour.filter(p=>p.day===d).map(p=>`<li><a href="#${p.id}">${esc(p[lang].name)}</a></li>`).join("")}</ol>${notes[d]?`<p>${md(notes[d])}</p>`:""}<p>${ext(route(d),t.open(one?0:d))}</p>`).join("")}
 
 /* ---- Magyarország-térkép: a rajz a HTML-ben van, a táblák és a foltok a regions.js-ből jönnek ---- */
 const xy=([a,b])=>[(a-16.05)*165+40,(48.72-b)*243+40],pos=c=>{const [x,y]=xy(c);return `left:${(x/12.1).toFixed(2)}%;top:${(y/8).toFixed(2)}%`};
@@ -83,7 +105,7 @@ function drawAtlas(){const t=T[lang],count=r=>PLACES.filter(p=>p.region===r.id).
 if(!here)for(const n of ["mouseover","mouseout","focusin","focusout"])document.querySelector(".atlas").addEventListener(n,e=>{const k=e.target.closest("[data-r]");if(k)document.querySelectorAll(`[data-r="${k.dataset.r}"]`).forEach(x=>x.classList.toggle("lit",n==="mouseover"||n==="focusin"))});
 
 function setLang(l){lang=l;const t=T[l];document.documentElement.lang=l;document.title=(here&&ok?REGIONS.find(r=>r.id===here)[l].name+" · ":"")+t.title+" | csorike";
-  document.querySelectorAll("[data-t]").forEach(e=>e.textContent=t[e.dataset.t]);
+  document.querySelectorAll("[data-t]").forEach(e=>e.textContent=t[e.dataset.t]??TOUR?.[l][e.dataset.t]??"");
   document.querySelectorAll("[data-lang]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.lang===l));
   if(!ok){($("stops")||$("regionList")).textContent=t.broken;return}
   if(here){$("stops").innerHTML=all.map(stop).join("");if($("map")){drawDays();drawMap()}}else drawAtlas();

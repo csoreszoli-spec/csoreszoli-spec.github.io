@@ -83,6 +83,7 @@ html:has(.box[open]){overflow:hidden}
 .post{position:absolute;display:flex;flex-direction:column;align-items:center;text-decoration:none;font-size:clamp(15px,2vw,24px)}
 .post::after{content:"";width:5px;height:clamp(12px,3vw,40px);background:#c9d3d8;border-radius:0 0 3px 3px}
 .post.up{transform:translate(-50%,-100%)}.post.down{flex-direction:column-reverse;transform:translate(-50%,0)}.post.down::after{border-radius:3px 3px 0 0}
+.post.left{flex-direction:row;transform:translate(-100%,-50%)}.post.left::after{width:clamp(10px,2.4vw,32px);height:5px;border-radius:0 3px 3px 0}
 .post .sign{min-height:44px;transition:background .15s}.post.lit .sign{background:#945a29;--sign:#945a29}
 .credit{max-width:1180px;margin:6px auto 0;padding:0 max(4vw,16px);color:var(--dim);font-size:15px}
 .regions{max-width:1180px;margin:clamp(56px,8vw,96px) auto 0;padding:0 max(4vw,16px)}
