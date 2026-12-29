@@ -6,7 +6,7 @@ hu:{skip:"Ugrás a helyekhez",back:"← Projektek",title:"Itt fordulj le!",
   stops:(n,m)=>m?`Eddig ${n} megálló, és bővül`:`${n} megálló`,open1:"Megnézem",soFar:"Eddig nyolc megállónál fordultunk le. A Bükkalja ennél jóval nagyobb, úgyhogy ez a lista még bővül.",cities:["Budapest","Győr","Pécs","Szeged","Debrecen","Miskolc","Balaton"],
   tourText:"Kényelmes kör: az első este Bogácson alszunk, a második végén visszaérünk Mezőkövesdre.",
   day:n=>`${n}. nap`,open:n=>`A ${n}. nap útvonala a Google Térképen`,mapNote:"Vázlat: a sorrendet mutatja, nem a pontos utakat.",
-  tell:"Mesélek még",why:"Miért fordulj le itt?",go:"Útvonal ide",m3:"M3 autópálya",onMap:"Derenk a Bratanki-térképen",newtab:"új lapon nyílik",
+  big:"megnyitás nagyban",shut:"Bezárás",prev:"Előző kép",next:"Következő kép",tell:"Mesélek még",why:"Miért fordulj le itt?",go:"Útvonal ide",m3:"M3 autópálya",onMap:"Derenk a Bratanki-térképen",newtab:"új lapon nyílik",
   staff:"Helyi szerkesztőség: Goldyka (terepszemle, fűminőség), Archie (terepszemle, Goldyka ellenőrzése) és Buksi (gasztronómiai rovat, asztal alatti kóstolás).",bye:"Ha valamelyik helyre eljuttok, küldjetek egy képet. Cserébe megmutatom, hova forduljatok le legközelebb.",broken:"A helyek most nem töltenek be. Valószínűleg elírás van a places.js fájlban."},
 pl:{skip:"Przejdź do miejsc",back:"← Projekty",title:"Skręć tutaj!",
   lead:"Z autostrady Węgry są proste, płaskie i pełne ciężarówek. A potem człowiek skręca i po dziesięciu minutach stoi przed domem wykutym w skale, w którym kręcono science fiction. Mieszkam w tych stronach i właśnie te miejsca pokazałbym wam, gdybyście wsiedli do mojego auta. Nie są najsłynniejsze. Właśnie dlatego warto się zatrzymać.",
@@ -14,7 +14,7 @@ pl:{skip:"Przejdź do miejsc",back:"← Projekty",title:"Skręć tutaj!",
   stops:(n,m)=>m?`Na razie ${n} przystanków, będzie więcej`:n===1?"1 przystanek":`Przystanki: ${n}`,open1:"Zobacz",soFar:"Na razie skręciliśmy w ośmiu miejscach. Bükkalja jest dużo większa, więc ta lista będzie rosła.",cities:["Budapeszt","Győr","Pecz","Segedyn","Debreczyn","Miszkolc","Balaton"],
   tourText:"Spokojna pętla: pierwszą noc spędzamy w Bogácsu, a pod koniec drugiego dnia wracamy do Mezőkövesd.",
   day:n=>`Dzień ${n}`,open:n=>`Trasa na dzień ${n} w Mapach Google`,mapNote:"Szkic: pokazuje kolejność, a nie dokładne drogi.",
-  tell:"Opowiem wam więcej",why:"Dlaczego warto tu skręcić?",go:"Wyznacz trasę",m3:"autostrada M3",onMap:"Derenk na mapie bratanków",newtab:"otwiera się w nowej karcie",
+  big:"powiększ",shut:"Zamknij",prev:"Poprzednie zdjęcie",next:"Następne zdjęcie",tell:"Opowiem wam więcej",why:"Dlaczego warto tu skręcić?",go:"Wyznacz trasę",m3:"autostrada M3",onMap:"Derenk na mapie bratanków",newtab:"otwiera się w nowej karcie",
   staff:"Lokalna redakcja: Goldyka i Archie (inspekcja terenu) oraz Buksi (dział kulinarny, degustacja pod stołem).",bye:"Jeśli dotrzecie w któreś z tych miejsc, przyślijcie mi zdjęcie. W zamian pokażę wam, gdzie skręcić następnym razem.",broken:"Miejsca chwilowo się nie wczytują."},
 en:{skip:"Skip to the places",back:"← Projects",title:"Turn off here!",
   lead:"From the motorway, Hungary is straight, flat and full of lorries. Then you turn off, and ten minutes later you are standing in front of a cave house where they filmed science fiction. I live around here, and these are the places I would show you if you hopped into my car. They are not the most famous ones. That is exactly why they are worth a stop.",
@@ -22,7 +22,7 @@ en:{skip:"Skip to the places",back:"← Projects",title:"Turn off here!",
   stops:(n,m)=>m?`${n} stops so far, more to come`:n===1?"1 stop":`${n} stops`,open1:"Take a look",soFar:"So far we have turned off at eight places. Bükkalja is much bigger than that, so this list will grow.",cities:["Budapest","Győr","Pécs","Szeged","Debrecen","Miskolc","Balaton"],
   tourText:"An easy loop: we spend the first night in Bogács and get back to Mezőkövesd at the end of the second day.",
   day:n=>`Day ${n}`,open:n=>`Day ${n} route on Google Maps`,mapNote:"A sketch: it shows the order, not the exact roads.",
-  tell:"Tell me more",why:"Why turn off here?",go:"Directions",m3:"M3 motorway",onMap:"Derenk on the Bratanki map",newtab:"opens in a new tab",
+  big:"view larger",shut:"Close",prev:"Previous photo",next:"Next photo",tell:"Tell me more",why:"Why turn off here?",go:"Directions",m3:"M3 motorway",onMap:"Derenk on the Bratanki map",newtab:"opens in a new tab",
   staff:"Local staff: Goldyka (field inspection, grass quality), Archie (field inspection, inspecting Goldyka) and Buksi (food desk, under-the-table tasting).",bye:"If you make it to any of these places, send me a photo. In return, I’ll show you where to turn off next time.",broken:"The places can’t be loaded right now."}};
 const $=i=>document.getElementById(i),esc=s=>s.replace(/[&<>"']/g,c=>"&#"+c.charCodeAt(0)+";");
 const store={get(k){try{return localStorage.getItem(k)}catch{return null}},set(k,v){try{localStorage.setItem(k,v)}catch{}}};
@@ -38,9 +38,9 @@ const ext=(u,html,cls="")=>`<a${cls&&` class="${cls}"`} href="${u}" target="_bla
 const md=s=>esc(s).replace(/\[([^\]]+)\]\((https?:[^)\s]+)\)/g,(_,a,u)=>ext(u,a)).replace(/\*\*(.+?)\*\*/g,"<strong>$1</strong>").replace(/\*(.+?)\*/g,"<em>$1</em>").replace(/\d\d\.\d{4,}, \d\d\.\d{4,}/g,'<span class="gps">$&</span>');
 /* a gyakorlati sorok elején lévő jel csak dísz, a felolvasó átugorja */
 const tip=s=>{const i=s.indexOf(" "),ic=s.slice(0,i);return `<li${ic.startsWith("⚠")?' class="warn"':""}><span aria-hidden="true">${ic}</span><span>${md(s.slice(i+1))}</span></li>`};
-function pic(n,sizes,eager){const p=PHOTOS[n],x=p[lang];
+function pic(n,sizes,eager,still){const p=PHOTOS[n],x=p[lang];
   const src=p.svg?`src="${BASE}img/${n}.svg"`:`src="${BASE}img/${n}-800.webp" srcset="${BASE}img/${n}-800.webp ${p.small}w,${BASE}img/${n}-1600.webp ${p.w}w" sizes="${sizes}"`;
-  return `<figure${p.h>p.w*1.15?' class="tall"':""} style="--ar:${(p.w/p.h).toFixed(3)}"><img ${src} width="${p.w}" height="${p.h}" alt="${esc(x.alt)}"${eager?"":' loading="lazy"'}><figcaption>${esc(x.cap)}</figcaption></figure>`}
+  return `<figure${p.h>p.w*1.15?' class="tall"':""} style="--ar:${(p.w/p.h).toFixed(3)}">${still?"":`<button type="button" class="zoom" data-k="${n}" aria-haspopup="dialog">`}<img ${src} width="${p.w}" height="${p.h}" alt="${esc(x.alt)}"${eager?"":' loading="lazy"'}>${still?"":`<span class="sr">, ${T[lang].big}</span></button>`}<figcaption>${esc(x.cap)}</figcaption></figure>`}
 /* kis képek: soronként kettő, egyforma magasan; a nagyon széles kép és a pár nélkül maradt egyedül áll */
 function rows(list){const r=[];let open=null;for(const k of list){if(PHOTOS[k].w>PHOTOS[k].h*2.2)r.push([k]);else if(open){open.push(k);open=null}else r.push(open=[k])}
   return r.map(x=>`<div class="row">${x.map(k=>pic(k,x.length>1?"(max-width:860px) 46vw, 300px":"(max-width:860px) 92vw, 540px")).join("")}</div>`).join("")}
@@ -74,7 +74,7 @@ function drawAtlas(){const t=T[lang],count=r=>PLACES.filter(p=>p.region===r.id).
   $("shapes").innerHTML=REGIONS.map(r=>`<a href="${r.id}/index.html" tabindex="-1" data-r="${r.id}"><path d="${blob(r.shape)}"/></a>`).join("");
   $("labels").innerHTML=CITY.map((c,i)=>`<span class="${i===6?"water":"city"}${i===0?" budapest":""}" style="${pos(c)}">${t.cities[i]}</span>`).join("")+`<span class="blank" style="${pos([19.62,46.82])}">${t.blank}</span><span class="krakow" style="${pos([19.94,48.72])}"><b>↑</b> ${t.krakow}</span>`;
   $("signs").innerHTML=REGIONS.map(r=>`<a class="post ${r.side}" style="${pos(r.at)}" href="${r.id}/index.html" data-r="${r.id}"><span class="sign">${esc(r[lang].name)}${ARROW}</span></a>`).join("");
-  $("regionList").innerHTML=REGIONS.map(r=>`<article>${pic(r.photo,"(max-width:860px) 92vw, 540px").replace(/<figcaption>.*?<\/figcaption>/,"").replace(/alt="[^"]*"/,'alt=""')}<h3>${esc(r[lang].name)}</h3><p>${esc(r[lang].text)}</p><p class="count">${t.stops(count(r),r.more)}</p><a class="btn main" href="${r.id}/index.html">${t.open1}<span class="sr">: ${esc(r[lang].name)}</span></a></article>`).join("");
+  $("regionList").innerHTML=REGIONS.map(r=>`<article>${pic(r.photo,"(max-width:860px) 92vw, 540px",0,1).replace(/<figcaption>.*?<\/figcaption>/,"").replace(/alt="[^"]*"/,'alt=""')}<h3>${esc(r[lang].name)}</h3><p>${esc(r[lang].text)}</p><p class="count">${t.stops(count(r),r.more)}</p><a class="btn main" href="${r.id}/index.html">${t.open1}<span class="sr">: ${esc(r[lang].name)}</span></a></article>`).join("");
 }
 /* a tábla és a folt együtt világít */
 if(!here)for(const n of ["mouseover","mouseout","focusin","focusout"])document.querySelector(".atlas").addEventListener(n,e=>{const k=e.target.closest("[data-r]");if(k)document.querySelectorAll(`[data-r="${k.dataset.r}"]`).forEach(x=>x.classList.toggle("lit",n==="mouseover"||n==="focusin"))});
@@ -88,6 +88,29 @@ function setLang(l){lang=l;const t=T[l];document.documentElement.lang=l;document
 document.querySelector(".langs").addEventListener("click",e=>{const b=e.target.closest("[data-lang]");if(b&&b.dataset.lang!==lang){store.set("csorike-lang",b.dataset.lang);setLang(b.dataset.lang)}});
 const want=new URLSearchParams(location.search).get("lang")||store.get("csorike-lang")||(navigator.language||"hu").slice(0,2);
 setLang(T[want]?want:want==="cs"||want==="sk"?"pl":"en");
+/* ---- nagyítás: egy megálló képei között lapoz; a panorámát álló telefonon oldalra lehet húzni ---- */
+if(ok&&window.HTMLDialogElement){
+const box=document.createElement("dialog"),ico=d=>`<svg viewBox="0 0 24 24" aria-hidden="true"><path d="${d}"/></svg>`;box.className="box";
+box.innerHTML=`<button type="button" class="shut">${ico("M5 5l14 14M19 5L5 19")}</button><div class="view"><img alt=""></div><button type="button" class="prev">${ico("M15 4l-8 8 8 8")}</button><p aria-live="polite"><b></b> <span></span></p><button type="button" class="next">${ico("M9 4l8 8-8 8")}</button>`;
+document.body.append(box);
+const q=s=>box.querySelector(s),view=q(".view"),img=q("img");let set=[],at=0,x0=null,y0=0;
+const slides=()=>view.scrollWidth>view.clientWidth+2; /* most oldalra húzható-e a kép */
+function show(i){at=(i+set.length)%set.length;const k=set[at].dataset.k,p=PHOTOS[k],x=p[lang],top=p.svg?1600:p.big||p.w;
+  img.removeAttribute("src");img.style.cssText=`--ar:${p.w/p.h};--max:${top}px`;img.alt=x.alt;img.className=p.w>p.h*2.2?"pano":"";
+  img.src=`${BASE}img/${k}${p.svg?".svg":p.big?"-nagy.webp":"-1600.webp"}`;
+  q("b").textContent=set.length>1?`${at+1}/${set.length}`:"";q("p span").textContent=x.cap;fit()}
+/* csak az a kép kap Tab-megállót, amelyik görgethető */
+function fit(){if(slides()){view.tabIndex=0;view.setAttribute("role","group");view.setAttribute("aria-label",img.alt);view.scrollLeft=(view.scrollWidth-view.clientWidth)/2}else for(const a of ["tabindex","role","aria-label"])view.removeAttribute(a)}
+document.addEventListener("click",e=>{const b=e.target.closest(".zoom");if(!b)return;const t=T[lang];set=[...b.closest(".stop,.bye").querySelectorAll(".zoom")];
+  for(const n of ["shut","prev","next"])q("."+n).setAttribute("aria-label",t[n]);q(".prev").hidden=q(".next").hidden=set.length<2;
+  box.setAttribute("aria-label",b.closest(".stop")?.querySelector(".ttl").textContent||t.title);scrollTo({top:scrollY,behavior:"instant"});/* a folyamatban lévő görgetés elcsúsztatná az ablakot */box.showModal();show(set.indexOf(b))});
+box.addEventListener("click",e=>{const b=e.target.closest("button");if(b?.className==="prev")show(at-1);else if(b?.className==="next")show(at+1);else if(b||e.target===box||e.target===view)box.close()});
+box.addEventListener("close",()=>{img.removeAttribute("src");set[at]?.focus({preventScroll:true});set[at]?.scrollIntoView({block:"nearest",behavior:"instant"})});
+box.addEventListener("keydown",e=>{const d=e.key==="ArrowRight"?1:e.key==="ArrowLeft"?-1:0;if(d&&set.length>1&&!(e.target===view&&slides())){e.preventDefault();show(at+d)}});
+view.addEventListener("touchstart",e=>{const one=e.touches.length===1&&!slides()&&(window.visualViewport?.scale||1)<1.05;x0=one?e.touches[0].clientX:null;y0=e.touches[0].clientY},{passive:true});
+view.addEventListener("touchend",e=>{if(x0===null)return;const c=e.changedTouches[0],dx=c.clientX-x0;x0=null;if(set.length>1&&Math.abs(dx)>50&&Math.abs(dx)>Math.abs(c.clientY-y0)*1.5)show(at+(dx<0?1:-1))});
+addEventListener("resize",()=>box.open&&fit());
+}
 /* a helyek utólag kerülnek az oldalra, ezért a #szomolya típusú linkhez magunk ugrunk */
 const jump=()=>{const e=location.hash&&$(decodeURIComponent(location.hash.slice(1)));if(e&&e.classList.contains("stop"))e.scrollIntoView()};
 jump();addEventListener("load",jump)}
