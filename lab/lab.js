@@ -53,7 +53,13 @@
   "a6": "Egy húzható idővonal, amin két perc alatt végig lehet szaladni a közös történelmünkön. Évszámtemető nélkül, minden sztorinál egy kérdéssel: ezt tudtad?",
   "b6": "15 sztori került fel, 1241-től máig. Ami mögött nem volt elég forrás, az kiesett, hiába hangzott jól. A 36 órás vonatút egy vereségért bent maradt, mert az igaz.",
   "c6": "A késő esti ötletet rögtön el kell mondani, mert reggelre elfelejtem. És a történelemben a legjobb poénokat nem kitalálni kell, hanem utánanézni.",
-  "play6": "Húzd végig!"
+  "play6": "Húzd végig!",
+  "sRoad": "Útközben",
+  "t7": "Itt fordulj le!",
+  "a7": "Megmutatni a lengyel barátaimnak azt a Magyarországot, amelyik mellett az autópályán elhúznak. Eldugott helyek, parkolóval, sztorival és saját képekkel, úgy, mintha beülnének mellém.",
+  "b7": "Egy rajzolt térkép, rajta eddig két táblával: a Bükkalja hét megállóval és Derenk, a lengyel falu az erdőben. A térkép többi része még üres, szóval ez hosszú út lesz.",
+  "c7": "A saját városomról három képem volt, a kutyáimról nyolcezer. Néha egy útikalauz kell ahhoz, hogy az ember a saját környékén is turista legyen.",
+  "play7": "Fordulj le!"
  },
  "pl": {
   "navHome": "Start",
@@ -109,7 +115,13 @@
   "a6": "Oś czasu do przesuwania, na której w dwie minuty można przebiec przez naszą wspólną historię. Bez cmentarza dat, a przy każdej historii pytanie: znasz to?",
   "b6": "Trafiło tu 15 historii, od 1241 roku do dziś. To, co nie miało dość źródeł, wypadło, choćby brzmiało świetnie. 36 godzin w pociągu po porażkę zostało, bo to prawda.",
   "c6": "Pomysł z późnego wieczoru trzeba opowiedzieć od razu, bo do rana go zapomnę. A najlepszych żartów w historii nie trzeba wymyślać, wystarczy sprawdzić źródła.",
-  "play6": "Przesuń daty!"
+  "play6": "Przesuń daty!",
+  "sRoad": "W drodze",
+  "t7": "Skręć tutaj!",
+  "a7": "Pokazać moim polskim przyjaciołom te Węgry, które mijają na autostradzie. Ukryte miejsca z parkingiem, historią i własnymi zdjęciami, tak jakby siedzieli obok mnie w aucie.",
+  "b7": "Rysowana mapa, a na niej na razie dwie tablice: Bükkalja z siedmioma przystankami i Derenk, polska wieś w lesie. Reszta mapy jest jeszcze pusta, więc to będzie długa droga.",
+  "c7": "Ze swojego miasta miałem trzy zdjęcia, a swoich psów osiem tysięcy. Czasem trzeba zrobić przewodnik, żeby zostać turystą we własnej okolicy.",
+  "play7": "Skręć!"
  },
  "en": {
   "navHome": "Home",
@@ -165,7 +177,13 @@
   "a6": "A timeline you can drag, running through our shared history in two minutes. No graveyard of dates, and one question with every story: did you know this?",
   "b6": "It has 15 stories, from 1241 to today. Anything without enough sources was dropped, however good it sounded. The 36-hour train ride for a defeat stayed, because it’s true.",
   "c6": "A late-night idea has to be told right away, because I’ll have forgotten it by morning. And history’s best jokes don’t need inventing, just looking up.",
-  "play6": "Drag through it!"
+  "play6": "Drag through it!",
+  "sRoad": "On the road",
+  "t7": "Turn off here!",
+  "a7": "To show my Polish friends the Hungary they speed past on the motorway. Hidden places with parking, a story and my own photos, as if they had hopped into my car.",
+  "b7": "An illustrated map with two signs on it so far: Bükkalja with seven stops, and Derenk, the Polish village in the forest. The rest of the map is still empty, so this will be a long road.",
+  "c7": "I had three photos of my own town and eight thousand of my dogs. Sometimes it takes a travel guide to become a tourist in your own neighbourhood.",
+  "play7": "Turn off!"
  }
 };
 function setLang(l){const d=dict[l]||dict.hu;document.documentElement.lang=dict[l]?l:'hu';document.title=d.title+' | csorike';document.querySelectorAll('[data-i]').forEach(e=>{const k=e.dataset.i;if(d[k]!==undefined)e.textContent=d[k]});document.querySelectorAll('[data-lang]').forEach(b=>b.classList.toggle('active',b.dataset.lang===l))}
