@@ -951,6 +951,456 @@ const PLACES = [
     "🎄 The nativity scene is down in the middle of the village, in summer too."
    ]
   }
+ },
+ {
+  "id": "ujmassa",
+  "region": "bukk",
+  "day": 1,
+  "go": "%C5%90skoh%C3%B3,+%C3%9Ajmassa,+Miskolc",
+  "photos": [
+   "ujmassa-koho",
+   "ujmassa-vizikerek",
+   "ujmassa-muhely",
+   "ujmassa-szarvasbogar",
+   "ujmassa-modell"
+  ],
+  "hu": {
+   "name": "Újmassa",
+   "title": "A vas, ami tönkretett egy családfőt",
+   "story": [
+    "Fazola Henrik Egerben gyönyörű kovácsoltvas kapukat készített. Megállhatott volna itt. Ehelyett vasgyárat alapított a Bükkben, és szegényen halt meg. A fia, Frigyes nem ijedt meg: ő építette ezt a kohót az erdő közepén.",
+    "A múzeumban van egy szarvasbogár, amit itt öntöttek. Csizmát húztak le vele. *A 19. század legszebb papucsos megoldása.*",
+    "A műhelyben három kovács dolgozik mozdulatlanul. Mögöttük egy fűnyíró. *Valakinek a gyepet is rendben kell tartania.*"
+   ],
+   "why": "Mert ritka az olyan gyár, ahonnan madárcsicsergés hallatszik.",
+   "knowTitle": "Jó tudni",
+   "know": [
+    "🏛️ A kohót kívülről nézhetitek meg, a gépek és a makettek mellette, a múzeumban vannak. Indulás előtt nézzétek meg, nyitva van-e.",
+    "🪲 A szarvasbogarat könnyű elnézni. A csizmahúzót keressétek!"
+   ]
+  },
+  "pl": {
+   "name": "Újmassa",
+   "title": "Żelazo, które zrujnowało ojca rodziny",
+   "story": [
+    "Henrik Fazola robił w Egerze przepiękne kute bramy. Mógł na tym poprzestać. Zamiast tego założył w Górach Bukowych hutę żelaza i umarł w biedzie. Jego syn Frigyes się nie przestraszył: to on zbudował ten piec w środku lasu.",
+    "W muzeum jest jelonek rogacz, którego odlano właśnie tutaj. Służył do ściągania butów z cholewami. *Najładniejszy sposób na kapcie w całym XIX wieku.*",
+    "W warsztacie trzech kowali pracuje bez ruchu. Za nimi stoi kosiarka. *Ktoś musi też zadbać o trawnik.*"
+   ],
+   "why": "Bo rzadko trafia się huta, w której słychać śpiew ptaków.",
+   "knowTitle": "Warto wiedzieć",
+   "know": [
+    "🏛️ Piec obejrzycie z zewnątrz, a maszyny i makiety są obok, w muzeum. Przed wyjazdem sprawdźcie, czy jest otwarte.",
+    "🪲 Jelonka łatwo przeoczyć. Szukajcie przyrządu do ściągania butów!"
+   ]
+  },
+  "en": {
+   "name": "Újmassa",
+   "title": "The iron that ruined a family man",
+   "story": [
+    "Henrik Fazola made beautiful wrought-iron gates in Eger. He could have left it at that. Instead he founded an ironworks in the Bükk hills and died poor. His son Frigyes was not put off: he built this furnace in the middle of the forest.",
+    "The museum has a stag beetle that was cast right here. It was used for pulling off boots. *The prettiest way into your slippers in the whole 19th century.*",
+    "Three blacksmiths are hard at work in the workshop, without moving. Behind them stands a lawnmower. *Somebody has to look after the grass, too.*"
+   ],
+   "why": "Because you don’t often find an ironworks where you can hear the birds.",
+   "knowTitle": "Good to know",
+   "know": [
+    "🏛️ You see the furnace from the outside; the machines and models are next to it, in the museum. Check that it’s open before you set off.",
+    "🪲 The stag beetle is easy to miss. Look for the bootjack!"
+   ]
+  }
+ },
+ {
+  "id": "hamori-to",
+  "region": "bukk",
+  "day": 1,
+  "go": "H%C3%A1mori-t%C3%B3,+Lillaf%C3%BCred",
+  "photos": [
+   "hamori-csonakok",
+   "hamori-tukor",
+   "hamori-palota",
+   "zsofia-kilato"
+  ],
+  "hu": {
+   "name": "Hámori-tó",
+   "title": "A gyár, amiben csónakázni lehet",
+   "story": [
+    "Úgy néz ki, mintha a hegyek közé született volna. Pedig a vasgyárnak kellett a víz, ezért gátat építettek. A gyár elment, a tó maradt. *Azóta itt csak az evezők dolgoznak.*"
+   ],
+   "more": [
+    "A tó fölött, a hegytetőn áll a Zsófia-kilátó. 1900-ban már állt itt egy, de az 1950-es években lebontották, mert a helyére légvédelmi központ kellett. 2022-ben újra felépítették.",
+    "Mi csak lentről néztük meg. Előtte esett az eső, és az ösvény csúszott. *A kilátó hetven évet várt, ránk is várhat még egyet.*"
+   ],
+   "why": "Mert ez az egyetlen gyári műszak, amit önként is végigülnétek.",
+   "knowTitle": "Jó tudni",
+   "know": [
+    "🚣 Nyáron csónakot lehet bérelni, a part mellett keressétek a „Csónakázó lejárat” táblát.",
+    "⚠️ A Zsófia-kilátóhoz erdei ösvény visz fel, nagyjából 1,3 km. Eső után csúszhat, csak jó cipőben induljatok!"
+   ]
+  },
+  "pl": {
+   "name": "Jezioro Hámori",
+   "title": "Fabryka, po której pływa się łódką",
+   "story": [
+    "Wygląda, jakby urodziło się między górami. A tymczasem huta potrzebowała wody, więc zbudowano tamę. Huta odeszła, jezioro zostało. *Od tamtej pory pracują tu tylko wiosła.*"
+   ],
+   "more": [
+    "Nad jeziorem, na szczycie góry, stoi wieża widokowa Zsófia. W 1900 roku już tu była, ale w latach 50. ją rozebrano, bo w tym miejscu potrzebne było centrum obrony przeciwlotniczej. W 2022 roku zbudowano ją od nowa.",
+    "My widzieliśmy ją tylko z dołu. Wcześniej padało i ścieżka była śliska. *Wieża czekała siedemdziesiąt lat, na nas poczeka jeszcze trochę.*"
+   ],
+   "why": "Bo to jedyna zmiana w fabryce, którą odsiedzicie z własnej woli.",
+   "knowTitle": "Warto wiedzieć",
+   "know": [
+    "🚣 Latem można wypożyczyć łódkę. Przy brzegu szukajcie tablicy „Csónakázó lejárat”, czyli zejście do łódek.",
+    "⚠️ Na wieżę widokową Zsófia prowadzi leśna ścieżka, około 1,3 km. Po deszczu bywa ślisko, idźcie tylko w dobrych butach!"
+   ]
+  },
+  "en": {
+   "name": "Lake Hámori",
+   "title": "The factory you can row a boat on",
+   "story": [
+    "It looks as if it had been born among the hills. In fact the ironworks needed water, so they built a dam. The ironworks left, the lake stayed. *Since then, only the oars have been working here.*"
+   ],
+   "more": [
+    "The Zsófia lookout tower stands on the hilltop above the lake. There was already one here in 1900, but it was pulled down in the 1950s to make room for an air defence centre. It was rebuilt in 2022.",
+    "We only saw it from below. It had been raining and the path was slippery. *The tower waited seventy years; it can wait a little longer for us.*"
+   ],
+   "why": "Because it’s the only factory shift you would sit through of your own free will.",
+   "knowTitle": "Good to know",
+   "know": [
+    "🚣 You can hire a boat in summer. Look for the sign “Csónakázó lejárat” (the way down to the boats) by the shore.",
+    "⚠️ A forest path of about 1.3 km leads up to the Zsófia lookout tower. It can be slippery after rain, so wear proper shoes!"
+   ]
+  }
+ },
+ {
+  "id": "lillafured",
+  "region": "bukk",
+  "day": 1,
+  "go": "Palotasz%C3%A1ll%C3%B3,+Lillaf%C3%BCred",
+  "photos": [
+   "lillafured-palota",
+   "lillafured-varfal",
+   "lillafured-fuggokert",
+   "lillafured-vizeses",
+   "lillafured-patak",
+   "lillafured-kisvasut",
+   "lillafured-kapu",
+   "lillafured-barlang"
+  ],
+  "hu": {
+   "name": "Lillafüred",
+   "title": "A palota, ahonnan megszöktek",
+   "story": [
+    "Palota, függőkert, várfal, vízesés. A várfal sosem látott ostromot, a vízesést pedig emberek terelték ide. Mégis minden működik.",
+    "1933-ban írók tanácskoztak itt. József Attila kisétált közülük, és megírta az *Ódát*, az egyik legszebb magyar szerelmes verset. *Az értekezletre már senki sem emlékszik.*"
+   ],
+   "why": "Mert innen eddig csak a tanácskozásokról akart megszökni valaki.",
+   "knowTitle": "Jó tudni",
+   "know": [
+    "🅿️ Lillafüreden szinte mindenhol fizetni kell. Van néhány kialakított nagyobb parkoló, például [ez](https://www.google.com/maps/search/?api=1&query=48.10037,20.62202). Az élelmesebbek ott hagyják az autót, ahol tudják, de ti ne kövessétek őket: *a bírság rosszabb szuvenír, mint a hűtőmágnes.*",
+    "🚂 Az erdei kisvasút Miskolcról jön fel ide. Ha van időtök, a vonat ablakából is szép az erdő."
+   ]
+  },
+  "pl": {
+   "name": "Lillafüred",
+   "title": "Pałac, z którego uciekł poeta",
+   "story": [
+    "Pałac, wiszące ogrody, mury obronne, wodospad. Mury nigdy nie widziały oblężenia, a wodospad skierowali tu ludzie. A mimo to wszystko działa.",
+    "W 1933 roku obradowali tu pisarze. Attila József wymknął się z obrad i napisał *Odę*, jeden z najpiękniejszych węgierskich wierszy miłosnych. *Samej narady nikt już nie pamięta.*"
+   ],
+   "why": "Bo stąd ludzie uciekają najwyżej z narad.",
+   "knowTitle": "Warto wiedzieć",
+   "know": [
+    "🅿️ W Lillafüred prawie wszędzie trzeba płacić za parkowanie. Jest kilka większych parkingów, na przykład [ten](https://www.google.com/maps/search/?api=1&query=48.10037,20.62202). Sprytniejsi zostawiają auto, gdzie się da, ale nie bierzcie z nich przykładu: *mandat to gorsza pamiątka niż magnes na lodówkę.*",
+    "🚂 Przyjeżdża tu leśna kolejka z Miszkolca. Jeśli macie czas, las jest piękny także z okna wagonika."
+   ]
+  },
+  "en": {
+   "name": "Lillafüred",
+   "title": "The palace a poet slipped away from",
+   "story": [
+    "A palace, hanging gardens, castle walls, a waterfall. The walls never saw a siege, and it was people who led the waterfall here. And yet it all works.",
+    "In 1933 writers held a meeting here. The poet Attila József slipped out and wrote *Ode*, one of the most beautiful Hungarian love poems. *Nobody remembers the meeting any more.*"
+   ],
+   "why": "Because the only thing people run away from here is meetings.",
+   "knowTitle": "Good to know",
+   "know": [
+    "🅿️ You have to pay for parking almost everywhere in Lillafüred. There are a few larger car parks, for example [this one](https://www.google.com/maps/search/?api=1&query=48.10037,20.62202). The crafty ones leave their car wherever they can, but don’t copy them: *a fine is a worse souvenir than a fridge magnet.*",
+    "🚂 The forest railway comes up here from Miskolc. If you have time, the forest looks lovely from the train window, too."
+   ]
+  }
+ },
+ {
+  "id": "bukkszentkereszt",
+  "region": "bukk",
+  "day": 2,
+  "go": "B%C3%BCkkszentkereszt",
+  "photos": [
+   "szentkereszt-falu",
+   "szentkereszt-tabla",
+   "szentkereszt-kovek",
+   "szentkereszt-kapolna",
+   "szentkereszt-szobor",
+   "szentkereszt-pad",
+   "szentkereszt-bukk",
+   "szentkereszt-kilato",
+   "szentkereszt-osveny"
+  ],
+  "hu": {
+   "name": "Bükkszentkereszt",
+   "title": "Ahol Szűz Mária is leült egy kicsit",
+   "story": [
+    "A legenda szerint Szűz Mária erre járt, elfáradt, és megpihent egy kövön az erdőben. A kő felvette az ülése formáját. Azóta sokan jönnek ide gyógyulást keresni, főleg nők, akik gyermekre várnak.",
+    "A valóság sem rossz: a falut csak 1755-ben alapították az üveghuta munkásainak, és a Kácsra tartó zarándokok ennél a kőnél pihentek meg. *Lehet, hogy tényleg gyógyít. Lehet, hogy csak az segít, hogy végre leülünk.*",
+    "Itt élt Szabó Gyuri bácsi, a bükki füvesember is. A füvekről a nagymamájától tanult, és 94 évet élt. *Ennél jobb reklám nem kell a gyógyteának.*",
+    "Ma hárslevél alakú kert őrzi, amit tudott: nagyjából 150 gyógynövény és egy levendulalabirintus."
+   ],
+   "why": "Mert itt a semmittevés is gyógymód.",
+   "knowTitle": "Jó tudni",
+   "know": [
+    "🌿 Gyuri bácsi [gyógynövénykertje](https://www.gyorgytea.hu/gyuri-bacsi-gyogynovenykertje/gyuri-bacsi-gyogynovenykertje/) belépős, májustól őszig látogatható. A nyitvatartást indulás előtt nézzétek meg.",
+    "🪨 A Boldogasszony kövénél gallyat törni, fakérget lehántani, követ megbontani és elvinni tilos. *Leülni szabad.*",
+    "🔭 A falu fölötti réten áll a [Kis-Dél kilátó](https://www.google.com/maps/search/?api=1&query=48.0728442,20.6263744). Földút visz fel hozzá, fentről az egész Bükk a tiétek.",
+    "🇵🇱 Egy turisztikai forrás az első lakók között lengyel üvegfúvókat is említ."
+   ]
+  },
+  "pl": {
+   "name": "Bükkszentkereszt",
+   "title": "Tu nawet Maryja na chwilę usiadła",
+   "story": [
+    "Legenda mówi, że szła tędy Maryja, zmęczyła się i odpoczęła w lesie na kamieniu. Na kamieniu został ślad. Od tamtej pory wielu ludzi szuka tu uzdrowienia, a zwłaszcza kobiety, które czekają na dziecko.",
+    "Prawda też jest niezła: wieś założono dopiero w 1755 roku dla robotników huty szkła, a przy tym kamieniu odpoczywali pielgrzymi w drodze do Kács. *Może naprawdę uzdrawia. A może pomaga samo to, że wreszcie siadamy.*",
+    "Mieszkał tu też wujek Gyuri, czyli György Szabó, słynny zielarz z Gór Bukowych. O ziołach uczyła go babcia, a dożył 94 lat. *Lepszej reklamy ziołowa herbata nie potrzebuje.*",
+    "Jego wiedzy strzeże dziś ogród w kształcie liścia lipy: około 150 ziół i lawendowy labirynt."
+   ],
+   "why": "Bo tutaj nawet nicnierobienie jest terapią.",
+   "knowTitle": "Warto wiedzieć",
+   "know": [
+    "🌿 [Ogród ziołowy](https://www.gyorgytea.hu/gyuri-bacsi-gyogynovenykertje/gyuri-bacsi-gyogynovenykertje/) wujka Gyuriego jest płatny i czynny od maja do jesieni. Przed wyjazdem sprawdźcie godziny otwarcia.",
+    "🪨 Przy kamieniu Matki Bożej (Boldogasszony köve) nie wolno łamać gałęzi, zdzierać kory ani odłupywać i zabierać kamieni. *Usiąść wolno.*",
+    "🔭 Na łące nad wsią stoi [wieża widokowa Kis-Dél](https://www.google.com/maps/search/?api=1&query=48.0728442,20.6263744). Prowadzi do niej polna droga, a z góry całe Góry Bukowe są wasze.",
+    "🇵🇱 Jedno ze źródeł turystycznych wspomina, że wśród pierwszych mieszkańców byli też polscy dmuchacze szkła."
+   ]
+  },
+  "en": {
+   "name": "Bükkszentkereszt",
+   "title": "Where even the Virgin Mary sat down for a bit",
+   "story": [
+    "Legend has it that the Virgin Mary passed this way, grew tired and rested on a stone in the forest. The stone took on the shape of her seat. Many people have come here for healing ever since, above all women hoping for a child.",
+    "The truth isn’t bad either: the village was only founded in 1755, for the workers of a glassworks, and pilgrims on their way to Kács used to rest by this stone. *Maybe it really does heal. Maybe it just helps that we finally sit down.*",
+    "This was also the home of Uncle Gyuri, György Szabó, the famous herbalist of the Bükk. He learned about herbs from his grandmother and lived to be 94. *Herbal tea needs no better advertisement.*",
+    "Today a garden shaped like a linden leaf preserves what he knew: about 150 herbs and a lavender maze."
+   ],
+   "why": "Because here even doing nothing counts as a cure.",
+   "knowTitle": "Good to know",
+   "know": [
+    "🌿 Uncle Gyuri’s [herb garden](https://www.gyorgytea.hu/gyuri-bacsi-gyogynovenykertje/gyuri-bacsi-gyogynovenykertje/) charges admission and is open from May to autumn. Check the opening hours before you set off.",
+    "🪨 At Our Lady’s Stone (Boldogasszony köve) you must not break branches, strip bark, or chip and take away the stones. *Sitting down is allowed.*",
+    "🔭 The [Kis-Dél lookout tower](https://www.google.com/maps/search/?api=1&query=48.0728442,20.6263744) stands in the meadow above the village. A dirt track leads up to it, and from the top the whole Bükk is yours.",
+    "🇵🇱 One tourist source mentions Polish glassblowers among the first villagers."
+   ]
+  }
+ },
+ {
+  "id": "repashuta",
+  "region": "bukk",
+  "day": 2,
+  "go": "R%C3%A9p%C3%A1shuta",
+  "photos": [
+   "repashuta"
+  ],
+  "hu": {
+   "name": "Répáshuta",
+   "title": "A föld alól egyenesen a csillagokig",
+   "story": [
+    "Gyerekkoromban sokszor jártunk ide. Kép nem maradt róla, csak emlék, úgyhogy ezt is el kell hinnetek nekem.",
+    "A falu egy üveghuta mellett született 1790 körül, a Gyertyán-völgyben. Amikor az üveggyártás megszűnt, a lakók lassan átköltöztek a mostani völgybe. *Itt nem az emberek mentek haza a faluba, hanem a falu ment utánuk.*",
+    "Innen nagyjából egy kilométer séta a Balla-barlang. 1909-ben Hillebrand Jenő régész egy ősember kisgyermek koponyáját találta meg benne. Nagy, tágas terem, lámpával bárki bemehet.",
+    "Répáshutát minden oldalról a Bükk öleli körül. Nincs tömeg, nincs hangzavar, csak erdő, akármerre nézel. Olyan, mintha a hegy eldugta volna magának.",
+    "Aztán nézzetek fel! Itt áll a Bükki Csillagda, planetáriummal és távcsövekkel, egy olyan erdő közepén, ahol este tényleg sötét van. (Máshol a sötét hiba, itt látnivaló.) *Egy délután alatt az ősembertől az űrig. Budapesten ennyi idő alatt parkolóhelyet se találsz.*"
+   ],
+   "why": "Mert ez egy egész falunyi hegyi menedék. A turistabuszok nem találták meg, *és mi sem mondjuk el nekik.*",
+   "knowTitle": "Jó tudni",
+   "know": [
+    "🔦 A Balla-barlang szabadon látogatható, de lámpa kell hozzá.",
+    "🔭 A [Bükki Csillagda](https://www.bukkicsillagda.hu/hu/nyitvatartas) nem minden nap van nyitva, viszont néha esti program is van.",
+    "🏠 A faluban tájház is van, ha a barlang és az űr közé beférne még egy kis történelem."
+   ]
+  },
+  "pl": {
+   "name": "Répáshuta",
+   "title": "Spod ziemi prosto do gwiazd",
+   "story": [
+    "W dzieciństwie często tu bywaliśmy. Zdjęć nie mam, zostały tylko wspomnienia, więc tym razem też musicie mi uwierzyć na słowo.",
+    "Wieś powstała około 1790 roku przy hucie szkła, w dolinie Gyertyán. Kiedy huta przestała działać, mieszkańcy powoli przenieśli się do dzisiejszej doliny. *Tutaj to nie ludzie wracali do wsi, tylko wieś poszła za ludźmi.*",
+    "Mniej więcej kilometr spaceru stąd jest jaskinia Balla. W 1909 roku archeolog Jenő Hillebrand znalazł w niej czaszkę małego dziecka z epoki kamienia. To duża, przestronna sala, z latarką może wejść każdy.",
+    "Góry Bukowe otaczają Répáshutę ze wszystkich stron. Nie ma tłumu, nie ma hałasu, tylko las, gdziekolwiek spojrzysz. Jakby góra schowała ją dla siebie.",
+    "A potem spójrzcie w górę! Stoi tu obserwatorium Bükki Csillagda, z planetarium i teleskopami, w środku lasu, w którym wieczorem naprawdę jest ciemno. (Gdzie indziej ciemność to awaria, tutaj to atrakcja.) *W jedno popołudnie od jaskiniowca do kosmosu. W Budapeszcie w tym czasie nie znajdziesz nawet miejsca do parkowania.*"
+   ],
+   "why": "Bo to schronisko górskie wielkości całej wsi. Autokary z turystami jeszcze tu nie trafiły, *a my im nie powiemy.*",
+   "knowTitle": "Warto wiedzieć",
+   "know": [
+    "🔦 Do jaskini Balla można wejść swobodnie, ale potrzebna jest latarka.",
+    "🔭 [Obserwatorium](https://www.bukkicsillagda.hu/hu/nyitvatartas) nie jest otwarte codziennie, za to czasem mają też program wieczorny.",
+    "🏠 We wsi jest też izba regionalna, gdyby między jaskinią a kosmosem zmieściło się jeszcze trochę historii."
+   ]
+  },
+  "en": {
+   "name": "Répáshuta",
+   "title": "From under the ground straight to the stars",
+   "story": [
+    "We came here a lot when I was a child. No photos have survived, only memories, so you’ll have to take my word for this one, too.",
+    "The village was born beside a glassworks around 1790, in the Gyertyán valley. When glassmaking ended, the people slowly moved over to the present valley. *Here it wasn’t the people who went home to the village, it was the village that followed the people.*",
+    "Balla Cave is about a kilometre’s walk from here. In 1909 the archaeologist Jenő Hillebrand found the skull of a small Stone Age child in it. It is one big, roomy chamber, and anyone with a torch can go in.",
+    "The Bükk hugs Répáshuta from every side. No crowds, no noise, just forest wherever you look. As if the hills had hidden it away for themselves.",
+    "Then look up! The Bükk Observatory stands here, with a planetarium and telescopes, in the middle of a forest where it really does get dark at night. (Elsewhere darkness is a fault; here it’s an attraction.) *From cavemen to outer space in one afternoon. In Budapest you wouldn’t even find a parking space in that time.*"
+   ],
+   "why": "Because it’s a mountain hut the size of a whole village. The tour buses haven’t found it, *and we’re not telling them.*",
+   "knowTitle": "Good to know",
+   "know": [
+    "🔦 You can walk into Balla Cave freely, but you’ll need a torch.",
+    "🔭 The [observatory](https://www.bukkicsillagda.hu/hu/nyitvatartas) isn’t open every day, but sometimes there’s an evening programme, too.",
+    "🏠 There’s also a village museum house, in case you can fit a little more history in between the cave and outer space."
+   ]
+  }
+ },
+ {
+  "id": "az-ut",
+  "region": "bukk",
+  "day": 2,
+  "go": "Fels%C5%91t%C3%A1rk%C3%A1ny&origin=Lillaf%C3%BCred",
+  "photos": [
+   "az-ut",
+   "lombok"
+  ],
+  "hu": {
+   "name": "Az út",
+   "title": "Lillafüred és Felsőtárkány között: az út, amit nem fogsz elfelejteni",
+   "story": [
+    "Erről az útról nincs képem. Akkor még nem volt fedélzeti kamera az autóban, így nektek kell elképzelnetek.",
+    "Kanyar kanyart követ. A fák a fejed fölött összeborulnak, mintha zöld alagútban mennél. Aztán az egyik kanyarban egyszer csak kinyílik az erdő, és lelátsz a Bükk lábáig. Mire felkiáltanál, már megint fák között vagy.",
+    "Mi egy Peugeot 3008-cal mentünk, elhúzott panorámatetővel. Ha nektek is van ilyen, itt derül ki, miért fizettetek érte.",
+    "*A sofőr az utat nézze, a többiek az eget. Visszafelé cseréljetek!*"
+   ],
+   "why": "Mert ezen az úton nem az a kérdés, mikor értek oda.",
+   "knowTitle": "Jó tudni",
+   "know": [
+    "🪨 Felsőtárkány határában, a szurdok-sziklánál kőomlás miatt le van zárva az út egy darabja (2026 végén még így volt). Ne forduljatok vissza! Mellette egy rövid, aszfaltozott kerülő visz tovább. [Itt van a térképen](https://www.google.com/maps/search/?api=1&query=47.98282,20.44008).",
+    "🐢 Lassan menjetek: sok a kanyar, és kerékpárosok, motorosok is járnak erre.",
+    "❄️ Télen indulás előtt nézzétek meg, járható-e.",
+    "🪧 *Magyarországon még a szikla is azt mondja: itt fordulj le!*"
+   ]
+  },
+  "pl": {
+   "name": "Droga",
+   "title": "Z Lillafüred do Felsőtárkány: droga, której nie zapomnisz",
+   "story": [
+    "Tej drogi nie mam na zdjęciach. Nie było wtedy jeszcze kamery w aucie, więc musicie ją sobie wyobrazić.",
+    "Zakręt za zakrętem. Drzewa schodzą się nad głową, jakbyś jechał zielonym tunelem. A potem na jednym z zakrętów las nagle się otwiera i widać wszystko aż do podnóża gór. Zanim zdążysz krzyknąć z zachwytu, znów jesteś między drzewami.",
+    "My jechaliśmy Peugeotem 3008 z odsłoniętym dachem panoramicznym. Jeśli też taki macie, tutaj wreszcie zrozumiecie, za co zapłaciliście.",
+    "*Kierowca patrzy na drogę, reszta w niebo. W drodze powrotnej zamiana!*"
+   ],
+   "why": "Bo na tej drodze nikt nie pyta, kiedy będziemy na miejscu.",
+   "knowTitle": "Warto wiedzieć",
+   "know": [
+    "🪨 Tuż przed Felsőtárkány, przy skałach wąwozu, kawałek drogi jest zamknięty, bo osypały się kamienie (tak było jeszcze pod koniec 2026 roku). Nie zawracajcie! Obok prowadzi krótki asfaltowy objazd. [Tu jest na mapie](https://www.google.com/maps/search/?api=1&query=47.98282,20.44008).",
+    "🐢 Jedźcie powoli: dużo zakrętów, a do tego rowerzyści i motocykliści.",
+    "❄️ Zimą przed wyjazdem sprawdźcie, czy droga jest przejezdna.",
+    "🪧 *Na Węgrzech nawet skała mówi: skręć tutaj!*"
+   ]
+  },
+  "en": {
+   "name": "The road",
+   "title": "From Lillafüred to Felsőtárkány: the road you won’t forget",
+   "story": [
+    "I have no photo of this road. We didn’t have a dashcam in the car back then, so you’ll have to imagine it.",
+    "One bend follows another. The trees lean together above your head as if you were driving through a green tunnel. Then, on one of the bends, the forest suddenly opens up and you can see all the way down to the foot of the hills. Before you can shout, you’re back among the trees.",
+    "We drove it in a Peugeot 3008 with the panoramic roof uncovered. If you have one too, this is where you find out what you paid for.",
+    "*The driver watches the road, everyone else watches the sky. Swap on the way back!*"
+   ],
+   "why": "Because on this road nobody asks when you’ll get there.",
+   "knowTitle": "Good to know",
+   "know": [
+    "🪨 Just outside Felsőtárkány, by the rocks of the gorge, a short stretch of the road is closed because of a rockfall (still the case at the end of 2026). Don’t turn back! A short paved detour runs right beside it. [Here it is on the map](https://www.google.com/maps/search/?api=1&query=47.98282,20.44008).",
+    "🐢 Take it slowly: there are plenty of bends, and cyclists and motorcyclists use this road, too.",
+    "❄️ In winter, check that it’s passable before you set off.",
+    "🪧 *In Hungary even the rocks say: turn off here!*"
+   ]
+  }
+ },
+ {
+  "id": "felsotarkany",
+  "region": "bukk",
+  "day": 2,
+  "go": "Fels%C5%91t%C3%A1rk%C3%A1nyi-t%C3%B3",
+  "photos": [
+   "tarkany-csonak",
+   "tarkany-to",
+   "tarkany-kigyo",
+   "tarkany-felhok",
+   "tarkany-kopark"
+  ],
+  "hu": {
+   "name": "Felsőtárkány",
+   "title": "Ahol az út végén kifújod magad",
+   "story": [
+    "Az út után az ember leül egy tó mellé, és egy darabig nem szól semmit. Erre való ez a hely.",
+    "A tavat a Szikla-forrás táplálja, a 18. században duzzasztották fel, hogy legyen vizük a malmoknak. *A malmok eltűntek, a tó maradt. A Bükkben úgy látszik, ez így szokás.*",
+    "Minket egy kígyó fogadott. Kijött a sétányra, körülnézett, és visszament úszni. Szerintem ő is csak pihenni jött.",
+    "Akinek a nap végén is van ereje, a tó partján via ferrata-felszerelést bérelhet, és felmászhat a sziklára. Akinek nincs, leül a partra, és nézi, ahogy mások másznak. *Ez is sport.*"
+   ],
+   "more": [
+    "Az erdőben egykor karthauzi szerzetesek éltek, a völgyüket Segedelem völgyének hívták. A 16. században, a törökök elől elhagyták a kolostort. A romjaira 1929–30-ban bukkantak rá, **amikor azt az utat építették, amelyen idáig jöttetek**."
+   ],
+   "why": "Mert egy ilyen út után nem lehet csak úgy hazamenni.",
+   "knowTitle": "Jó tudni",
+   "know": [
+    "🚂 Az [erdei kisvasút](https://www.egererdo.hu/erdei-vasutak) a tó mellől is indul, szezonban. Nézzétek meg a menetrendet!",
+    "🧗 A [via ferratához](https://tarkanyferrata.hu/index.php/szolgaltatasok/) a tóparti faházaknál lehet felszerelést bérelni.",
+    "🅿️ A via ferrata melletti parkoló a források szerint ingyenes, de nyáron gyorsan megtelik."
+   ]
+  },
+  "pl": {
+   "name": "Felsőtárkány",
+   "title": "Tu, na końcu drogi, łapie się oddech",
+   "story": [
+    "Po takiej drodze człowiek siada nad jeziorem i przez chwilę nic nie mówi. Właśnie do tego jest to miejsce.",
+    "Jezioro zasila źródło Szikla-forrás. Spiętrzono je w XVIII wieku, żeby młyny miały wodę. *Młyny zniknęły, jezioro zostało. W Górach Bukowych to chyba taki zwyczaj.*",
+    "Nas przywitał wąż. Wyszedł na ścieżkę, rozejrzał się i wrócił popływać. Myślę, że on też przyszedł tylko odpocząć.",
+    "Kto pod koniec dnia ma jeszcze siłę, może nad jeziorem wypożyczyć sprzęt na via ferratę i wspiąć się na skałę. Kto nie ma, siada na brzegu i patrzy, jak wspinają się inni. *To też sport.*"
+   ],
+   "more": [
+    "W tutejszym lesie mieszkali kiedyś kartuzi, a ich dolinę nazywano Doliną Pomocy. W XVI wieku opuścili klasztor, uciekając przed Turkami. Na jego ruiny natrafiono w latach 1929–1930, **kiedy budowano drogę, którą tu przyjechaliście**."
+   ],
+   "why": "Bo po takiej drodze nie da się tak po prostu wrócić do domu.",
+   "knowTitle": "Warto wiedzieć",
+   "know": [
+    "🚂 [Leśna kolejka](https://www.egererdo.hu/erdei-vasutak) w sezonie odjeżdża także znad jeziora. Sprawdźcie rozkład!",
+    "🧗 Sprzęt na [via ferratę](https://tarkanyferrata.hu/index.php/szolgaltatasok/) można wypożyczyć w drewnianych domkach nad jeziorem.",
+    "🅿️ Parking przy via ferracie jest według naszych źródeł bezpłatny, ale latem szybko się zapełnia."
+   ]
+  },
+  "en": {
+   "name": "Felsőtárkány",
+   "title": "Where you catch your breath at the end of the road",
+   "story": [
+    "After a road like that you sit down by a lake and say nothing for a while. That is what this place is for.",
+    "The lake is fed by the Szikla spring. It was dammed in the 18th century to give the mills their water. *The mills disappeared, the lake stayed. That seems to be the custom in the Bükk.*",
+    "We were welcomed by a snake. It came out onto the path, had a look around and went back for a swim. I think it was only there for a rest, too.",
+    "If you still have some energy at the end of the day, you can hire via ferrata gear by the lake and climb the rock. If you don’t, sit on the shore and watch the others climb. *That’s a sport, too.*"
+   ],
+   "more": [
+    "Carthusian monks once lived in this forest, in what was called the Valley of Help. They abandoned the monastery in the 16th century, fleeing the Ottomans. Its ruins were found in 1929–30, **when they were building the very road that brought you here**."
+   ],
+   "why": "Because after a road like that you can’t simply go home.",
+   "knowTitle": "Good to know",
+   "know": [
+    "🚂 In season, the [forest railway](https://www.egererdo.hu/erdei-vasutak) also leaves from beside the lake. Check the timetable!",
+    "🧗 You can hire gear for the [via ferrata](https://tarkanyferrata.hu/index.php/szolgaltatasok/) at the wooden cabins by the lake.",
+    "🅿️ According to our sources the car park by the via ferrata is free, but it fills up quickly in summer."
+   ]
+  }
  }
 ];
 // A képek mérete, leírása (alt) és képaláírása (cap) nyelvenként. big: van élesebb, …-nagy.webp változat is, ez csak nagyításkor töltődik le.
@@ -1910,6 +2360,584 @@ const PHOTOS = {
   "en": {
    "alt": "Wide view from the tower: wooded slope, the plain in the distance, the gravel car park below",
    "cap": "The view. That’s the car park below, it doesn’t get any closer."
+  }
+ },
+ "ujmassa-koho": {
+  "w": 1600,
+  "h": 900,
+  "small": 800,
+  "hu": {
+   "alt": "Kőből rakott, szögletes régi kohó egy erdei tisztáson, felülről",
+   "cap": "A kohó, ami miatt minden elkezdődött"
+  },
+  "pl": {
+   "alt": "Stary kamienny piec hutniczy na leśnej polanie, widziany z góry",
+   "cap": "Piec, od którego wszystko się zaczęło"
+  },
+  "en": {
+   "alt": "Old square stone furnace in a forest clearing, seen from above",
+   "cap": "The furnace that started it all"
+  }
+ },
+ "ujmassa-vizikerek": {
+  "w": 1600,
+  "h": 900,
+  "small": 800,
+  "hu": {
+   "alt": "Fa vízikerék egy sötétbarna deszkaépület oldalán, mellette fakorlát",
+   "cap": "A vízikerék. A tábla szerint a korlátra mászni életveszélyes."
+  },
+  "pl": {
+   "alt": "Drewniane koło wodne przy ciemnobrązowym budynku z desek",
+   "cap": "Koło wodne. Tablica ostrzega, że wspinanie się na barierkę grozi śmiercią."
+  },
+  "en": {
+   "alt": "Wooden waterwheel on the side of a dark brown timber building",
+   "cap": "The waterwheel. The sign says climbing the railing is life-threatening."
+  }
+ },
+ "ujmassa-muhely": {
+  "w": 1600,
+  "h": 900,
+  "small": 800,
+  "hu": {
+   "alt": "Régi kovácsműhely három kovácsfigurával, üllőkkel és fogókkal, hátul egy fűnyíró",
+   "cap": "Három kovács és egy fűnyíró"
+  },
+  "pl": {
+   "alt": "Stara kuźnia z trzema figurami kowali, kowadłami i szczypcami, w głębi kosiarka",
+   "cap": "Trzech kowali i jedna kosiarka"
+  },
+  "en": {
+   "alt": "Old smithy with three blacksmith figures, anvils and tongs, a lawnmower at the back",
+   "cap": "Three blacksmiths and a lawnmower"
+  }
+ },
+ "ujmassa-szarvasbogar": {
+  "w": 1600,
+  "h": 900,
+  "small": 800,
+  "hu": {
+   "alt": "Szarvasbogár alakú öntöttvas csizmahúzó egy múzeumi tárlóban",
+   "cap": "Szarvasbogár, foglalkozása: csizmahúzó"
+  },
+  "pl": {
+   "alt": "Żeliwny przyrząd do ściągania butów w kształcie jelonka rogacza w muzealnej gablocie",
+   "cap": "Jelonek rogacz, z zawodu ściągacz butów"
+  },
+  "en": {
+   "alt": "Cast-iron bootjack in the shape of a stag beetle in a museum case",
+   "cap": "A stag beetle, bootjack by profession"
+  }
+ },
+ "ujmassa-modell": {
+  "w": 1600,
+  "h": 900,
+  "small": 800,
+  "hu": {
+   "alt": "A kohó makettje a múzeumban, körülötte gerendák és apró udvar",
+   "cap": "A kohó kicsiben, a múzeumban"
+  },
+  "pl": {
+   "alt": "Makieta pieca w muzeum, wokół belki i małe podwórze",
+   "cap": "Piec w miniaturze, w muzeum"
+  },
+  "en": {
+   "alt": "Model of the furnace in the museum, with beams and a tiny yard around it",
+   "cap": "The furnace in miniature, in the museum"
+  }
+ },
+ "hamori-csonakok": {
+  "w": 1600,
+  "h": 900,
+  "small": 800,
+  "hu": {
+   "alt": "Színes evezős csónakok a zöld vizű tavon, kétoldalt faágak",
+   "cap": "Délutáni műszak a tavon"
+  },
+  "pl": {
+   "alt": "Kolorowe łódki wiosłowe na zielonym jeziorze, po bokach gałęzie",
+   "cap": "Popołudniowa zmiana na jeziorze"
+  },
+  "en": {
+   "alt": "Colourful rowing boats on a green lake, framed by branches",
+   "cap": "The afternoon shift on the lake"
+  }
+ },
+ "hamori-tukor": {
+  "w": 1600,
+  "h": 900,
+  "small": 800,
+  "hu": {
+   "alt": "Zöld víztükör, benne az erdős, sziklás hegyoldal tükörképe",
+   "cap": "A hegy itt kétszer van meg"
+  },
+  "pl": {
+   "alt": "Zielona tafla jeziora, w której odbija się zalesione, skaliste zbocze",
+   "cap": "Tutaj góra jest w dwóch egzemplarzach"
+  },
+  "en": {
+   "alt": "Green lake surface reflecting the rocky, wooded hillside",
+   "cap": "Here you get the hill twice"
+  }
+ },
+ "hamori-palota": {
+  "w": 1600,
+  "h": 900,
+  "small": 800,
+  "hu": {
+   "alt": "Sárga csónak a tavon, a lombok között a palota tornya látszik",
+   "cap": "Keressétek a palotát a levelek között"
+  },
+  "pl": {
+   "alt": "Żółta łódka na jeziorze, między liśćmi widać wieżę pałacu",
+   "cap": "Znajdźcie pałac między liśćmi"
+  },
+  "en": {
+   "alt": "Yellow boat on the lake, the palace tower showing through the leaves",
+   "cap": "Find the palace among the leaves"
+  }
+ },
+ "zsofia-kilato": {
+  "w": 1440,
+  "h": 810,
+  "small": 800,
+  "hu": {
+   "alt": "Erdős hegytető, a fák fölött egy kilátótorony teteje látszik",
+   "cap": "A Zsófia-kilátó, ahogy mi láttuk: lentről"
+  },
+  "pl": {
+   "alt": "Zalesiony szczyt, nad drzewami widać czubek wieży widokowej",
+   "cap": "Wieża Zsófia tak, jak ją widzieliśmy: z dołu"
+  },
+  "en": {
+   "alt": "Wooded hilltop with the top of a lookout tower above the trees",
+   "cap": "The Zsófia tower as we saw it: from below"
+  }
+ },
+ "lillafured-palota": {
+  "w": 1600,
+  "h": 900,
+  "small": 800,
+  "hu": {
+   "alt": "Kastélyszerű szálloda zöld tetejű toronnyal, előtte autók",
+   "cap": "A palota. Az autók nem a korszakból valók."
+  },
+  "pl": {
+   "alt": "Hotel przypominający zamek, z wieżą o zielonym dachu, przed nim samochody",
+   "cap": "Pałac. Samochody nie są z epoki."
+  },
+  "en": {
+   "alt": "Castle-like hotel with a green-roofed tower, cars in front",
+   "cap": "The palace. The cars are not from the period."
+  }
+ },
+ "lillafured-varfal": {
+  "w": 1600,
+  "h": 900,
+  "small": 800,
+  "hu": {
+   "alt": "Magas kőfal kerek bástyával, mögötte a szálloda tornya",
+   "cap": "Várfal, ami sosem látott ostromot"
+  },
+  "pl": {
+   "alt": "Wysoki kamienny mur z okrągłą basztą, za nim wieża hotelu",
+   "cap": "Mury, które nigdy nie widziały oblężenia"
+  },
+  "en": {
+   "alt": "High stone wall with a round bastion, the hotel tower behind it",
+   "cap": "Castle walls that never saw a siege"
+  }
+ },
+ "lillafured-fuggokert": {
+  "w": 1600,
+  "h": 900,
+  "small": 800,
+  "hu": {
+   "alt": "Tarka, mintás virágágyás a függőkertben, körülötte sétány",
+   "cap": "A függőkert. Valakinek ezt mind locsolnia kell."
+  },
+  "pl": {
+   "alt": "Kolorowy, wzorzysty kwietnik w wiszących ogrodach, wokół alejka",
+   "cap": "Wiszące ogrody. Ktoś to wszystko musi podlewać."
+  },
+  "en": {
+   "alt": "Colourful patterned flower bed in the hanging gardens, with a path around it",
+   "cap": "The hanging gardens. Somebody has to water all this."
+  }
+ },
+ "lillafured-vizeses": {
+  "w": 1125,
+  "h": 2000,
+  "small": 600,
+  "hu": {
+   "alt": "Magas, vékony vízesés zuhan le egy mohás sziklafalon",
+   "cap": "A vízesés, amit ide kellett terelni"
+  },
+  "pl": {
+   "alt": "Wysoki, wąski wodospad na omszałej skale",
+   "cap": "Wodospad, który trzeba było tu skierować"
+  },
+  "en": {
+   "alt": "Tall, thin waterfall running down a mossy rock face",
+   "cap": "The waterfall that had to be led here"
+  }
+ },
+ "lillafured-patak": {
+  "w": 1125,
+  "h": 2000,
+  "small": 600,
+  "hu": {
+   "alt": "Kőmederben futó patak kis zúgókkal a fák alatt",
+   "cap": "A patak, mielőtt híres lesz"
+  },
+  "pl": {
+   "alt": "Potok w kamiennym korycie z małymi progami, pod drzewami",
+   "cap": "Potok, zanim stanie się sławny"
+  },
+  "en": {
+   "alt": "Stream running over small steps in a stone channel under the trees",
+   "cap": "The stream before it becomes famous"
+  }
+ },
+ "lillafured-kisvasut": {
+  "w": 1600,
+  "h": 900,
+  "small": 800,
+  "hu": {
+   "alt": "Vasúti híd betonlábakon a zöld erdőben",
+   "cap": "A lillafüredi kisvasút hídja az erdőben"
+  },
+  "pl": {
+   "alt": "Most kolejowy na betonowych filarach w zielonym lesie",
+   "cap": "Most leśnej kolejki z Lillafüred"
+  },
+  "en": {
+   "alt": "Railway bridge on concrete pillars in a green forest",
+   "cap": "The Lillafüred forest railway’s bridge in the woods"
+  }
+ },
+ "lillafured-kapu": {
+  "w": 1600,
+  "h": 900,
+  "small": 800,
+  "hu": {
+   "alt": "Boltíves kőkapu csapóráccsal, mögötte napsütötte sétány",
+   "cap": "A kapu, amin mindenki átjut ostrom nélkül"
+  },
+  "pl": {
+   "alt": "Kamienna brama z kratą, za nią słoneczna alejka",
+   "cap": "Brama, przez którą każdy przejdzie bez oblężenia"
+  },
+  "en": {
+   "alt": "Arched stone gate with a portcullis, a sunny path beyond",
+   "cap": "The gate everyone gets through without a siege"
+  }
+ },
+ "lillafured-barlang": {
+  "w": 1600,
+  "h": 900,
+  "small": 800,
+  "hu": {
+   "alt": "Kőfal „Szent István-barlang” felirattal, mellette rácsos kapu",
+   "cap": "A Szent István-barlang bejárata"
+  },
+  "pl": {
+   "alt": "Kamienny mur z napisem „Szent István-barlang”, obok zakratowana brama",
+   "cap": "Wejście do Jaskini Świętego Stefana"
+  },
+  "en": {
+   "alt": "Stone wall with the words “Szent István-barlang” beside a barred gate",
+   "cap": "The entrance to St Stephen’s Cave"
+  }
+ },
+ "szentkereszt-falu": {
+  "w": 1600,
+  "h": 900,
+  "small": 800,
+  "hu": {
+   "alt": "Piros tetős falu a dombok között, elöl száraz fűvel borított rét",
+   "cap": "Bükkszentkereszt a rétről"
+  },
+  "pl": {
+   "alt": "Wieś z czerwonymi dachami między wzgórzami, z przodu łąka z suchą trawą",
+   "cap": "Bükkszentkereszt widziany z łąki"
+  },
+  "en": {
+   "alt": "Red-roofed village among the hills, a meadow of dry grass in front",
+   "cap": "Bükkszentkereszt from the meadow"
+  }
+ },
+ "szentkereszt-tabla": {
+  "w": 1600,
+  "h": 900,
+  "small": 800,
+  "hu": {
+   "alt": "Faragott fa útjelző: Boldogasszony-köve",
+   "cap": "Itt forduljatok le. A szó szoros értelmében."
+  },
+  "pl": {
+   "alt": "Rzeźbiony drewniany drogowskaz: Boldogasszony-köve",
+   "cap": "Tu skręćcie. Dosłownie."
+  },
+  "en": {
+   "alt": "Carved wooden signpost: Boldogasszony-köve",
+   "cap": "Turn off here. Quite literally."
+  }
+ },
+ "szentkereszt-kovek": {
+  "w": 1600,
+  "h": 900,
+  "small": 800,
+  "hu": {
+   "alt": "Nagy, repedezett sziklák az erdő közepén",
+   "cap": "Boldogasszony köve"
+  },
+  "pl": {
+   "alt": "Duże, spękane skały w środku lasu",
+   "cap": "Kamień Matki Bożej"
+  },
+  "en": {
+   "alt": "Large, cracked rocks in the middle of the forest",
+   "cap": "Our Lady’s Stone"
+  }
+ },
+ "szentkereszt-kapolna": {
+  "w": 1125,
+  "h": 2000,
+  "small": 600,
+  "hu": {
+   "alt": "Két ember háttal áll egy fatetős kis kápolna előtt, bent Mária-szobor és virágok",
+   "cap": "Itt mindenki elcsendesedik egy percre"
+  },
+  "pl": {
+   "alt": "Dwie osoby stoją tyłem przed małą drewnianą kapliczką z figurą Maryi i kwiatami",
+   "cap": "Tutaj każdy na chwilę milknie"
+  },
+  "en": {
+   "alt": "Two people seen from behind at a small wooden shrine with a statue of Mary and flowers",
+   "cap": "Everyone goes quiet here for a minute"
+  }
+ },
+ "szentkereszt-szobor": {
+  "w": 1125,
+  "h": 2000,
+  "small": 600,
+  "hu": {
+   "alt": "Fából faragott Mária-szobor a gyermek Jézussal, körülötte virágok",
+   "cap": "Mária, fából faragva"
+  },
+  "pl": {
+   "alt": "Drewniana rzeźba Maryi z Dzieciątkiem, wokół kwiaty",
+   "cap": "Maryja wyrzeźbiona w drewnie"
+  },
+  "en": {
+   "alt": "Carved wooden statue of Mary with the infant Jesus, surrounded by flowers",
+   "cap": "Mary, carved in wood"
+  }
+ },
+ "szentkereszt-pad": {
+  "w": 1600,
+  "h": 900,
+  "small": 800,
+  "hu": {
+   "alt": "Faragott fapad: „Szűz Mária égi fénye gyógyít e ligetben”",
+   "cap": "„Szűz Mária égi fénye gyógyít e ligetben.” A kabát nem a legenda része."
+  },
+  "pl": {
+   "alt": "Rzeźbiona drewniana ławka z węgierskim napisem i wizerunkiem Maryi",
+   "cap": "„Niebiański blask Maryi uzdrawia w tym gaju”. Kurtka nie należy do legendy."
+  },
+  "en": {
+   "alt": "Carved wooden bench with a Hungarian inscription and a portrait of Mary",
+   "cap": "“The heavenly light of the Virgin Mary heals in this grove.” The jacket is not part of the legend."
+  }
+ },
+ "szentkereszt-bukk": {
+  "w": 1600,
+  "h": 900,
+  "small": 800,
+  "hu": {
+   "alt": "Erdős hegyek hosszú sora felhős ég alatt",
+   "cap": "Erdő, erdő, és mögötte még egy kis erdő"
+  },
+  "pl": {
+   "alt": "Długi szereg zalesionych gór pod zachmurzonym niebem",
+   "cap": "Las, las, a za nim jeszcze trochę lasu"
+  },
+  "en": {
+   "alt": "A long line of wooded hills under a cloudy sky",
+   "cap": "Forest, forest, and behind it a little more forest"
+  }
+ },
+ "szentkereszt-kilato": {
+  "w": 1125,
+  "h": 2000,
+  "small": 600,
+  "hu": {
+   "alt": "Fából épült kilátótorony egy réten, nagy fehér felhők előtt",
+   "cap": "A Kis-Dél kilátó"
+  },
+  "pl": {
+   "alt": "Drewniana wieża widokowa na łące na tle białych chmur",
+   "cap": "Wieża widokowa Kis-Dél"
+  },
+  "en": {
+   "alt": "Wooden lookout tower in a meadow against big white clouds",
+   "cap": "The Kis-Dél lookout tower"
+  }
+ },
+ "szentkereszt-osveny": {
+  "w": 1125,
+  "h": 2000,
+  "small": 600,
+  "hu": {
+   "alt": "Kitaposott földút visz fel a füves domboldalon",
+   "cap": "Ennyi választ el a kilátástól"
+  },
+  "pl": {
+   "alt": "Wydeptana ścieżka prowadzi w górę trawiastego zbocza",
+   "cap": "Tyle was dzieli od widoku"
+  },
+  "en": {
+   "alt": "Worn dirt track leading up a grassy hillside",
+   "cap": "This is all that stands between you and the view"
+  }
+ },
+ "az-ut": {
+  "svg": true,
+  "w": 800,
+  "h": 560,
+  "hu": {
+   "alt": "Rajz: kilátás egy autó panorámatetején át, a fák lombja körbefogja a kék eget",
+   "cap": "Rajz: ezt látják a hátsó ülésről"
+  },
+  "pl": {
+   "alt": "Rysunek: widok przez panoramiczny dach auta, korony drzew otaczają błękitne niebo",
+   "cap": "Rysunek: tak to wygląda z tylnego siedzenia"
+  },
+  "en": {
+   "alt": "Drawing: view through a car’s panoramic roof, treetops around a patch of blue sky",
+   "cap": "Drawing: the view from the back seat"
+  }
+ },
+ "lombok": {
+  "w": 1600,
+  "h": 900,
+  "small": 800,
+  "hu": {
+   "alt": "Zöld lombok alulról fényképezve, középen egy darab ég",
+   "cap": "Ez a kép nem az úton készült, hanem Bükkszentkereszten. De fölötte is pont ilyen."
+  },
+  "pl": {
+   "alt": "Zielone korony drzew sfotografowane z dołu, w środku kawałek nieba",
+   "cap": "To zdjęcie jest z Bükkszentkereszt, a nie z drogi. Ale nad drogą jest dokładnie tak samo."
+  },
+  "en": {
+   "alt": "Green treetops photographed from below, a patch of sky in the middle",
+   "cap": "This photo was taken in Bükkszentkereszt, not on the road. But it looks just like this above the road, too."
+  }
+ },
+ "repashuta": {
+  "svg": true,
+  "w": 800,
+  "h": 560,
+  "hu": {
+   "alt": "Rajz: csillagos ég egy barlang szájából nézve, lent kis falu és egy csillagvizsgáló kupolája",
+   "cap": "Rajz: így maradt meg bennem, egy kis ráadással"
+  },
+  "pl": {
+   "alt": "Rysunek: gwiaździste niebo widziane z jaskini, w dole mała wieś i kopuła obserwatorium",
+   "cap": "Rysunek: tak to zapamiętałem, z małym dodatkiem"
+  },
+  "en": {
+   "alt": "Drawing: starry sky seen from a cave mouth, a small village and an observatory dome below",
+   "cap": "Drawing: how I remember it, with a little extra"
+  }
+ },
+ "tarkany-csonak": {
+  "w": 1600,
+  "h": 900,
+  "small": 800,
+  "hu": {
+   "alt": "Kék csónak egy zöld vizű tó partján",
+   "cap": "Kék csónak, zöld víz, semmi dolgunk"
+  },
+  "pl": {
+   "alt": "Niebieska łódka przy brzegu zielonego jeziora",
+   "cap": "Niebieska łódka, zielona woda i nic do roboty"
+  },
+  "en": {
+   "alt": "Blue boat at the edge of a green lake",
+   "cap": "Blue boat, green water, nothing to do"
+  }
+ },
+ "tarkany-to": {
+  "w": 1600,
+  "h": 900,
+  "small": 800,
+  "hu": {
+   "alt": "Zöld tó erdős domb alatt, a fák közül egy szikla emelkedik ki",
+   "cap": "A tó, háttérben a sziklával"
+  },
+  "pl": {
+   "alt": "Zielone jezioro pod zalesionym wzgórzem, spomiędzy drzew wystaje skała",
+   "cap": "Jezioro, a w tle skała"
+  },
+  "en": {
+   "alt": "Green lake below a wooded hill, a rock rising from the trees",
+   "cap": "The lake with the rock in the background"
+  }
+ },
+ "tarkany-kigyo": {
+  "w": 960,
+  "h": 540,
+  "small": 800,
+  "hu": {
+   "alt": "Fekete kígyó kúszik a kavicsos sétányon",
+   "cap": "Az üdvözlőbizottság"
+  },
+  "pl": {
+   "alt": "Czarny wąż pełznie po żwirowej ścieżce",
+   "cap": "Komitet powitalny"
+  },
+  "en": {
+   "alt": "Black snake crossing the gravel path",
+   "cap": "The welcoming committee"
+  }
+ },
+ "tarkany-felhok": {
+  "w": 1600,
+  "h": 900,
+  "small": 800,
+  "hu": {
+   "alt": "Felhők és sötét fák tükröződnek a tó vizében",
+   "cap": "Az ég a tóban is megvan"
+  },
+  "pl": {
+   "alt": "Chmury i ciemne drzewa odbijają się w jeziorze",
+   "cap": "Niebo jest też w jeziorze"
+  },
+  "en": {
+   "alt": "Clouds and dark trees reflected in the lake",
+   "cap": "There’s sky in the lake, too"
+  }
+ },
+ "tarkany-kopark": {
+  "w": 1600,
+  "h": 900,
+  "small": 800,
+  "hu": {
+   "alt": "Nagy kövek táblácskákkal a tóparti sétány mellett",
+   "cap": "A kőpark: minden kőnek neve van"
+  },
+  "pl": {
+   "alt": "Duże kamienie z tabliczkami przy ścieżce nad jeziorem",
+   "cap": "Park skał: każdy kamień ma tu nazwę"
+  },
+  "en": {
+   "alt": "Large rocks with little plaques beside the lakeside path",
+   "cap": "The rock park: every stone has a name"
   }
  }
 };
