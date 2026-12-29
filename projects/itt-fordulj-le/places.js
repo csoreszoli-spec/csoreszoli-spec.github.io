@@ -607,6 +607,96 @@ const PLACES = [
     "ℹ️ Before stargazing at night, ask the [national park](https://www.bnpi.hu/) where it is allowed."
    ]
   }
+ },
+ {
+  "id": "tibolddaroc",
+  "region": "bukkalja",
+  "day": 2,
+  "go": "47.922478,20.624631",
+  "photos": [
+   "donat",
+   "daroc-barlangok",
+   "daroc-kilato",
+   "daroc-belso",
+   "daroc-tuzhely",
+   "daroc-panorama"
+  ],
+  "wide": "daroc-falu",
+  "hu": {
+   "name": "Tibolddaróc",
+   "title": "Hétemeletes domb",
+   "story": [
+    "Ide a pizzáért szoktunk járni, a **Royal Büfé & Bárba**. Az egyik legjobb a környéken, és ezt nem csak mi mondjuk. A falu végén viszont van egy domb, és pizza után két választás van: lefekszel, vagy felmész a kilátóba. *Mi az utóbbit szoktuk ajánlani.*",
+    "A falu szélén leteszitek a kocsit, és 600 métert sétáltok a szőlők között. *Ennyi már majdnem sport, szóval utána jár még egy szelet.*",
+    "A dombtetőn fából épült kilátó áll. Az egyik irányban az Alföld, a másikban a Bükk, alattatok a falu a templommal. Naplementére menjetek. Szent Donát, a szőlősgazdák védőszentje is ott áll, és minden este ugyanazt nézi. *Még nem unta meg.*",
+    "A domb oldala pedig lyukas. Barlanglakások vannak benne, egykor hét szinten, egymás fölött: ajtó, ablak, konyha, kőbe vájt tűzhely. *Hétemeletes ház, lift nélkül.*"
+   ],
+   "more": [
+    "1930-ban Tibolddarócnak 2439 lakosa volt, és közülük 1459 barlangban élt. Tízből hat ember! A domboldalon nem volt kút, a vizet vödörben hordták fel. A fűtés viszont olcsó volt, mert a kő tartotta a meleget. Évente többször meszeltek, és volt, ahol még mintát is hengereltek a falra.",
+    "1936-ban nagy sajtófelhajtással átadták Mikszáthfalvát: húsz új házat negyven családnak. A régi bútort nem lehetett bevinni, újat kellett csináltatni. Az adó és a fűtés is többe került, mint a barlangban. Hogy senki ne költözzön vissza, az elhagyott barlangokat a hatóság felrobbantotta.",
+    "1965-ben újabb 51 ház épült a barlanglakóknak. Akkoriban a falu tanácsának több tagja is barlangban lakott. *Ők legalább tudták, miről szavaznak.*"
+   ],
+   "why": "Mert a panoráma ingyen van, és pizza is jár mellé.",
+   "knowTitle": "Jó tudni",
+   "know": [
+    "🅿️ Kiépített parkoló a faluban nincs. Ott álltok meg, ahol hely van, és nem zavar el a tulaj.",
+    "🚗 Mi a falu szélén szoktunk megállni: 47.922478, 20.624631. Onnan 600 méter séta a kilátó, szőlők között.",
+    "⛪ A másik lehetőség a templomnál a füves rész: 47.923933, 20.631711.",
+    "🛝 A kilátónál pad, fedett asztal és játszótér is van.",
+    "⚠️ A barlanglakások régiek, több részben beomlott. Inkább kívülről nézzétek őket.",
+    "🍕 [Royal Büfé & Bár](https://maps.app.goo.gl/PQSEezxP2athMBjt6), Ábrányi út 2. A nyitvatartást indulás előtt nézzétek meg."
+   ]
+  },
+  "pl": {
+   "name": "Tibolddaróc",
+   "title": "Siedmiopiętrowe wzgórze",
+   "story": [
+    "Przyjeżdżamy tu na pizzę, do **Royal Büfé & Bár**. To jedna z najlepszych w okolicy i nie tylko my tak mówimy. Na końcu wsi jest jednak wzgórze, a po pizzy są dwie możliwości: położyć się albo wejść na wieżę widokową. *My zwykle polecamy to drugie.*",
+    "Zostawiacie auto na skraju wsi i idziecie 600 metrów między winnicami. *To już prawie sport, więc potem należy się jeszcze jeden kawałek.*",
+    "Na szczycie stoi drewniana wieża widokowa. Z jednej strony Wielka Nizina, z drugiej Góry Bukowe, pod wami wieś z kościołem. Przyjdźcie na zachód słońca. Stoi tam też święty Donat, patron winiarzy, i co wieczór patrzy na to samo. *Jeszcze mu się nie znudziło.*",
+    "A zbocze wzgórza jest dziurawe. Są w nim domy wykute w skale, dawniej na siedmiu poziomach, jeden nad drugim: drzwi, okna, kuchnia, palenisko w kamieniu. *Siedmiopiętrowy blok bez windy.*"
+   ],
+   "more": [
+    "W 1930 roku Tibolddaróc miał 2439 mieszkańców, z czego 1459 mieszkało w skale. Sześć osób na dziesięć! Na zboczu nie było studni, wodę noszono pod górę w wiadrach. Za to ogrzewanie było tanie, bo kamień trzymał ciepło. Ściany bielono kilka razy w roku, a gdzieniegdzie nanoszono na nie wałkiem nawet wzory.",
+    "W 1936 roku, z wielkim szumem w prasie, otwarto Mikszáthfalvę: dwadzieścia nowych domów dla czterdziestu rodzin. Starych mebli nie wolno było wnieść, trzeba było zamówić nowe. Podatek i ogrzewanie też kosztowały więcej niż w skale. Żeby nikt nie wrócił, władze wysadziły opuszczone jaskinie w powietrze.",
+    "W 1965 roku dla mieszkańców jaskiń zbudowano kolejnych 51 domów. W tamtym czasie w jaskiniach mieszkało też kilku członków rady wsi. *Oni przynajmniej wiedzieli, nad czym głosują.*"
+   ],
+   "why": "Bo panorama jest za darmo, a do tego jest pizza.",
+   "knowTitle": "Warto wiedzieć",
+   "know": [
+    "🅿️ We wsi nie ma urządzonego parkingu. Stajecie tam, gdzie jest miejsce i gdzie nie przegoni was właściciel.",
+    "🚗 My zatrzymujemy się na skraju wsi: 47.922478, 20.624631. Stamtąd do wieży jest 600 metrów spaceru między winnicami.",
+    "⛪ Druga możliwość to trawnik przy kościele: 47.923933, 20.631711.",
+    "🛝 Przy wieży są ławki, zadaszone stoły i plac zabaw.",
+    "⚠️ Domy w skale są stare, część się zawaliła. Lepiej oglądajcie je z zewnątrz.",
+    "🍕 [Royal Büfé & Bár](https://maps.app.goo.gl/PQSEezxP2athMBjt6), Ábrányi út 2. Przed wyjazdem sprawdźcie godziny otwarcia."
+   ]
+  },
+  "en": {
+   "name": "Tibolddaróc",
+   "title": "A seven-storey hill",
+   "story": [
+    "We come here for the pizza, at **Royal Büfé & Bár**. It is one of the best around, and we are not the only ones who say so. But there is a hill at the end of the village, and after pizza you have two options: lie down, or climb the lookout tower. *We usually recommend the second one.*",
+    "Leave the car at the edge of the village and walk 600 metres between the vineyards. *That is almost sport, so you have earned another slice.*",
+    "A wooden lookout tower stands on the hilltop. The Great Plain is on one side, the Bükk hills on the other, and the village with its church is below you. Go at sunset. Saint Donatus, patron saint of winegrowers, stands there too and looks at the same view every evening. *He is not bored yet.*",
+    "And the hillside is full of holes. They are cave homes, once on seven levels, one above the other: doors, windows, kitchens, hearths carved into the rock. *A seven-storey block with no lift.*"
+   ],
+   "more": [
+    "In 1930 Tibolddaróc had 2,439 residents, and 1,459 of them lived in caves. Six out of ten! There was no well on the hillside, so water was carried up in buckets. Heating was cheap, though, because the rock held the warmth. They whitewashed several times a year, and some even rolled patterns onto the walls.",
+    "In 1936 Mikszáthfalva was opened with a great press fuss: twenty new houses for forty families. They were not allowed to bring their old furniture and had to have new pieces made. Tax and heating also cost more than in the caves. To stop anyone moving back, the authorities blew up the abandoned caves.",
+    "In 1965 another 51 houses were built for the cave dwellers. At the time, several members of the village council lived in caves themselves. *At least they knew what they were voting on.*"
+   ],
+   "why": "Because the view is free, and there is pizza to go with it.",
+   "knowTitle": "Good to know",
+   "know": [
+    "🅿️ There is no proper car park in the village. You stop where there is room and the owner doesn’t chase you off.",
+    "🚗 We stop at the edge of the village: 47.922478, 20.624631. From there it is a 600-metre walk to the tower, between vineyards.",
+    "⛪ The other option is the grass by the church: 47.923933, 20.631711.",
+    "🛝 There are benches, covered tables and a playground by the tower.",
+    "⚠️ The cave homes are old and some have partly collapsed. Better to look at them from outside.",
+    "🍕 [Royal Büfé & Bár](https://maps.app.goo.gl/PQSEezxP2athMBjt6), Ábrányi út 2. Check the opening hours before you set off."
+   ]
+  }
  }
 ];
 // A képek mérete, leírása (alt) és képaláírása (cap) nyelvenként.
@@ -1000,6 +1090,125 @@ const PHOTOS = {
   "en": {
    "alt": "Starry sky with the black outline of a hill and one very bright point",
    "cap": "And the valley at night"
+  }
+ },
+ "donat": {
+  "w": 1600,
+  "h": 900,
+  "small": 800,
+  "hu": {
+   "alt": "Kőszobor oszlopon naplementében, narancssárga és lila ég alatt, a völgyben a falu házai",
+   "cap": "Szent Donát munkaidőben"
+  },
+  "pl": {
+   "alt": "Kamienna figura na kolumnie o zachodzie słońca, pod pomarańczowo-fioletowym niebem, w dolinie domy wsi",
+   "cap": "Święty Donat w godzinach pracy"
+  },
+  "en": {
+   "alt": "Stone statue on a column at sunset under an orange and purple sky, village houses in the valley",
+   "cap": "Saint Donatus during working hours"
+  }
+ },
+ "daroc-barlangok": {
+  "w": 1600,
+  "h": 900,
+  "small": 800,
+  "hu": {
+   "alt": "Domboldalba vájt barlanglakások ajtókkal és ablakokkal, fölöttük fakilátó és magyar zászló",
+   "cap": "Lent a lakások, fent a kilátó"
+  },
+  "pl": {
+   "alt": "Domy wykute w zboczu, z drzwiami i oknami, nad nimi drewniana wieża widokowa i węgierska flaga",
+   "cap": "Na dole mieszkania, na górze wieża"
+  },
+  "en": {
+   "alt": "Cave homes with doors and windows carved into a hillside, a wooden lookout tower and a Hungarian flag above",
+   "cap": "Homes below, lookout above"
+  }
+ },
+ "daroc-kilato": {
+  "w": 1200,
+  "h": 1668,
+  "small": 600,
+  "hu": {
+   "alt": "Nyolcszögletű, emeletes fakilátó színes kővel burkolt alapon, a boltíves aljában asztalok és padok",
+   "cap": "A kilátó. Az aljában is lehet ülni."
+  },
+  "pl": {
+   "alt": "Ośmiokątna drewniana wieża widokowa na podstawie z kolorowego kamienia, pod łukiem stoły i ławki",
+   "cap": "Wieża. Na dole też można usiąść."
+  },
+  "en": {
+   "alt": "Octagonal wooden lookout tower on a base of coloured stone, with tables and benches under the arch",
+   "cap": "The tower. You can sit at the bottom too."
+  }
+ },
+ "daroc-belso": {
+  "w": 1600,
+  "h": 900,
+  "small": 800,
+  "hu": {
+   "alt": "Barlanglakás belseje narancsszínű falmaradványokkal, két ablakkal és kilátással a fákra",
+   "cap": "Volt, aki narancssárgára festette a nappalit"
+  },
+  "pl": {
+   "alt": "Wnętrze domu w skale z resztkami pomarańczowej farby, dwoma oknami i widokiem na drzewa",
+   "cap": "Ktoś pomalował salon na pomarańczowo"
+  },
+  "en": {
+   "alt": "Inside a cave home with remains of orange paint, two windows and a view of the trees",
+   "cap": "Somebody painted the living room orange"
+  }
+ },
+ "daroc-tuzhely": {
+  "w": 1600,
+  "h": 900,
+  "small": 800,
+  "hu": {
+   "alt": "Kőbe vájt tűzhely egy meszelt falú barlangkonyhában, fölötte kormos mennyezet",
+   "cap": "Beépített konyha, szó szerint"
+  },
+  "pl": {
+   "alt": "Palenisko wykute w skale, w kuchni o bielonych ścianach, nad nim okopcony sufit",
+   "cap": "Kuchnia w zabudowie, dosłownie"
+  },
+  "en": {
+   "alt": "Hearth carved into the rock in a whitewashed cave kitchen, with a sooty ceiling above",
+   "cap": "A fitted kitchen, literally"
+  }
+ },
+ "daroc-panorama": {
+  "w": 1600,
+  "h": 469,
+  "small": 800,
+  "hu": {
+   "alt": "Mohos sziklafal több barlanglakás bejáratával, az egyik nyílásban vöröses festett fal",
+   "cap": "Egy utca, ahol a házszám a sziklára került volna"
+  },
+  "pl": {
+   "alt": "Omszała skalna ściana z wejściami do kilku domów, w jednym widać czerwonawą ścianę",
+   "cap": "Ulica, na której numer domu wisiałby na skale"
+  },
+  "en": {
+   "alt": "Mossy rock face with the entrances of several cave homes, a reddish painted wall showing in one",
+   "cap": "A street where the house number would go on the rock"
+  }
+ },
+ "daroc-falu": {
+  "w": 1600,
+  "h": 621,
+  "small": 800,
+  "hu": {
+   "alt": "Széles kilátás a dombtetőről: piros tetős falu templommal, elöl magyar zászló és a fehér szobor",
+   "cap": "Tibolddaróc a kilátóból"
+  },
+  "pl": {
+   "alt": "Szeroki widok ze wzgórza: wieś z czerwonymi dachami i kościołem, z przodu węgierska flaga i biała figura",
+   "cap": "Tibolddaróc z wieży widokowej"
+  },
+  "en": {
+   "alt": "Wide view from the hilltop: a village of red roofs with a church, a Hungarian flag and the white statue in front",
+   "cap": "Tibolddaróc from the lookout"
   }
  }
 };
