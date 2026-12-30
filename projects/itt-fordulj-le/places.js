@@ -1025,51 +1025,69 @@ const PLACES = [
    "name": "Hámori-tó",
    "title": "A gyár, amiben csónakázni lehet",
    "story": [
-    "Úgy néz ki, mintha a hegyek közé született volna. Pedig a vasgyárnak kellett a víz, ezért gátat építettek. A gyár elment, a tó maradt. *Azóta itt csak az evezők dolgoznak.*"
+    "Úgy néz ki, mintha a hegyek közé született volna. Pedig a vasgyárnak kellett a víz, ezért gátat építettek. A gyár elment, a tó maradt. *Azóta itt csak az evezők dolgoznak.*",
+    "A tó szinte a Palotaszálló lábánál kezdődik. Kiléptek a kapun, és már csak azt kell eldönteni, ki evez. *A tapasztalat szerint az, aki nem figyelt.*",
+    "Csónakból nézve a part csupa béke. Pedig a hegy itt belül üres. Az 1930-as években nagyjából háromezer ember vájta bele a **Sziklát**, egy óriási óvóhelyet. Az ötvenes években ide költözött az ország légvédelmi központja, szigorúan titkosan. A helyiek csak sugdolóztak róla. *Vagyis mindenki tudta.*",
+    "A rendszerváltás után a titkos bunkerből diszkó lett. *Ahol addig azt figyelték, jön-e az ellenség, ott a kilencvenes években azt figyelték, jön-e a Kati.* Aztán azt is bezárták, és a Szikla nagyjából húsz évre elaludt. Most a nemzeti parké, és vezetővel be lehet menni. Én még nem voltam bent, de tervben van."
    ],
    "more": [
-    "A tó fölött, a hegytetőn áll a Zsófia-kilátó. 1900-ban már állt itt egy, de az 1950-es években lebontották, mert a helyére légvédelmi központ kellett. 2022-ben újra felépítették.",
-    "Mi csak lentről néztük meg. Előtte esett az eső, és az ösvény csúszott. *A kilátó hetven évet várt, ránk is várhat még egyet.*"
+    "A legenda szerint titkos alagút köti össze a Sziklát a Palotaszálló pincéjével. Bizonyítékot még senki sem talált rá. *Egy jó titkos alagútnál ez így is van rendjén.*",
+    "A tó fölött, a hegytetőn áll a Zsófia-kilátó. 1900-ban már állt itt egy, de az 1950-es években lebontották, mert útban volt a Sziklába költöző légvédelemnek. 2022-ben újra felépítették.",
+    "Mi csak lentről néztük meg. Előtte esett az eső, és az ösvény csúszott. *A kilátó hetven évet várt, ránk is várhat még egyet.*",
+    "A környéknek van egy másik híres sziklája is, a Molnár-szikla. A monda szerint a molnár lánya a molnárlegényt szerette, az apja viszont egy gazdag földesúrnak szánta. A két fiatal kézen fogva ment fel a szikla tetejére, és onnan már nem jöttek vissza. Azt mesélték, éjjelente sírás hallatszott odafentről: az apa siratta a lányát. A szikla tetején kereszt áll."
    ],
    "why": "Mert ez az egyetlen gyári műszak, amit önként is végigülnétek.",
    "knowTitle": "Jó tudni",
    "know": [
     "🚣 Nyáron csónakot lehet bérelni, a part mellett keressétek a „Csónakázó lejárat” táblát.",
-    "⚠️ A Zsófia-kilátóhoz erdei ösvény visz fel, nagyjából 1,3 km. Eső után csúszhat, csak jó cipőben induljatok!"
+    "⚠️ A Zsófia-kilátóhoz erdei ösvény visz fel, nagyjából 1,3 km. Eső után csúszhat, csak jó cipőben induljatok!",
+    "🔦 A Sziklába a Bükki Nemzeti Park [vezetett túráin](https://www.bnpi.hu/hu/program-reszletek/urbex-turak-a-lillafuredi-sziklaban) lehet bejutni, csak 18 év fölött. Kevés a hely, úgyhogy előre nézzétek meg az időpontokat. *Egyedül ne próbálkozzatok, a légvédelem se szerette.*"
    ]
   },
   "pl": {
    "name": "Jezioro Hámori",
    "title": "Fabryka, po której pływa się łódką",
    "story": [
-    "Wygląda, jakby urodziło się między górami. A tymczasem huta potrzebowała wody, więc zbudowano tamę. Huta odeszła, jezioro zostało. *Od tamtej pory pracują tu tylko wiosła.*"
+    "Wygląda, jakby urodziło się między górami. A tymczasem huta potrzebowała wody, więc zbudowano tamę. Huta odeszła, jezioro zostało. *Od tamtej pory pracują tu tylko wiosła.*",
+    "Jezioro zaczyna się prawie u stóp hotelu Palota. Wychodzicie za bramę i zostaje tylko ustalić, kto wiosłuje. *Z doświadczenia: ten, kto nie uważał.*",
+    "Z łódki brzeg wygląda na oazę spokoju. A tymczasem góra jest tu w środku pusta. W latach 30. XX wieku około trzech tysięcy ludzi wykuło w niej **Szikla**, czyli „Skałę”, ogromny schron. W latach 50. wprowadziło się tu, w ścisłej tajemnicy, centrum obrony przeciwlotniczej całego kraju. Miejscowi tylko o nim szeptali. *Czyli wiedzieli wszyscy.*",
+    "Po zmianie ustroju z tajnego bunkra zrobiono dyskotekę. *Tam, gdzie dawniej wypatrywano wroga, w latach 90. wypatrywano dziewczyn.* Potem i ją zamknięto, a Szikla zasnęła na jakieś dwadzieścia lat. Dziś należy do parku narodowego i można tam wejść z przewodnikiem. Ja jeszcze nie byłem, ale mam to w planach."
    ],
    "more": [
-    "Nad jeziorem, na szczycie góry, stoi wieża widokowa Zsófia. W 1900 roku już tu była, ale w latach 50. ją rozebrano, bo w tym miejscu potrzebne było centrum obrony przeciwlotniczej. W 2022 roku zbudowano ją od nowa.",
-    "My widzieliśmy ją tylko z dołu. Wcześniej padało i ścieżka była śliska. *Wieża czekała siedemdziesiąt lat, na nas poczeka jeszcze trochę.*"
+    "Według legendy tajny tunel łączy bunkier z piwnicą hotelu Palota. Dowodu nikt jeszcze nie znalazł. *Przy porządnym tajnym tunelu tak właśnie powinno być.*",
+    "Nad jeziorem, na szczycie góry, stoi wieża widokowa Zsófia. W 1900 roku już tu była, ale w latach 50. ją rozebrano, bo przeszkadzała obronie przeciwlotniczej, która wprowadzała się do bunkra. W 2022 roku zbudowano ją od nowa.",
+    "My widzieliśmy ją tylko z dołu. Wcześniej padało i ścieżka była śliska. *Wieża czekała siedemdziesiąt lat, na nas poczeka jeszcze trochę.*",
+    "Okolica ma też drugą słynną skałę, Molnár-szikla, czyli Skałę Młynarza. Według legendy córka młynarza kochała młynarczyka, ale ojciec chciał ją wydać za bogatego dziedzica. Młodzi weszli na szczyt skały, trzymając się za ręce, i już stamtąd nie wrócili. Opowiadano, że nocami słychać było z góry płacz: to ojciec opłakiwał córkę. Na szczycie skały stoi krzyż."
    ],
    "why": "Bo to jedyna zmiana w fabryce, którą odsiedzicie z własnej woli.",
    "knowTitle": "Warto wiedzieć",
    "know": [
     "🚣 Latem można wypożyczyć łódkę. Przy brzegu szukajcie tablicy „Csónakázó lejárat”, czyli zejście do łódek.",
-    "⚠️ Na wieżę widokową Zsófia prowadzi leśna ścieżka, około 1,3 km. Po deszczu bywa ślisko, idźcie tylko w dobrych butach!"
+    "⚠️ Na wieżę widokową Zsófia prowadzi leśna ścieżka, około 1,3 km. Po deszczu bywa ślisko, idźcie tylko w dobrych butach!",
+    "🔦 Do bunkra Szikla można wejść tylko na [wycieczkach z przewodnikiem](https://www.bnpi.hu/hu/program-reszletek/urbex-turak-a-lillafuredi-sziklaban) Parku Narodowego Gór Bukowych, od 18 lat. Miejsc jest mało, więc terminy sprawdźcie wcześniej. *Nie próbujcie sami, obrona przeciwlotnicza też tego nie lubiła.*"
    ]
   },
   "en": {
    "name": "Lake Hámori",
    "title": "The factory you can row a boat on",
    "story": [
-    "It looks as if it had been born among the hills. In fact the ironworks needed water, so they built a dam. The ironworks left, the lake stayed. *Since then, only the oars have been working here.*"
+    "It looks as if it had been born among the hills. In fact the ironworks needed water, so they built a dam. The ironworks left, the lake stayed. *Since then, only the oars have been working here.*",
+    "The lake begins almost at the foot of the Palace Hotel. You step out of the gate, and all that’s left to decide is who rows. *In my experience, whoever wasn’t paying attention.*",
+    "Seen from a boat, the shore is all peace and quiet. But the hill is hollow here. In the 1930s about three thousand people carved **Szikla**, “the Rock”, into it: a huge shelter. In the fifties the country’s air defence centre moved in, in strict secrecy. The locals only whispered about it. *In other words, everybody knew.*",
+    "After communism ended, the secret bunker became a disco. *Where they used to watch for the enemy, in the nineties they watched for the girls.* Then that closed, too, and Szikla fell asleep for about twenty years. Now it belongs to the national park, and you can go in with a guide. I haven’t been inside yet, but it’s on my list."
    ],
    "more": [
-    "The Zsófia lookout tower stands on the hilltop above the lake. There was already one here in 1900, but it was pulled down in the 1950s to make room for an air defence centre. It was rebuilt in 2022.",
-    "We only saw it from below. It had been raining and the path was slippery. *The tower waited seventy years; it can wait a little longer for us.*"
+    "Legend says a secret tunnel links the bunker to the cellar of the Palace Hotel. Nobody has found any proof yet. *Which is just as it should be with a good secret tunnel.*",
+    "The Zsófia lookout tower stands on the hilltop above the lake. There was already one here in 1900, but it was pulled down in the 1950s because it was in the way of the air defence moving into the bunker. It was rebuilt in 2022.",
+    "We only saw it from below. It had been raining and the path was slippery. *The tower waited seventy years; it can wait a little longer for us.*",
+    "There is another famous rock nearby, Molnár-szikla, the Miller’s Rock. Legend says the miller’s daughter loved the miller’s apprentice, but her father meant her for a rich landowner. The two young people walked hand in hand to the top of the rock and never came back. People said they could hear weeping up there at night: the father mourning his daughter. A cross stands on top of the rock."
    ],
    "why": "Because it’s the only factory shift you would sit through of your own free will.",
    "knowTitle": "Good to know",
    "know": [
     "🚣 You can hire a boat in summer. Look for the sign “Csónakázó lejárat” (the way down to the boats) by the shore.",
-    "⚠️ A forest path of about 1.3 km leads up to the Zsófia lookout tower. It can be slippery after rain, so wear proper shoes!"
+    "⚠️ A forest path of about 1.3 km leads up to the Zsófia lookout tower. It can be slippery after rain, so wear proper shoes!",
+    "🔦 You can only enter Szikla on the [guided tours](https://www.bnpi.hu/hu/program-reszletek/urbex-turak-a-lillafuredi-sziklaban) of the Bükk National Park, and only if you’re over 18. Places are limited, so check the dates in advance. *Don’t try it on your own; the air defence didn’t like that, either.*"
    ]
   }
  },
@@ -1082,6 +1100,7 @@ const PLACES = [
    "lillafured-palota",
    "lillafured-varfal",
    "lillafured-fuggokert",
+   "lillafured-kert",
    "lillafured-vizeses",
    "lillafured-patak",
    "lillafured-kisvasut",
@@ -1093,7 +1112,9 @@ const PLACES = [
    "title": "A palota, ahonnan megszöktek",
    "story": [
     "Palota, függőkert, várfal, vízesés. A várfal sosem látott ostromot, a vízesést pedig emberek terelték ide. Mégis minden működik.",
-    "1933-ban írók tanácskoztak itt. József Attila kisétált közülük, és megírta az *Ódát*, az egyik legszebb magyar szerelmes verset. *Az értekezletre már senki sem emlékszik.*"
+    "És az a kert! Amikor a szállónak helyet vágtak a meredek hegyoldalban, ott maradt egy hegynyi föld és kő. Más elhordatta volna. Itt teraszokat építettek belőle, és teleültették virággal. *A világ legszebb építési törmeléke.*",
+    "Teraszról teraszra lehet lesétálni egészen a vízesésig, a kert alján pedig játszótér várja a gyerekeket. Lefelé mindenki a virágokat nézi. *Felfelé a padokat.*",
+    "1933-ban írók tanácskoztak itt. József Attila kisétált közülük, és megírta az *Ódát*, az egyik legszebb magyar szerelmes verset. *Az értekezletre már senki sem emlékszik.* A költő szobra az egyik teraszon áll, mellette kőbe vésve a vers néhány sora."
    ],
    "why": "Mert innen eddig csak a tanácskozásokról akart megszökni valaki.",
    "knowTitle": "Jó tudni",
@@ -1107,7 +1128,9 @@ const PLACES = [
    "title": "Pałac, z którego uciekł poeta",
    "story": [
     "Pałac, wiszące ogrody, mury obronne, wodospad. Mury nigdy nie widziały oblężenia, a wodospad skierowali tu ludzie. A mimo to wszystko działa.",
-    "W 1933 roku obradowali tu pisarze. Attila József wymknął się z obrad i napisał *Odę*, jeden z najpiękniejszych węgierskich wierszy miłosnych. *Samej narady nikt już nie pamięta.*"
+    "A ten ogród! Kiedy na stromym zboczu wykuwano miejsce pod hotel, została cała góra ziemi i kamieni. Ktoś inny kazałby ją wywieźć. Tutaj zbudowano z niej tarasy i obsadzono je kwiatami. *Najpiękniejszy gruz budowlany świata.*",
+    "Z tarasu na taras można zejść aż do wodospadu, a na dole ogrodu na dzieci czeka plac zabaw. W dół wszyscy patrzą na kwiaty. *Pod górę na ławki.*",
+    "W 1933 roku obradowali tu pisarze. Attila József wymknął się z obrad i napisał *Odę*, jeden z najpiękniejszych węgierskich wierszy miłosnych. *Samej narady nikt już nie pamięta.* Pomnik poety stoi na jednym z tarasów, a obok wykuto w kamieniu kilka wersów wiersza."
    ],
    "why": "Bo stąd ludzie uciekają najwyżej z narad.",
    "knowTitle": "Warto wiedzieć",
@@ -1121,7 +1144,9 @@ const PLACES = [
    "title": "The palace a poet slipped away from",
    "story": [
     "A palace, hanging gardens, castle walls, a waterfall. The walls never saw a siege, and it was people who led the waterfall here. And yet it all works.",
-    "In 1933 writers held a meeting here. The poet Attila József slipped out and wrote *Ode*, one of the most beautiful Hungarian love poems. *Nobody remembers the meeting any more.*"
+    "And that garden! When they cut a place for the hotel into the steep hillside, a whole mountain of earth and stone was left over. Others would have had it carted away. Here they built terraces out of it and filled them with flowers. *The most beautiful building rubble in the world.*",
+    "You can stroll down from terrace to terrace all the way to the waterfall, and at the bottom of the garden there’s a playground for the children. On the way down everybody looks at the flowers. *On the way up, at the benches.*",
+    "In 1933 writers held a meeting here. The poet Attila József slipped out and wrote *Ode*, one of the most beautiful Hungarian love poems. *Nobody remembers the meeting any more.* The poet’s statue stands on one of the terraces, with a few lines of the poem carved in stone beside it."
    ],
    "why": "Because the only thing people run away from here is meetings.",
    "knowTitle": "Good to know",
@@ -1153,6 +1178,7 @@ const PLACES = [
    "story": [
     "A legenda szerint Szűz Mária erre járt, elfáradt, és megpihent egy kövön az erdőben. A kő felvette az ülése formáját. Azóta sokan jönnek ide gyógyulást keresni, főleg nők, akik gyermekre várnak.",
     "A valóság sem rossz: a falut csak 1755-ben alapították az üveghuta munkásainak, és a Kácsra tartó zarándokok ennél a kőnél pihentek meg. *Lehet, hogy tényleg gyógyít. Lehet, hogy csak az segít, hogy végre leülünk.*",
+    "A falut 1940-ig Újhutának hívták, az üveghuta miatt. Cseh, szlovák, lengyel, rutén és német üvegfúvók jöttek ide a hegy tetejére, mert itthon kevesen értettek hozzá. *Vagyis a falu előbb volt nemzetközi, mint térképen.* Az üveg történetét ma egy régi csordaházban berendezett múzeum meséli el.",
     "Itt élt Szabó Gyuri bácsi, a bükki füvesember is. A füvekről a nagymamájától tanult, és 94 évet élt. *Ennél jobb reklám nem kell a gyógyteának.*",
     "Ma hárslevél alakú kert őrzi, amit tudott: nagyjából 150 gyógynövény és egy levendulalabirintus."
    ],
@@ -1161,8 +1187,7 @@ const PLACES = [
    "know": [
     "🌿 Gyuri bácsi [gyógynövénykertje](https://www.gyorgytea.hu/gyuri-bacsi-gyogynovenykertje/gyuri-bacsi-gyogynovenykertje/) belépős, májustól őszig látogatható. A nyitvatartást indulás előtt nézzétek meg.",
     "🪨 A Boldogasszony kövénél gallyat törni, fakérget lehántani, követ megbontani és elvinni tilos. *Leülni szabad.*",
-    "🔭 A falu fölötti réten áll a [Kis-Dél kilátó](https://www.google.com/maps/search/?api=1&query=48.0728442,20.6263744). Földút visz fel hozzá, fentről az egész Bükk a tiétek.",
-    "🇵🇱 Egy turisztikai forrás az első lakók között lengyel üvegfúvókat is említ."
+    "🔭 A falu fölötti réten áll a [Kis-Dél kilátó](https://www.google.com/maps/search/?api=1&query=48.0728442,20.6263744). Földút visz fel hozzá, fentről az egész Bükk a tiétek."
    ]
   },
   "pl": {
@@ -1171,6 +1196,7 @@ const PLACES = [
    "story": [
     "Legenda mówi, że szła tędy Maryja, zmęczyła się i odpoczęła w lesie na kamieniu. Na kamieniu został ślad. Od tamtej pory wielu ludzi szuka tu uzdrowienia, a zwłaszcza kobiety, które czekają na dziecko.",
     "Prawda też jest niezła: wieś założono dopiero w 1755 roku dla robotników huty szkła, a przy tym kamieniu odpoczywali pielgrzymi w drodze do Kács. *Może naprawdę uzdrawia. A może pomaga samo to, że wreszcie siadamy.*",
+    "Do 1940 roku wieś nazywała się Újhuta, czyli Nowa Huta. *Tak, naprawdę.* Na szczyt góry sprowadzono czeskich, słowackich, polskich, rusińskich i niemieckich dmuchaczy szkła, bo na miejscu mało kto się na tym znał. *Wieś była więc międzynarodowa, zanim trafiła na mapę.* Historię szkła opowiada dziś muzeum w dawnym domu pasterza.",
     "Mieszkał tu też wujek Gyuri, czyli György Szabó, słynny zielarz z Gór Bukowych. O ziołach uczyła go babcia, a dożył 94 lat. *Lepszej reklamy ziołowa herbata nie potrzebuje.*",
     "Jego wiedzy strzeże dziś ogród w kształcie liścia lipy: około 150 ziół i lawendowy labirynt."
    ],
@@ -1179,8 +1205,7 @@ const PLACES = [
    "know": [
     "🌿 [Ogród ziołowy](https://www.gyorgytea.hu/gyuri-bacsi-gyogynovenykertje/gyuri-bacsi-gyogynovenykertje/) wujka Gyuriego jest płatny i czynny od maja do jesieni. Przed wyjazdem sprawdźcie godziny otwarcia.",
     "🪨 Przy kamieniu Matki Bożej (Boldogasszony köve) nie wolno łamać gałęzi, zdzierać kory ani odłupywać i zabierać kamieni. *Usiąść wolno.*",
-    "🔭 Na łące nad wsią stoi [wieża widokowa Kis-Dél](https://www.google.com/maps/search/?api=1&query=48.0728442,20.6263744). Prowadzi do niej polna droga, a z góry całe Góry Bukowe są wasze.",
-    "🇵🇱 Jedno ze źródeł turystycznych wspomina, że wśród pierwszych mieszkańców byli też polscy dmuchacze szkła."
+    "🔭 Na łące nad wsią stoi [wieża widokowa Kis-Dél](https://www.google.com/maps/search/?api=1&query=48.0728442,20.6263744). Prowadzi do niej polna droga, a z góry całe Góry Bukowe są wasze."
    ]
   },
   "en": {
@@ -1189,6 +1214,7 @@ const PLACES = [
    "story": [
     "Legend has it that the Virgin Mary passed this way, grew tired and rested on a stone in the forest. The stone took on the shape of her seat. Many people have come here for healing ever since, above all women hoping for a child.",
     "The truth isn’t bad either: the village was only founded in 1755, for the workers of a glassworks, and pilgrims on their way to Kács used to rest by this stone. *Maybe it really does heal. Maybe it just helps that we finally sit down.*",
+    "Until 1940 the village was called Újhuta, “New Glassworks”. Czech, Slovak, Polish, Ruthenian and German glassblowers came up here to the top of the hill, because few people in the area knew the craft. *So the village was international before it was on the map.* Today a museum in an old herdsman’s house tells the story of the glass.",
     "This was also the home of Uncle Gyuri, György Szabó, the famous herbalist of the Bükk. He learned about herbs from his grandmother and lived to be 94. *Herbal tea needs no better advertisement.*",
     "Today a garden shaped like a linden leaf preserves what he knew: about 150 herbs and a lavender maze."
    ],
@@ -1197,8 +1223,7 @@ const PLACES = [
    "know": [
     "🌿 Uncle Gyuri’s [herb garden](https://www.gyorgytea.hu/gyuri-bacsi-gyogynovenykertje/gyuri-bacsi-gyogynovenykertje/) charges admission and is open from May to autumn. Check the opening hours before you set off.",
     "🪨 At Our Lady’s Stone (Boldogasszony köve) you must not break branches, strip bark, or chip and take away the stones. *Sitting down is allowed.*",
-    "🔭 The [Kis-Dél lookout tower](https://www.google.com/maps/search/?api=1&query=48.0728442,20.6263744) stands in the meadow above the village. A dirt track leads up to it, and from the top the whole Bükk is yours.",
-    "🇵🇱 One tourist source mentions Polish glassblowers among the first villagers."
+    "🔭 The [Kis-Dél lookout tower](https://www.google.com/maps/search/?api=1&query=48.0728442,20.6263744) stands in the meadow above the village. A dirt track leads up to it, and from the top the whole Bükk is yours."
    ]
   }
  },
@@ -1644,7 +1669,9 @@ const PLACES = [
    "title": "Ahová vissza kell jönni",
    "story": [
     "Télen, esőben és nyáron is jártam itt, sokszor. *Még mindig nem végeztem vele.*",
+    "A Szalajka név a hamuzsírból jön, latinul *sal alcali*. Fahamuból főzték, és üveg meg szappan készült belőle. *Ennyi idő alatt a latin is elfárad: szalalkáli, szalajka.*",
     "A Szalajka-völgyben a patak mellett sétáltok, és egyszer csak ott a Fátyol-vízesés. A víz lépcsőről lépcsőre csorog le, mintha ráérne. *Ti is érjetek rá.* A tóban annyi a pisztráng, hogy alig látni tőlük a kavicsot, a dámszarvasok pedig úgy fekszenek a fűben, mintha ők vettek volna belépőt.",
+    "Felfelé vihet a kisvasút, lefelé jöjjetek gyalog. Útközben ott az erdei múzeum, ahol a szénégetők és a hamuzsírfőzők élete látszik, meg a sziklából kibukó forrás. A végén jöhet a sült vagy füstölt pisztráng. *Előtte ne nézzetek a szemébe a tóban.*",
     "Feljebb nyílik az Istállós-kői-barlang. Jégkorszaki vadászok tüzeltek benne, és egy barlangi medve csontjából készült furulyát is találtak itt. *Tűz, társaság, zene. A magyar kirándulás azóta se sokat változott.*",
     "A falu fölött, a Millenniumi kilátóból az egész Bükk a lábatok előtt van. Ha jön az eső, azt is innen látni a legszebben. *Futni utána már kevésbé szép.*"
    ],
@@ -1667,7 +1694,9 @@ const PLACES = [
    "title": "Tu trzeba wrócić",
    "story": [
     "Byłem tu zimą, w deszczu i latem, wiele razy. *I wciąż nie skończyłem.*",
+    "Nazwa Szalajka wzięła się od potażu, po łacinie *sal alcali*. Warzono go z popiołu drzewnego, a potem robiono z niego szkło i mydło. *Przez tyle lat nawet łacina się męczy: szalalkáli, szalajka.*",
     "W dolinie Szalajka idziecie wzdłuż potoku i nagle jest: wodospad Fátyol, czyli Welon. Woda spływa ze stopnia na stopień, jakby miała czas. *Wy też go sobie dajcie.* W jeziorze jest tyle pstrągów, że ledwo widać spod nich kamyki, a daniele leżą w trawie tak, jakby to one kupiły bilet.",
+    "W górę może was zawieźć leśna kolejka, w dół idźcie pieszo. Po drodze jest leśne muzeum, które pokazuje życie węglarzy i ludzi warzących potaż, oraz źródło bijące prosto ze skały. Na koniec czas na pieczonego albo wędzonego pstrąga. *Wcześniej nie patrzcie mu w jeziorze w oczy.*",
     "Wyżej otwiera się jaskinia Istállós-kő. Łowcy z epoki lodowcowej palili w niej ogniska, a archeolodzy znaleźli tu też flet z kości niedźwiedzia jaskiniowego. *Ogień, towarzystwo, muzyka. Węgierska wycieczka od tamtej pory niewiele się zmieniła.*",
     "Nad wsią, z Wieży Milenijnej, macie u stóp całe Góry Bukowe. Kiedy nadchodzi deszcz, też najładniej widać go stąd. *Ucieczka przed nim jest już mniej ładna.*"
    ],
@@ -1690,7 +1719,9 @@ const PLACES = [
    "title": "The place you have to come back to",
    "story": [
     "I’ve been here in winter, in the rain and in summer, many times. *I’m still not done with it.*",
+    "The name Szalajka comes from potash, *sal alcali* in Latin. It was boiled from wood ash and used for making glass and soap. *After all that time even Latin gets tired: szalalkáli, szalajka.*",
     "You walk along the stream in the Szalajka valley, and suddenly there it is: Fátyol, the Veil Waterfall. The water trickles down from step to step as if it had all day. *Take all day, too.* There are so many trout in the lake that you can hardly see the pebbles, and the fallow deer lie in the grass as if they were the ones who’d bought a ticket.",
+    "The little train can take you up; come back down on foot. On the way there’s the forest museum, which shows how the charcoal burners and potash makers lived, and a spring that gushes straight out of the rock. Finish with grilled or smoked trout. *Just don’t look it in the eye at the lake first.*",
     "Further up is the mouth of Istállós-kő cave. Ice Age hunters lit their fires in it, and a flute made from a cave bear’s bone was found here, too. *Fire, friends, music. A Hungarian day out hasn’t changed much since.*",
     "From the Millennium lookout above the village you have the whole Bükk at your feet. When rain is coming, this is the best place to watch that, too. *Running from it afterwards is less pretty.*"
    ],
@@ -3920,6 +3951,23 @@ const PHOTOS = {
   "en": {
    "alt": "Wide panorama from the dam: a concrete channel with blue railings on the left, the lake and wooded hills beyond",
    "cap": "The view from the dam"
+  }
+ },
+ "lillafured-kert": {
+  "w": 1600,
+  "h": 900,
+  "small": 800,
+  "hu": {
+   "alt": "Park játszótérrel, sétányokkal és sziklafallal, fölötte a palota tornyos épülete",
+   "cap": "A kert alja. Fent a palota, lent a csúszda."
+  },
+  "pl": {
+   "alt": "Park z placem zabaw, alejkami i skalną ścianą, nad nim budynek pałacu",
+   "cap": "Dolna część ogrodu. Na górze pałac, na dole zjeżdżalnia."
+  },
+  "en": {
+   "alt": "Park with a playground, paths and a rock face, the palace rising above it",
+   "cap": "The bottom of the garden. Palace above, slide below."
   }
  }
 };
