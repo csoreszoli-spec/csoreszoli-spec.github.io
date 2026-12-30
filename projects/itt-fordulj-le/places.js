@@ -404,6 +404,7 @@ const PLACES = [
    "knowTitle": "Jó tudni",
    "know": [
     "🅿️ A pincesornál szinte bárhol meg lehet állni. A fürdőnél fizetős parkolóra számítsatok.",
+    "🍽️ Enni a [Vadvirág éttermet](https://www.vadviragbogacs.hu/) ajánljuk, Táncsics utca 6. Mi is ettünk már ott, totál jó a kaja! A nyitvatartást indulás előtt nézzétek meg. *A pincesor előtt kötelező: üres gyomorral a bor rövid történet.*",
     "🍷 Magyarországon a sofőrnek **0,0 ezrelék** a határ. Nem 0,2, mint nálatok. Aki kóstol, az itt alszik.",
     "💶 A kisebb pincékhez legyen nálatok készpénz, forint."
    ]
@@ -424,6 +425,7 @@ const PLACES = [
    "knowTitle": "Warto wiedzieć",
    "know": [
     "🅿️ Przy piwniczkach można stanąć prawie wszędzie. Przy kąpielisku nastawcie się na płatny parking.",
+    "🍽️ Zjeść polecamy w restauracji [Vadvirág](https://www.vadviragbogacs.hu/), Táncsics utca 6. Sami tam jedliśmy, jedzenie jest świetne! Przed wyjazdem sprawdźcie godziny otwarcia. *Przed piwniczkami obowiązkowo: na pusty żołądek wino to krótka historia.*",
     "🍷 Na Węgrzech limit dla kierowcy to **0,0 promila**. Nie 0,2 jak u was. Kto degustuje, ten tu nocuje.",
     "💶 Do mniejszych piwniczek weźcie gotówkę, w forintach."
    ]
@@ -444,6 +446,7 @@ const PLACES = [
    "knowTitle": "Good to know",
    "know": [
     "🅿️ You can stop almost anywhere by the cellars. At the baths, expect paid parking.",
+    "🍽️ For food we recommend the [Vadvirág restaurant](https://www.vadviragbogacs.hu/), Táncsics utca 6. We’ve eaten there ourselves, and it’s really good! Check the opening hours before you go. *A must before the cellars: on an empty stomach, wine is a short story.*",
     "🍷 In Hungary the alcohol limit for drivers is **zero**. Not one glass, not half a glass. If you taste, you stay the night.",
     "💶 Bring cash for the smaller cellars, in forints."
    ]
