@@ -1126,6 +1126,7 @@ const PLACES = [
    "knowTitle": "Jó tudni",
    "know": [
     "🅿️ Lillafüreden szinte mindenhol fizetni kell. Van néhány kialakított nagyobb parkoló, például [ez](https://www.google.com/maps/search/?api=1&query=48.10037,20.62202). Az élelmesebbek ott hagyják az autót, ahol tudják, de ti ne kövessétek őket: *a bírság rosszabb szuvenír, mint a hűtőmágnes.*",
+    "🍴 Éhesen se essetek kétségbe: [itt](https://www.google.com/maps/search/?api=1&query=48.10091,20.62233) egy csomó kajálda van egymás mellett, és jót lehet enni. *Nevet ne kérdezzetek, az orrotok majd eligazít.*",
     "🚂 Az erdei kisvasút Miskolcról jön fel ide. Ha van időtök, a vonat ablakából is szép az erdő."
    ]
   },
@@ -1142,6 +1143,7 @@ const PLACES = [
    "knowTitle": "Warto wiedzieć",
    "know": [
     "🅿️ W Lillafüred prawie wszędzie trzeba płacić za parkowanie. Jest kilka większych parkingów, na przykład [ten](https://www.google.com/maps/search/?api=1&query=48.10037,20.62202). Sprytniejsi zostawiają auto, gdzie się da, ale nie bierzcie z nich przykładu: *mandat to gorsza pamiątka niż magnes na lodówkę.*",
+    "🍴 Głodni nie wpadajcie w rozpacz: [tutaj](https://www.google.com/maps/search/?api=1&query=48.10091,20.62233) bary stoją jeden obok drugiego i można dobrze zjeść. *O nazwę nie pytajcie, nos was zaprowadzi.*",
     "🚂 Przyjeżdża tu leśna kolejka z Miszkolca. Jeśli macie czas, las jest piękny także z okna wagonika."
    ]
   },
@@ -1158,6 +1160,7 @@ const PLACES = [
    "knowTitle": "Good to know",
    "know": [
     "🅿️ You have to pay for parking almost everywhere in Lillafüred. There are a few larger car parks, for example [this one](https://www.google.com/maps/search/?api=1&query=48.10037,20.62202). The crafty ones leave their car wherever they can, but don’t copy them: *a fine is a worse souvenir than a fridge magnet.*",
+    "🍴 No need to despair if you’re hungry: [here](https://www.google.com/maps/search/?api=1&query=48.10091,20.62233) you’ll find a whole lot of eateries side by side, and the food is good. *Don’t ask me for a name; follow your nose.*",
     "🚂 The forest railway comes up here from Miskolc. If you have time, the forest looks lovely from the train window, too."
    ]
   }
