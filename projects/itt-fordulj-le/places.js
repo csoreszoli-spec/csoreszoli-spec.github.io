@@ -1,7 +1,7 @@
 // Az „Itt fordulj le!” oldal helyei, a megjelenés sorrendjében.
 // Szövegben: *dőlt*, **félkövér**, [felirat](https://link). A story egy-egy eleme egy bekezdés, a more ugyanígy a lenyíló „Mesélek még” rész, a know egy-egy sora a „Jó tudni” doboz.
 // region: melyik tájegység oldalán jelenik meg (regions.js); day: a kör hányadik napja (0: külön kirándulás).
-// go: a Google Térkép célpontja; photos: képek az img mappából, az első a legnagyobb; wide: széles kép; a svg: true rajz, amíg nincs saját fotó.
+// go: a Google Térkép célpontja; photos: képek az img mappából, az első a legnagyobb; wide: széles kép; a svg: true rajz, amíg nincs saját fotó; credit: más fotós képe (by, url, lic, lu, mod: small vagy blur).
 const PLACES = [
  {
   "id": "derenk",
@@ -1814,6 +1814,469 @@ const PLACES = [
     "🚗 Look out for the view on the way down road 2506. *If you’re driving, look out for the road.*",
     "💧 The pictures are from May 2025, when the lake was full. In the autumn of 2026 the water was very low, so you may find a different sight now.",
     "🥾 The Uppony gorge (Upponyi-szoros) is near the lake. We didn’t get that far; if you do, send us a picture!"
+   ]
+  }
+ },
+ {
+  "id": "szerencs",
+  "region": "zemplen",
+  "day": 1,
+  "go": "R%C3%A1k%C3%B3czi-v%C3%A1r,+Szerencs",
+  "photos": [
+   "szerencs-kapu",
+   "szerencs-korforgalom",
+   "szerencs-cukorgyar",
+   "szerencs-varkapu",
+   "szerencs-muzeum",
+   "szerencs-agyu"
+  ],
+  "hu": {
+   "name": "Szerencs",
+   "title": "A kapu, amit megtépett a szél",
+   "story": [
+    "Tokaj-Hegyaljának van bejárati kapuja. Két kőtorony áll az út két oldalán, kerítés nincs hozzá. *Aki eltéveszti, az nagyon akarta.*",
+    "2022-ben egy vihar megtépte, négy évig várt a javításra. 2026 nyarán újra kinyitott. *Magyarországon még a kapu is tudja, hogy türelem kell hozzá.*",
+    "Odébb a körforgalom közepén három domb, rajta korona és kettős kereszt: fél magyar címer, elsőbbségadással. *Aki elnézte a kijáratot, még egyszer megcsodálhatja.*",
+    "A háztetők mögött két téglakémény áll. 1889-ben itt épült fel Európa akkori legnagyobb cukorgyára, 1923-ban mellette csokit kezdtek gyártani. A cukorgyár 2008-ban bezárt. *A kémények maradtak, hogy legyen, ami emlékszik rá.*",
+    "A csokit viszont nem lehetett csak úgy abbahagyni. *Aki próbálta már, tudja.*"
+   ],
+   "why": "Mert egy borvidék, ami csokoládéval kezdődik, nem lehet rossz.",
+   "knowTitle": "Jó tudni",
+   "know": [
+    "🏰 A Rákóczi-várban a Zempléni Múzeum a csokigyártás történetéről is mesél. Indulás előtt [nézzétek meg](https://www.zemplenimuzeum.hu/), nyitva van-e.",
+    "🔭 A kapu tornyaiból belátni a borvidékre, és új parkolók is készültek mellette. A képem még a vihar előtti, most kicsit másképp nézhet ki."
+   ]
+  },
+  "pl": {
+   "name": "Szerencs",
+   "title": "Brama, którą poszarpał wiatr",
+   "story": [
+    "Region Tokaj-Hegyalja ma swoją bramę wjazdową. Dwie kamienne wieże stoją po obu stronach drogi, płotu nie ma. *Kto ją przegapi, ten bardzo się starał.*",
+    "W 2022 roku poszarpała ją burza i przez cztery lata czekała na naprawę. Latem 2026 roku znów ją otwarto. *Na Węgrzech nawet brama wie, że trzeba mieć cierpliwość.*",
+    "Kawałek dalej, na środku ronda, są trzy wzgórza, a na nich korona i podwójny krzyż: pół węgierskiego herbu z obowiązkiem ustąpienia pierwszeństwa. *Kto przegapił zjazd, może go podziwiać jeszcze raz.*",
+    "Za dachami stoją dwa ceglane kominy. W 1889 roku zbudowano tu największą wówczas cukrownię w Europie, a w 1923 roku obok zaczęto robić czekoladę. Cukrownię zamknięto w 2008 roku. *Kominy zostały, żeby ktoś o niej pamiętał.*",
+    "Z czekoladą nie dało się jednak tak po prostu skończyć. *Kto próbował, ten wie.*"
+   ],
+   "why": "Bo region winiarski, który zaczyna się od czekolady, nie może być zły.",
+   "knowTitle": "Warto wiedzieć",
+   "know": [
+    "🏰 W zamku Rakoczych mieści się Muzeum Zemplén, które opowiada też o historii czekolady. Przed wyjazdem [sprawdźcie](https://www.zemplenimuzeum.hu/), czy jest otwarte.",
+    "🔭 Z wież bramy widać region winiarski, a obok powstały nowe parkingi. Moje zdjęcie jest jeszcze sprzed burzy, teraz brama może wyglądać trochę inaczej."
+   ]
+  },
+  "en": {
+   "name": "Szerencs",
+   "title": "The gate the wind tore at",
+   "story": [
+    "The Tokaj-Hegyalja wine region has a front gate. Two stone towers stand on either side of the road, with no fence attached. *If you miss it, you were really trying.*",
+    "A storm tore at it in 2022, and it waited four years to be repaired. In the summer of 2026 it opened again. *In Hungary even the gate knows you need patience.*",
+    "A little further on, in the middle of a roundabout, there are three hills with a crown and a double cross on top: half the Hungarian coat of arms, and you have to give way to it. *If you missed your exit, you can admire it once more.*",
+    "Two brick chimneys rise behind the rooftops. In 1889 what was then the largest sugar factory in Europe was built here, and in 1923 they started making chocolate next door. The sugar factory closed in 2008. *The chimneys stayed, so that something would remember it.*",
+    "But you couldn’t just give up the chocolate. *Anyone who has tried knows.*"
+   ],
+   "why": "Because a wine region that starts with chocolate can’t be bad.",
+   "knowTitle": "Good to know",
+   "know": [
+    "🏰 The Zemplén Museum in Rákóczi Castle also tells the story of the chocolate. [Check](https://www.zemplenimuzeum.hu/) that it’s open before you set off.",
+    "🔭 You can look out over the wine region from the towers of the gate, and there are new car parks beside it. My photo is from before the storm, so it may look a little different now."
+   ]
+  }
+ },
+ {
+  "id": "tarcal",
+  "region": "zemplen",
+  "day": 1,
+  "go": "48.127704,21.348782",
+  "photos": [
+   "tarcal-banyato",
+   "tarcal-szobor",
+   "tarcal-lepcso",
+   "tarcal-kilatas",
+   "tarcal-tilos",
+   "tarcal-goldyka",
+   "tarcal-sziklan",
+   "tarcal-to"
+  ],
+  "hu": {
+   "name": "Tarcal",
+   "title": "Fürdeni tilos, fürödni is",
+   "story": [
+    "A falu fölött áll egy 8,5 méteres, 50 tonnás gránit Krisztus. Nem kicsi. *Alulról nézve az ember azonnal átgondolja az elmúlt hetét.*",
+    "Lépcső visz fel hozzá, és a szobor minden lépéssel nagyobb. Fentről látni Tarcalt, a szőlőket, tiszta időben pedig egészen Tiszaújvárosig. *A lépcső hosszú. A kilátás jó kifogás, hogy közben megálljunk.*",
+    "A domb túloldalán ott a bányató. Régen követ fejtettek itt, most türkizkék víz áll a sziklafalak között. Tengerszemnek is hívják, *pedig a tenger innen elég messze van.*",
+    "Fürdeni tilos. Fürödni is tilos. Mindkettőt felfestették a sziklákra, három felkiáltójellel. *Aki még keresne egy harmadik igét, annak ott az omlásveszély.*"
+   ],
+   "why": "Mert ennyi áldás és ennyi tiltás ritkán fér el egy dombon.",
+   "knowTitle": "Jó tudni",
+   "know": [
+    "🅿️ Az autót [itt](https://www.google.com/maps/search/?api=1&query=48.127704,21.348782), a templomnál hagyjátok. Onnan gyalog 561 méter a szobor, és 65 méter fölfelé.",
+    "♿ A szobornál akadálymentes parkolóhely is van.",
+    "⚠️ A tónál omlásveszély van: ne menjetek a sziklafal alá, és ne ússzatok!"
+   ]
+  },
+  "pl": {
+   "name": "Tarcal",
+   "title": "Kąpiel wzbroniona. Dwa razy",
+   "story": [
+    "Nad wsią stoi granitowy Chrystus: 8,5 metra i 50 ton. Mały nie jest. *Kiedy patrzy się na niego z dołu, człowiek od razu robi rachunek sumienia z ostatniego tygodnia.*",
+    "Prowadzą do niego schody, a z każdym stopniem figura jest większa. Z góry widać Tarcal, winnice, a przy dobrej pogodzie nawet Tiszaújváros. *Schody są długie. Widok to dobra wymówka, żeby po drodze przystanąć.*",
+    "Po drugiej stronie wzgórza jest jezioro w dawnym kamieniołomie. Kiedyś wydobywano tu kamień, dziś między skalnymi ścianami stoi turkusowa woda. Po węgiersku nazywają je też *tengerszem*, czyli morskie oko, *choć do morza jest stąd dość daleko.*",
+    "Kąpać się nie wolno. Napisali to na skałach dwa razy, dwoma różnymi czasownikami, za każdym razem z trzema wykrzyknikami. *A gdyby ktoś szukał trzeciego powodu, na kolejnej skale jest ostrzeżenie przed osuwiskiem.*"
+   ],
+   "why": "Bo tyle błogosławieństwa i tyle zakazów rzadko mieści się na jednym wzgórzu.",
+   "knowTitle": "Warto wiedzieć",
+   "know": [
+    "🅿️ Auto zostawcie [tutaj](https://www.google.com/maps/search/?api=1&query=48.127704,21.348782), przy kościele. Stamtąd do figury jest 561 metrów pieszo i 65 metrów w górę.",
+    "♿ Przy figurze jest też miejsce parkingowe dla osób z niepełnosprawnościami.",
+    "⚠️ Nad jeziorem mogą osuwać się skały: nie podchodźcie pod ścianę i nie pływajcie!"
+   ]
+  },
+  "en": {
+   "name": "Tarcal",
+   "title": "No bathing. No bathing, either",
+   "story": [
+    "A granite Christ stands above the village, 8.5 metres tall and weighing 50 tonnes. He is not small. *Looking up from below, you immediately think back over your past week.*",
+    "Steps lead up to him, and with every step the statue gets bigger. From the top you can see Tarcal, the vineyards and, on a clear day, all the way to Tiszaújváros. *The steps are long. The view is a good excuse to stop on the way.*",
+    "On the other side of the hill is the quarry lake. They used to cut stone here; now turquoise water lies between the rock faces. In Hungarian it’s also called a *tengerszem*, an “eye of the sea”, *although the sea is quite a long way from here.*",
+    "Bathing is forbidden. They painted it on the rocks twice, with two different verbs and three exclamation marks each. *If you’re still looking for a third reason, the next rock warns of falling stones.*"
+   ],
+   "why": "Because you rarely find so much blessing and so many bans on one hill.",
+   "knowTitle": "Good to know",
+   "know": [
+    "🅿️ Leave the car [here](https://www.google.com/maps/search/?api=1&query=48.127704,21.348782), by the church. From there it’s a 561-metre walk to the statue, and 65 metres up.",
+    "♿ There is also an accessible parking space by the statue.",
+    "⚠️ Rocks may fall by the lake: stay away from the foot of the cliff, and don’t swim!"
+   ]
+  }
+ },
+ {
+  "id": "tallya",
+  "region": "zemplen",
+  "day": 1,
+  "go": "T%C3%A1llya",
+  "photos": [
+   "tallya-templom",
+   "tallya-haz"
+  ],
+  "hu": {
+   "name": "Tállya",
+   "title": "Ahol a szent is szüretel",
+   "story": [
+    "1992-ben szakemberek kimérték, hogy Európa mértani közepe Tállya. Azóta több település is kimérte, hogy nem. *Európa ilyen: a közepén sem tud megegyezni.* Az emlékére négyméteres, fából faragott főnixmadár áll a főút mellett.",
+    "A katolikus templom egyik oltárképén Szent Vencel szüretel. *Hegyalján a szentség nem mentesít a munka alól.* A bort is előtte szentelik meg.",
+    "Az evangélikusoknál Kossuth Lajost keresztelték, bár az anyakönyv leégett. A templomuk alá pince nyúlik, és egyszer be is szakadt, a tornyot 1931-ben kellett miatta rendbe tenni. *Itt a bor még a templomnál is mélyebbről jön.*",
+    "Egy tállyai háznak a mása a Szentendrei Skanzenben áll. *Néha a látnivaló is kirándul.*",
+    "Mi 2013-ban egy koncertre jöttünk ide, egy egész sült kacsával a hasunkban. *A kacsa története a következő megállónál.*"
+   ],
+   "why": "Mert innen Európában minden irány kifelé visz.",
+   "knowTitle": "Jó tudni",
+   "know": [
+    "⛪ A templom belseje a látnivaló. Ha zárva van, a plébánián érdemes érdeklődni.",
+    "🍷 A szamorodni nevű tokaji bor neve lengyelül van: *samorodny*, vagyis ahogy magától termett. A lengyel kereskedők évszázadokon át vitték innen a bort Krakkóba. *A nevet itt hagyták.*"
+   ]
+  },
+  "pl": {
+   "name": "Tállya",
+   "title": "Gdzie nawet święty zbiera winogrona",
+   "story": [
+    "W 1992 roku specjaliści wymierzyli, że geometryczny środek Europy to Tállya. Od tamtej pory kilka innych miejscowości wymierzyło, że nie. *Taka już jest Europa: nawet co do środka nie umie się dogadać.* Na pamiątkę przy głównej drodze stoi czterometrowy feniks wyrzeźbiony z drewna.",
+    "Na jednym z obrazów ołtarzowych w kościele katolickim święty Wacław zbiera winogrona. *W Hegyalji świętość nie zwalnia z pracy.* Przed nim święci się też wino.",
+    "U ewangelików ochrzczono Lajosa Kossutha, choć księga metrykalna spłonęła. Pod ich kościół sięga piwnica, która kiedyś się zawaliła, i w 1931 roku trzeba było przez to naprawiać wieżę. *Wino pochodzi tu z jeszcze głębszych warstw niż kościół.*",
+    "Kopia jednego z domów z Tállyi stoi w skansenie w Szentendre. *Czasem i zabytek jedzie na wycieczkę.*",
+    "My przyjechaliśmy tu w 2013 roku na koncert, z całą pieczoną kaczką w brzuchu. *Historia kaczki na następnym przystanku.*"
+   ],
+   "why": "Bo stąd każdy kierunek w Europie prowadzi na zewnątrz.",
+   "knowTitle": "Warto wiedzieć",
+   "know": [
+    "⛪ Najciekawsze jest wnętrze kościoła. Jeśli jest zamknięty, warto zapytać na plebanii.",
+    "🍷 Nazwa tokajskiego wina szamorodni pochodzi z polskiego: *samorodny*, czyli taki, jaki sam się urodził. Polscy kupcy przez stulecia wozili stąd wino do Krakowa. *Nazwę zostawili tutaj.*"
+   ]
+  },
+  "en": {
+   "name": "Tállya",
+   "title": "Where even the saint picks grapes",
+   "story": [
+    "In 1992 experts worked out that the geometric centre of Europe is Tállya. Since then several other places have worked out that it isn’t. *That’s Europe for you: it can’t even agree on its own middle.* A four-metre phoenix carved from wood stands by the main road to mark the spot.",
+    "On one of the altarpieces in the Catholic church, Saint Wenceslas is picking grapes. *In Hegyalja, being a saint doesn’t get you out of work.* The wine is blessed in front of him, too.",
+    "The Lutherans baptised Lajos Kossuth, the great Hungarian statesman, although the register burned. A cellar runs under their church; it once caved in, and the tower had to be repaired in 1931 because of it. *Here the wine comes from even deeper down than the church.*",
+    "A copy of a house from Tállya stands in the open-air museum in Szentendre. *Sometimes the sights go on a trip, too.*",
+    "We came here for a concert in 2013, with a whole roast duck inside us. *The story of the duck is at the next stop.*"
+   ],
+   "why": "Because from here every direction in Europe leads outwards.",
+   "knowTitle": "Good to know",
+   "know": [
+    "⛪ The inside of the church is the thing to see. If it’s closed, try asking at the parish office.",
+    "🍷 The Tokaj wine called szamorodni has a Polish name: *samorodny*, the way it was born. Polish merchants carried wine from here to Kraków for centuries. *They left the name behind.*"
+   ]
+  }
+ },
+ {
+  "id": "boldogkovaralja",
+  "region": "zemplen",
+  "day": 1,
+  "go": "48.344728,21.232518",
+  "photos": [
+   "boldogko-var",
+   "boldogko-2013",
+   "boldogko-2025",
+   "boldogko-hid",
+   "boldogko-gyilokjaro",
+   "boldogko-olomkatona",
+   "boldogko-lovag",
+   "boldogko-kacsa",
+   "boldogko-ketrec",
+   "boldogko-falu"
+  ],
+  "hu": {
+   "name": "Boldogkőváralja",
+   "title": "A lovag, akinek egy forintja hiányzott",
+   "story": [
+    "A monda szerint egy Bodó nevű aszalómester bújtatta el IV. Bélát a tatárok elől. A király birtokot adott neki, cserébe várat kért. Bodónak hét lánya volt, és a kérőknek egy-egy évet kellett dolgozniuk az építkezésen. Hét év alatt fel is épült a vár. *Azóta sem találtak ki jobb módszert a munkaerőhiányra.*",
+    "A vártól fahíd vezet ki egy keskeny sziklára, a végén kis kilátóval. Alattatok a falu, körben a Zemplén. *Itt derül ki, ki az, aki azt mondta, hogy nincs tériszonya.*",
+    "Bent ólomkatonák csatáznak hatalmas terepasztalokon. Van szégyenketrec, amiben nem lehet felegyenesedni, *a fapados repülés őse*, és egy tábla a 17. századi árakkal: egy pisztoly 8 forint, egy közönséges szablya 2, egy pár dupla páncélkesztyű is 2.",
+    "A páncélos lovag bal kezén 2013-ban csak bőrkesztyű volt. *Neki pont egy forintja hiányzott. Ha azóta összegyűlt, szóljatok!*",
+    "A vár alatt van egy középkori étterem. 2013-ban ültünk be a haverommal, egy tállyai koncertre menet. Egész sült kacsa jött, lila káposztával, puliszkával és sörrel. Evőeszköznek kaptunk mellé egy nagy kést és egy jókora fakanalat. *A többit a kezünkre bízták.*",
+    "Hoztak mellé egy nagy tál vizet, citromkarikákkal. Néztem, hogy ez mi lehet. Leves? Limonádé? *Kézmosó.* Aki akart, beöltözhetett egy apródköpenybe, abba lehetett kezet törölni. *Életemben először volt hivatalos, hogy a ruhámba törlöm a kezem.*"
+   ],
+   "why": "Mert 2013-ban itt voltunk, és 2025-ben megint. *A vár nem változott. Mi se. Na jó, a vár nem.*",
+   "knowTitle": "Jó tudni",
+   "know": [
+    "🅿️ Az autót a vár alatti parkolóban hagyjátok, onnan pár perc séta fölfelé. Úgy tudom, most ingyenes, de a helyszíni táblát azért nézzétek meg.",
+    "🍗 Az étterem neve **Castrum Boldua**. Asztalt [foglaljatok előre](https://boldogkovara.hu/vendeglatok-latnivalok/)! *Végre egy hely, ahol a gyerek rendesen eszik.*",
+    "📅 Indulás előtt nézzétek meg a [nyitvatartást](https://boldogkovara.hu/): a várat felújítják, és emiatt hétköznap zárva lehet. Az étterem télen nem minden nap van nyitva.",
+    "🥾 A fahídhoz zárt cipőt hozzatok."
+   ]
+  },
+  "pl": {
+   "name": "Boldogkőváralja",
+   "title": "Rycerz, któremu zabrakło jednego forinta",
+   "story": [
+    "Według legendy niejaki Bodó, który suszył owoce, ukrył króla Belę IV przed Tatarami. Król dał mu ziemię, ale w zamian chciał zamku. Bodó miał siedem córek, a każdy zalotnik musiał przepracować rok na budowie. Po siedmiu latach zamek stał. *Do dziś nie wymyślono lepszego sposobu na brak rąk do pracy.*",
+    "Z zamku drewniany most prowadzi na wąską skałę, a na jej końcu jest mały punkt widokowy. Pod wami wieś, dookoła góry Zemplén. *Tutaj wychodzi na jaw, kto kłamał, że nie ma lęku wysokości.*",
+    "W środku ołowiane żołnierzyki toczą bitwy na ogromnych makietach. Jest klatka hańby, w której nie da się wyprostować, *prababcia tanich linii lotniczych*, i tablica z cenami z XVII wieku: pistolet 8 forintów, zwykła szabla 2, para podwójnych rękawic pancernych też 2.",
+    "Rycerz w zbroi miał w 2013 roku na lewej dłoni tylko skórzaną rękawiczkę. *Zabrakło mu dokładnie jednego forinta. Jeśli już uzbierał, dajcie znać!*",
+    "Pod zamkiem jest średniowieczna restauracja. W 2013 roku wstąpiliśmy tam z kumplem w drodze na koncert w Tállyi. Podali całą pieczoną kaczkę z czerwoną kapustą, mamałygą i piwem. Ze sztućców dostaliśmy duży nóż i porządną drewnianą łyżkę. *Resztę powierzono naszym rękom.*",
+    "Do tego przynieśli dużą misę wody z plasterkami cytryny. Patrzę i myślę: co to może być? Zupa? Lemoniada? *Do mycia rąk.* Kto chciał, mógł się przebrać w strój giermka i w niego wycierać ręce. *Pierwszy raz w życiu oficjalnie wycierałem ręce w ubranie.*"
+   ],
+   "why": "Bo byliśmy tu w 2013 roku i znowu w 2025. *Zamek się nie zmienił. My też nie. No dobrze, zamek nie.*",
+   "knowTitle": "Warto wiedzieć",
+   "know": [
+    "🅿️ Auto zostawcie na parkingu pod zamkiem, stamtąd to kilka minut pod górę. O ile wiem, teraz jest bezpłatny, ale spójrzcie na tablicę na miejscu.",
+    "🍗 Restauracja nazywa się **Castrum Boldua**. Stolik [zarezerwujcie wcześniej](https://boldogkovara.hu/vendeglatok-latnivalok/)! *Nareszcie miejsce, w którym dziecko je jak należy.*",
+    "📅 Przed wyjazdem sprawdźcie [godziny otwarcia](https://boldogkovara.hu/): zamek jest remontowany i w dni powszednie może być zamknięty. Restauracja zimą nie działa codziennie.",
+    "🥾 Na drewniany most załóżcie pełne buty."
+   ]
+  },
+  "en": {
+   "name": "Boldogkőváralja",
+   "title": "The knight who was one forint short",
+   "story": [
+    "Legend says a fruit-drier called Bodó hid King Béla IV from the Mongols. The king gave him land and asked for a castle in return. Bodó had seven daughters, and each suitor had to work on the building for a year. Seven years later the castle was finished. *Nobody has come up with a better answer to a labour shortage since.*",
+    "From the castle a wooden bridge leads out onto a narrow rock, with a small lookout at the end. The village is below you, the Zemplén hills all around. *This is where you find out who lied about not being afraid of heights.*",
+    "Inside, tin soldiers fight battles on huge dioramas. There’s a cage of shame you can’t stand up straight in, *the ancestor of budget airlines*, and a board with 17th-century prices: a pistol cost 8 forints, an ordinary sabre 2, and a pair of double armoured gloves 2 as well.",
+    "In 2013 the knight in armour had only a leather glove on his left hand. *He was exactly one forint short. If he has saved up since, let me know!*",
+    "There’s a medieval restaurant below the castle. A friend and I sat down there in 2013, on our way to a concert in Tállya. Out came a whole roast duck with red cabbage, polenta and beer. For cutlery we got a big knife and a hefty wooden spoon. *The rest was left to our hands.*",
+    "They also brought a big bowl of water with slices of lemon in it. I wondered what it could be. Soup? Lemonade? *It was for washing your hands.* If you liked, you could dress up in a page’s tunic and wipe your hands on that. *The first time in my life I was officially allowed to wipe my hands on my clothes.*"
+   ],
+   "why": "Because we were here in 2013, and again in 2025. *The castle hasn’t changed. Neither have we. All right, the castle hasn’t.*",
+   "knowTitle": "Good to know",
+   "know": [
+    "🅿️ Leave the car in the car park below the castle; it’s a few minutes’ walk up from there. As far as I know it’s free at the moment, but have a look at the sign.",
+    "🍗 The restaurant is called **Castrum Boldua**. [Book a table](https://boldogkovara.hu/vendeglatok-latnivalok/) in advance! *At last, a place where children eat properly.*",
+    "📅 Check the [opening hours](https://boldogkovara.hu/) before you set off: the castle is being renovated and may be closed on weekdays. In winter the restaurant isn’t open every day.",
+    "🥾 Wear proper shoes for the wooden bridge."
+   ]
+  }
+ },
+ {
+  "id": "szegilong",
+  "region": "zemplen",
+  "day": 2,
+  "go": "Szegilong",
+  "photos": [
+   "szegilong-emu"
+  ],
+  "hu": {
+   "name": "Szegilong",
+   "title": "Terepszemle két emuval",
+   "story": [
+    "Szegilong nem volt betervezve. Goldykának pisilnie kellett, ezért megálltunk. *Ő a szerkesztőségben a fűminőségért felel, úgyhogy hivatalosan ez munka volt.*",
+    "A kerítés mögött pedig ott állt két emu. Tokaj-Hegyalján az ember várra számít, borra, esetleg gólyára. *Ausztráliára kevésbé.*",
+    "Megkérdeztük tőlük, merre tovább. Az egyik balra nézett, a másik jobbra. *Így mentünk Sárospatakra.*"
+   ],
+   "why": "Mert a legjobb megállót nem mindig a sofőr választja.",
+   "knowTitle": "Jó tudni",
+   "know": [
+    "🐦 Az emuk valakihez tartoznak: kerítésen kívülről nézzétek, és ne etessétek őket. *Azt, hogy ma is ott vannak-e, nem garantáljuk. Goldyka se kapott róla igazolást.*"
+   ]
+  },
+  "pl": {
+   "name": "Szegilong",
+   "title": "Inspekcja terenu z dwoma emu",
+   "story": [
+    "Szegilong nie było w planie. Goldyka musiała się wysiusiać, więc stanęliśmy. *W redakcji odpowiada za jakość trawy, więc oficjalnie to była praca.*",
+    "A za płotem stały dwa emu. W regionie Tokaju człowiek spodziewa się zamku, wina, ewentualnie bociana. *Australii raczej mniej.*",
+    "Zapytaliśmy je, którędy dalej. Jedno spojrzało w lewo, drugie w prawo. *I tak pojechaliśmy do Sárospatak.*"
+   ],
+   "why": "Bo najlepszego przystanku nie zawsze wybiera kierowca.",
+   "knowTitle": "Warto wiedzieć",
+   "know": [
+    "🐦 Emu do kogoś należą: oglądajcie je zza płotu i nie karmcie. *Nie gwarantujemy, że nadal tam są. Goldyka też nie dostała zaświadczenia.*"
+   ]
+  },
+  "en": {
+   "name": "Szegilong",
+   "title": "A field inspection with two emus",
+   "story": [
+    "Szegilong wasn’t in the plan. Goldyka needed a wee, so we stopped. *She is in charge of grass quality on our staff, so officially this was work.*",
+    "And there, behind the fence, stood two emus. In the Tokaj region you expect a castle, wine, perhaps a stork. *Australia, not so much.*",
+    "We asked them the way. One looked left, the other looked right. *And that’s how we got to Sárospatak.*"
+   ],
+   "why": "Because it isn’t always the driver who picks the best stop.",
+   "knowTitle": "Good to know",
+   "know": [
+    "🐦 The emus belong to somebody: watch them from outside the fence, and don’t feed them. *We can’t promise they’re still there. Goldyka didn’t get it in writing, either.*"
+   ]
+  }
+ },
+ {
+  "id": "sarospatak",
+  "region": "zemplen",
+  "day": 2,
+  "go": "48.314825,21.565432",
+  "photos": [
+   "patak-torony",
+   "patak-agyu",
+   "patak-szobor",
+   "patak-templom",
+   "patak-kapu",
+   "patak-tabla",
+   "patak-pad",
+   "patak-jatszoter"
+  ],
+  "hu": {
+   "name": "Sárospatak",
+   "title": "Indokolatlanul szétszórt ágyúk",
+   "story": [
+    "Sárospatakon az ember ágyúba botlik. Először azt hittük, itt felejtették őket. *Aztán kiderült, hogy itt gyártották.* I. Rákóczi György ágyúöntő műhelyében 1631 és 1648 között legalább nyolcvan készült. A műhely ma múzeum.",
+    "A várban van egy kerek erkélyszoba, a mennyezetén rózsával. Latinul *sub rosa*, a rózsa alatt: ami itt elhangzik, az titok. A hagyomány szerint a Habsburgok ellen itt szervezkedtek. *Ma belépővel lehet titkolózni.*",
+    "A templom előtt bronz ló, rajta Szent Erzsébet, mellette a férje. A pillanatot ábrázolja, amikor elindulnak Patakról Wartburg felé. A közeli padon ez áll: „II. Endre édes leánya, Szent Erzsébet hazaérkezett.” *A szobron még indul, a padon már itthon van.*",
+    "A régi városkapu felirata 1541-ből való: „Boldog az a város, amelyben Isten igéje prédikáltatik.” Az angol fordításba egy betűhiba csúszott: *which* helyett *witch*. *Boszorkányt azért nem láttunk.*"
+   ],
+   "why": "Mert ennyi ágyú között életetekben nem voltatok ilyen biztonságban.",
+   "knowTitle": "Jó tudni",
+   "know": [
+    "🅿️ Az autót [itt](https://www.google.com/maps/search/?api=1&query=48.314825,21.565432) hagytuk, a vár közelében. A térkép buszparkolónak hívja, de 2017-ben autóknak is volt hely. A táblát azért nézzétek meg. *Mi autóval voltunk, de sokan voltunk benne.*",
+    "🌳 A várkert kapuja a 2017-es tábla szerint egész évben nyitva, 5 és 22 óra között. A múzeum nyitvatartását külön [nézzétek meg](https://rakoczimuzeum.hu/).",
+    "🐶 A kutyát pórázon vigyétek. A falakra mászni tilos és életveszélyes.",
+    "🛝 A várfal alatt játszótér van, saját faerőddel.",
+    "🇵🇱 II. Rákóczi Ferenc, a vár egykori ura 1701-ben Lengyelországba szökött a bécsújhelyi börtönből. *Jó barátot jó időben kell találni.*"
+   ]
+  },
+  "pl": {
+   "name": "Sárospatak",
+   "title": "Armaty rozrzucone bez powodu",
+   "story": [
+    "W Sárospatak człowiek potyka się o armaty. Najpierw myśleliśmy, że ktoś je tu zapomniał. *Potem się okazało, że tu je robiono.* W odlewni Jerzego I Rakoczego w latach 1631–1648 powstało ich co najmniej osiemdziesiąt. Dziś odlewnia jest muzeum.",
+    "W zamku jest okrągły pokój w wykuszu, z różą na sklepieniu. Po łacinie *sub rosa*, pod różą: co tu się powie, zostaje tajemnicą. Według tradycji to tutaj spiskowano przeciwko Habsburgom. *Dziś spiskować można po kupieniu biletu.*",
+    "Przed kościołem stoi koń z brązu, na nim święta Elżbieta, a obok jej mąż. To chwila, w której wyruszają z Patak do Wartburga. Na ławce w pobliżu czytamy po węgiersku: „Święta Elżbieta, córka Andrzeja II, wróciła do domu”. *Na pomniku dopiero wyjeżdża, na ławce już jest w domu.*",
+    "Napis na starej bramie miejskiej pochodzi z 1541 roku: „Szczęśliwe to miasto, w którym głosi się słowo Boże”. Do angielskiego tłumaczenia wkradła się literówka: zamiast *which* (które) jest *witch*, czyli czarownica. *Czarownicy jednak nie widzieliśmy.*"
+   ],
+   "why": "Bo wśród tylu armat jeszcze nigdy nie byliście tak bezpieczni.",
+   "knowTitle": "Warto wiedzieć",
+   "know": [
+    "🅿️ Auto zostawiliśmy [tutaj](https://www.google.com/maps/search/?api=1&query=48.314825,21.565432), blisko zamku. Mapa nazywa to parkingiem dla autobusów, ale w 2017 roku było też miejsce dla aut. Spójrzcie jednak na znak. *My byliśmy autem, ale było nas w nim sporo.*",
+    "🌳 Według tablicy z 2017 roku brama ogrodu zamkowego jest otwarta przez cały rok od 5 do 22. Godziny otwarcia muzeum [sprawdźcie](https://rakoczimuzeum.hu/) osobno.",
+    "🐶 Psa prowadźcie na smyczy. Wchodzenie na mury jest zabronione i grozi śmiercią.",
+    "🛝 Pod murem zamkowym jest plac zabaw z własną drewnianą twierdzą.",
+    "🇵🇱 Franciszek II Rakoczy, dawny pan tego zamku, w 1701 roku uciekł z więzienia w Wiener Neustadt do Polski. *Dobrego przyjaciela trzeba znaleźć w dobrym momencie.*"
+   ]
+  },
+  "en": {
+   "name": "Sárospatak",
+   "title": "Cannons scattered for no good reason",
+   "story": [
+    "In Sárospatak you keep tripping over cannons. At first we thought somebody had left them behind. *Then it turned out they were made here.* At least eighty were cast in György Rákóczi I’s foundry between 1631 and 1648. Today the foundry is a museum.",
+    "The castle has a round bay room with a rose on its ceiling. In Latin that’s *sub rosa*, under the rose: whatever is said here stays secret. Tradition says this is where they plotted against the Habsburgs. *These days you can keep secrets here with a valid ticket.*",
+    "In front of the church stands a bronze horse with Saint Elizabeth on its back and her husband beside her. It shows the moment they set off from Patak for Wartburg. A bench nearby says, in Hungarian: “Saint Elizabeth, daughter of Andrew II, has come home.” *On the statue she’s just leaving; on the bench she’s already back.*",
+    "The inscription on the old town gate dates from 1541. The plaque translates it as “Happy is the very town in witch God’s Word is preached”. *Yes, witch. We didn’t see one, though.*"
+   ],
+   "why": "Because you’ve never been so safe among so many cannons.",
+   "knowTitle": "Good to know",
+   "know": [
+    "🅿️ We left the car [here](https://www.google.com/maps/search/?api=1&query=48.314825,21.565432), close to the castle. The map calls it a coach park, but in 2017 there was room for cars, too. Check the sign, though. *We came by car, but there were a lot of us in it.*",
+    "🌳 According to the board in 2017, the castle garden gate is open all year from 5 am to 10 pm. [Check](https://rakoczimuzeum.hu/) the museum’s opening hours separately.",
+    "🐶 Keep your dog on a lead. Climbing on the walls is forbidden and could kill you.",
+    "🛝 There’s a playground below the castle wall, with its own wooden fortress.",
+    "🇵🇱 Ferenc Rákóczi II, once lord of this castle, escaped from prison in Wiener Neustadt to Poland in 1701. *It pays to find a good friend at the right time.*"
+   ]
+  }
+ },
+ {
+  "id": "tengerszem",
+  "region": "zemplen",
+  "day": 2,
+  "go": "48.351153,21.567217",
+  "photos": [
+   "tengerszem-kapu",
+   "tengerszem-hasadek",
+   "tengerszem-tukor",
+   "tengerszem-felulrol",
+   "tengerszem-fal",
+   "tengerszem-ut",
+   "tengerszem-vissza",
+   "tengerszem-goldyka",
+   "tengerszem-alvas"
+  ],
+  "hu": {
+   "name": "Megyer-hegyi tengerszem",
+   "title": "A fordított világ",
+   "story": [
+    "Egy hosszú, köves úton mentünk fel, szőlők között. Félúton érdemes visszanézni: gyönyörű. *És legalább látszik, miért fáj a lábad.*",
+    "Fent sziklafalak között ott a tó. Olyan sima volt a víze, hogy ha belenéztél, egy fordított világ nézett vissza: lent az ég, fejjel lefelé a fák. *Mi egyenesen álltunk, azt hiszem.*",
+    "Pedig ezt nem a természet kezdte. A 15. századtól malomkövet fejtettek itt, kézi erővel, a végén évi 300-450 darabot. 1907-ben abbahagyták, a gödör megtelt vízzel. 2011-ben egy internetes szavazáson ez lett Magyarország legszebb természeti csodája. *Négyszáz év munka, és a természet vitte el a díjat.*",
+    "Goldyka kölyökként végigcsinálta. A végén elaludt a gazdi karjában. *A fűminőség kiváló, a jelentést másnap írta meg.*"
+   ],
+   "why": "Mert itt az ég is lent van.",
+   "knowTitle": "Jó tudni",
+   "know": [
+    "🅿️ 2017-ben még [lent, az út mellett](https://www.google.com/maps/search/?api=1&query=48.338616,21.579351) parkoltunk. Azóta van egy [rendes parkoló](https://www.google.com/maps/search/?api=1&query=48.351153,21.567217) jóval feljebb, légvonalban bő másfél kilométerrel közelebb. *Mi ezt gyalog tudtuk meg.*",
+    "🥾 Zárt cipő kell. A tó 6,5 méter mély, a sziklák széle meredek.",
+    "🪧 A tó körül 1,1 kilométeres tanösvény visz végig, táblákkal a malomkövekről."
+   ]
+  },
+  "pl": {
+   "name": "Morskie Oko na Megyer-hegy",
+   "title": "Świat na opak",
+   "story": [
+    "Tak, tutaj też jest Morskie Oko. *I nie trzeba stać w kolejce.* Szliśmy pod górę długą, kamienistą drogą między winnicami. W połowie warto się obejrzeć: przepięknie. *I przynajmniej widać, dlaczego bolą was nogi.*",
+    "Na górze, między skalnymi ścianami, jest jezioro. Woda była tak gładka, że kiedy się w nią spojrzało, patrzył na nas świat na opak: niebo na dole, drzewa do góry nogami. *My staliśmy prosto. Tak mi się wydaje.*",
+    "A przecież to nie natura zaczęła. Od XV wieku ręcznie wykuwano tu kamienie młyńskie, pod koniec 300–450 sztuk rocznie. W 1907 roku przestano, a wyrobisko wypełniła woda. W 2011 roku w internetowym głosowaniu jezioro uznano za najpiękniejszy cud natury na Węgrzech. *Czterysta lat pracy, a nagrodę zgarnęła natura.*",
+    "Goldyka jako szczeniak przeszła całą trasę. Na koniec zasnęła na rękach. *Jakość trawy doskonała, raport napisała następnego dnia.*"
+   ],
+   "why": "Bo tutaj nawet niebo jest na dole.",
+   "knowTitle": "Warto wiedzieć",
+   "know": [
+    "🅿️ W 2017 roku parkowaliśmy jeszcze [na dole, przy drodze](https://www.google.com/maps/search/?api=1&query=48.338616,21.579351). Od tamtej pory powstał [porządny parking](https://www.google.com/maps/search/?api=1&query=48.351153,21.567217) dużo wyżej, w linii prostej ponad półtora kilometra bliżej. *My tę odległość poznaliśmy pieszo.*",
+    "🥾 Potrzebne są pełne buty. Jezioro ma 6,5 metra głębokości, a krawędzie skał są strome.",
+    "🪧 Wokół jeziora prowadzi ścieżka edukacyjna o długości 1,1 km, z tablicami o kamieniach młyńskich."
+   ]
+  },
+  "en": {
+   "name": "Megyer-hegy tarn",
+   "title": "The upside-down world",
+   "story": [
+    "We walked up a long, stony road between the vineyards. Look back halfway: it’s beautiful. *And at least you can see why your legs hurt.*",
+    "At the top, between walls of rock, lies the lake. The water was so smooth that when you looked into it, an upside-down world looked back: sky at the bottom, trees on their heads. *We were the right way up. I think.*",
+    "And yet nature didn’t start this. From the 15th century millstones were cut here by hand, 300 to 450 a year towards the end. In 1907 they stopped, and the pit filled with water. In 2011 it was voted Hungary’s most beautiful natural wonder in an online poll. *Four hundred years of work, and nature took the prize.*",
+    "Goldyka did the whole walk as a puppy. At the end she fell asleep in our arms. *Grass quality excellent; she wrote up the report the next day.*"
+   ],
+   "why": "Because here even the sky is down below.",
+   "knowTitle": "Good to know",
+   "know": [
+    "🅿️ In 2017 we still parked [at the bottom, by the road](https://www.google.com/maps/search/?api=1&query=48.338616,21.579351). Since then a [proper car park](https://www.google.com/maps/search/?api=1&query=48.351153,21.567217) has appeared much higher up, over a kilometre and a half closer as the crow flies. *We learned that distance on foot.*",
+    "🥾 You need proper shoes. The lake is 6.5 metres deep and the edges of the rocks are steep.",
+    "🪧 A 1.1 km nature trail runs around the lake, with boards about the millstones."
    ]
   }
  }
@@ -3968,6 +4431,795 @@ const PHOTOS = {
   "en": {
    "alt": "Park with a playground, paths and a rock face, the palace rising above it",
    "cap": "The bottom of the garden. Palace above, slide below."
+  }
+ },
+ "szerencs-kapu": {
+  "w": 1600,
+  "h": 900,
+  "small": 800,
+  "hu": {
+   "alt": "Két magas kőtorony az út két oldalán, tetejükön égnek álló fagerendákkal",
+   "cap": "Tokaj-Hegyalja kapuja 2018-ban, négy évvel a vihar előtt. Még nem sejtett semmit."
+  },
+  "pl": {
+   "alt": "Dwie wysokie kamienne wieże po obu stronach drogi, na szczycie sterczące drewniane belki",
+   "cap": "Brama Tokaj-Hegyalji w 2018 roku, cztery lata przed burzą. Jeszcze niczego się nie spodziewała."
+  },
+  "en": {
+   "alt": "Two tall stone towers on either side of the road, topped with upright wooden beams",
+   "cap": "The gate of Tokaj-Hegyalja in 2018, four years before the storm. It suspected nothing."
+  }
+ },
+ "szerencs-korforgalom": {
+  "w": 1600,
+  "h": 900,
+  "small": 800,
+  "hu": {
+   "alt": "Körforgalom füves dombokkal, rajtuk kettős kereszt, jobbra két téglakémény",
+   "cap": "Három domb, egy korona, egy kettős kereszt. Jobbra a cukorgyár két kéménye. 2018"
+  },
+  "pl": {
+   "alt": "Rondo z trawiastymi wzgórkami i podwójnym krzyżem, po prawej dwa ceglane kominy",
+   "cap": "Trzy wzgórza, korona i podwójny krzyż. Po prawej dwa kominy cukrowni. 2018"
+  },
+  "en": {
+   "alt": "A roundabout with grassy mounds and a double cross, two brick chimneys on the right",
+   "cap": "Three hills, a crown and a double cross. On the right, the sugar factory’s two chimneys. 2018"
+  }
+ },
+ "szerencs-cukorgyar": {
+  "w": 997,
+  "h": 748,
+  "small": 800,
+  "credit": {
+   "by": "Rákász Mihály",
+   "url": "https://commons.wikimedia.org/wiki/File:Cukorgy%C3%A1r_Szerencs.jpg",
+   "lic": "public domain",
+   "mod": "blur"
+  },
+  "hu": {
+   "alt": "Íves vaskapu Szerencsi Cukorgyár felirattal, mögötte két téglakémény",
+   "cap": "A cukorgyár már nem dolgozik. A kapuja még szépen köszön."
+  },
+  "pl": {
+   "alt": "Łukowa żelazna brama z napisem Szerencsi Cukorgyár, za nią dwa ceglane kominy",
+   "cap": "Cukrownia już nie pracuje. Jej brama wciąż ładnie się wita."
+  },
+  "en": {
+   "alt": "An arched iron gate reading Szerencsi Cukorgyár, two brick chimneys behind it",
+   "cap": "The sugar factory no longer works. Its gate still says a nice hello."
+  }
+ },
+ "szerencs-varkapu": {
+  "w": 1280,
+  "h": 719,
+  "small": 800,
+  "credit": {
+   "by": "Gg. Any",
+   "lic": "CC BY-SA 4.0",
+   "lu": "https://creativecommons.org/licenses/by-sa/4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Castle_of_Szerencs,_Hungary_1.jpg",
+   "mod": "blur"
+  },
+  "hu": {
+   "alt": "Kőfal boltíves kapuval, fölötte magyar zászló",
+   "cap": "A vár kapuja. Félig mindig nyitva, a másik fele a biztonság kedvéért."
+  },
+  "pl": {
+   "alt": "Kamienny mur z łukową bramą, nad nią węgierska flaga",
+   "cap": "Brama zamku. Połowa otwarta, druga połowa na wszelki wypadek."
+  },
+  "en": {
+   "alt": "A stone wall with an arched gate and a Hungarian flag above it",
+   "cap": "The castle gate. Half of it open, the other half just in case."
+  }
+ },
+ "szerencs-muzeum": {
+  "w": 1280,
+  "h": 719,
+  "small": 800,
+  "credit": {
+   "by": "Gg. Any",
+   "lic": "CC BY-SA 4.0",
+   "lu": "https://creativecommons.org/licenses/by-sa/4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Castle_of_Szerencs,_Hungary_5.jpg",
+   "mod": "small"
+  },
+  "hu": {
+   "alt": "Várudvar Múzeum felirattal, festett lovag és pár, a bejárat mellett motor",
+   "cap": "Lovagok, hercegnő, motor. A várban minden korszak parkolhat."
+  },
+  "pl": {
+   "alt": "Dziedziniec zamku z napisem Múzeum, malowany rycerz i para, przy wejściu motocykl",
+   "cap": "Rycerz, księżniczka, motocykl. Na zamku może zaparkować każda epoka."
+  },
+  "en": {
+   "alt": "A castle courtyard with a Múzeum sign, a painted knight and couple, and a motorbike by the door",
+   "cap": "Knight, princess, motorbike. Every era may park at the castle."
+  }
+ },
+ "szerencs-agyu": {
+  "w": 922,
+  "h": 692,
+  "small": 800,
+  "credit": {
+   "by": "Gulyastorm",
+   "lic": "CC BY-SA 4.0",
+   "lu": "https://creativecommons.org/licenses/by-sa/4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Castle_of_Szerencs_%2804%29.jpg",
+   "mod": "small"
+  },
+  "hu": {
+   "alt": "Fekete ágyú a várkertben, kőfal előtt",
+   "cap": "A kertet ágyú őrzi. A fűre lépni mindenki saját felelősségére."
+  },
+  "pl": {
+   "alt": "Czarna armata w ogrodzie zamkowym przed kamiennym murem",
+   "cap": "Ogrodu pilnuje armata. Na trawę wchodzicie na własną odpowiedzialność."
+  },
+  "en": {
+   "alt": "A black cannon in the castle garden in front of a stone wall",
+   "cap": "A cannon guards the garden. Step on the grass at your own risk."
+  }
+ },
+ "tarcal-banyato": {
+  "w": 1600,
+  "h": 900,
+  "small": 800,
+  "hu": {
+   "alt": "Kék bányató sziklafalak között, a távolban egy hegy tévétoronnyal",
+   "cap": "A tarcali bányató fentről. Nézni szabad."
+  },
+  "pl": {
+   "alt": "Niebieskie jezioro między skalnymi ścianami, w oddali góra z wieżą telewizyjną",
+   "cap": "Jezioro w Tarcalu z góry. Patrzeć wolno."
+  },
+  "en": {
+   "alt": "A blue quarry lake between rock faces, a hill with a TV tower in the distance",
+   "cap": "The quarry lake at Tarcal from above. Looking is allowed."
+  }
+ },
+ "tarcal-szobor": {
+  "w": 1125,
+  "h": 2000,
+  "small": 600,
+  "hu": {
+   "alt": "Óriási gránit Krisztus-szobor alulról, a talapzatánál egy nő néz fel rá",
+   "cap": "8,5 méter, 50 tonna. A méretarány bal oldalt áll."
+  },
+  "pl": {
+   "alt": "Ogromna granitowa figura Chrystusa widziana z dołu, przy cokole patrzy na nią kobieta",
+   "cap": "8,5 metra, 50 ton. Skala porównawcza stoi po lewej."
+  },
+  "en": {
+   "alt": "A giant granite statue of Christ from below, a woman looking up at it from the plinth",
+   "cap": "8.5 metres, 50 tonnes. The scale is standing on the left."
+  }
+ },
+ "tarcal-lepcso": {
+  "w": 1125,
+  "h": 2000,
+  "small": 600,
+  "hu": {
+   "alt": "Hosszú lépcsősor, a tetején kicsinek látszó fehér szobor",
+   "cap": "Innen még kicsi. Ne higgyetek neki."
+  },
+  "pl": {
+   "alt": "Długie schody, na ich szczycie biała figura, która wydaje się mała",
+   "cap": "Stąd jeszcze mała. Nie dajcie się nabrać."
+  },
+  "en": {
+   "alt": "A long flight of steps with a white statue that looks small at the top",
+   "cap": "He looks small from here. Don’t believe it."
+  }
+ },
+ "tarcal-kilatas": {
+  "w": 1600,
+  "h": 900,
+  "small": 800,
+  "hu": {
+   "alt": "Lefelé vezető lépcső, alatta szőlők és egy piros tetős falu",
+   "cap": "Tarcal fentről. Az a sok lépcső még hátravan."
+  },
+  "pl": {
+   "alt": "Schody w dół, pod nimi winnice i wieś o czerwonych dachach",
+   "cap": "Tarcal z góry. Te wszystkie schody jeszcze przed nami."
+  },
+  "en": {
+   "alt": "Steps leading down to vineyards and a village with red roofs",
+   "cap": "Tarcal from above. All those steps are still to come."
+  }
+ },
+ "tarcal-tilos": {
+  "w": 1600,
+  "h": 900,
+  "small": 800,
+  "hu": {
+   "alt": "Nagy kövek fehérrel festett tiltó feliratokkal",
+   "cap": "Fürdeni tilos, fürödni tilos, a többi omlik"
+  },
+  "pl": {
+   "alt": "Wielkie głazy z zakazami wymalowanymi na biało",
+   "cap": "Dwa zakazy kąpieli i jedno ostrzeżenie. Reszta to kamienie."
+  },
+  "en": {
+   "alt": "Large boulders with bans painted on them in white",
+   "cap": "Two bathing bans and a warning. The rest is just rocks."
+  }
+ },
+ "tarcal-goldyka": {
+  "w": 1600,
+  "h": 900,
+  "small": 800,
+  "hu": {
+   "alt": "Mopsz kék hámban, csukott szemmel, felemelt orral a kék vízparton",
+   "cap": "Goldyka, fűminőségi felelős, vízparti szemlén. Fürödni neki sem szabad."
+  },
+  "pl": {
+   "alt": "Mops w niebieskich szelkach, z zamkniętymi oczami i uniesionym nosem nad błękitną wodą",
+   "cap": "Goldyka, odpowiedzialna za jakość trawy, na inspekcji brzegu. Ona też nie może się kąpać."
+  },
+  "en": {
+   "alt": "A pug in a blue harness by the blue water, eyes closed and nose in the air",
+   "cap": "Goldyka, head of grass quality, inspecting the shore. She isn’t allowed to bathe, either."
+  }
+ },
+ "tarcal-sziklan": {
+  "w": 1600,
+  "h": 900,
+  "small": 800,
+  "hu": {
+   "alt": "Nő áll egy nagy szikla mellett, a sziklán mopsz ül, mögöttük a tó",
+   "cap": "Szerkesztőségi szünet"
+  },
+  "pl": {
+   "alt": "Kobieta stoi przy dużej skale, na skale siedzi mops, za nimi jezioro",
+   "cap": "Przerwa w pracy redakcji"
+  },
+  "en": {
+   "alt": "A woman standing by a large rock with a pug sitting on it, the lake behind them",
+   "cap": "The editorial staff on a break"
+  }
+ },
+ "tarcal-to": {
+  "w": 1600,
+  "h": 900,
+  "small": 800,
+  "hu": {
+   "alt": "Türkizkék tó kövek és sziklafalak között",
+   "cap": "Ennyire kék. Nem mi színeztük."
+  },
+  "pl": {
+   "alt": "Turkusowe jezioro wśród kamieni i skalnych ścian",
+   "cap": "Aż tak niebieskie. To nie my je pokolorowaliśmy."
+  },
+  "en": {
+   "alt": "A turquoise lake among stones and rock faces",
+   "cap": "It really is that blue. We didn’t colour it in."
+  }
+ },
+ "tallya-templom": {
+  "w": 1280,
+  "h": 602,
+  "small": 800,
+  "credit": {
+   "by": "Pasztilla (Terbócs Attila)",
+   "lic": "CC BY-SA 4.0",
+   "lu": "https://creativecommons.org/licenses/by-sa/4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:T%C3%A1llya,_r%C3%B3mai_katolikus_templom_bels%C5%91_tere_2022_03.jpg",
+   "mod": "small"
+  },
+  "hu": {
+   "alt": "Barokk templombelső faragott, aranyozott oltárokkal",
+   "cap": "A tállyai katolikus templom. Valamelyik oltáron épp szüretelnek."
+  },
+  "pl": {
+   "alt": "Barokowe wnętrze kościoła z rzeźbionymi, złoconymi ołtarzami",
+   "cap": "Kościół katolicki w Tállyi. Na którymś ołtarzu właśnie trwa winobranie."
+  },
+  "en": {
+   "alt": "A baroque church interior with carved, gilded altars",
+   "cap": "The Catholic church in Tállya. On one of these altars they’re busy picking grapes."
+  }
+ },
+ "tallya-haz": {
+  "w": 1280,
+  "h": 960,
+  "small": 800,
+  "credit": {
+   "by": "Kaboldy",
+   "lic": "CC BY-SA 3.0",
+   "lu": "https://creativecommons.org/licenses/by-sa/3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Skanzen_II-Tallya_2.JPG",
+   "mod": "small"
+  },
+  "hu": {
+   "alt": "Fehér, emeletes parasztház lépcsővel, a földszintjén cipészműhely cégére",
+   "cap": "Tállyai ház, Szentendrén. Néha a látnivaló is kirándul."
+  },
+  "pl": {
+   "alt": "Biały piętrowy dom ze schodami, na parterze szyld szewca",
+   "cap": "Dom z Tállyi, w Szentendre. Czasem i zabytek jedzie na wycieczkę."
+  },
+  "en": {
+   "alt": "A white two-storey house with outside steps and a cobbler’s sign on the ground floor",
+   "cap": "A house from Tállya, in Szentendre. Sometimes the sights go on a trip, too."
+  }
+ },
+ "boldogko-var": {
+  "w": 1600,
+  "h": 899,
+  "small": 800,
+  "hu": {
+   "alt": "Középkori vár sziklán, kék ég alatt, jobbra fahíd vezet ki egy kiugró sziklára",
+   "cap": "Boldogkő vára. Jobbra a szikla, ahova ki kell menni."
+  },
+  "pl": {
+   "alt": "Średniowieczny zamek na skale pod błękitnym niebem, po prawej drewniany most na wysuniętą skałę",
+   "cap": "Zamek Boldogkő. Po prawej skała, na którą trzeba wyjść."
+  },
+  "en": {
+   "alt": "A medieval castle on a rock under a blue sky, a wooden bridge leading to a jutting crag on the right",
+   "cap": "Boldogkő Castle. On the right, the rock you have to walk out on."
+  }
+ },
+ "boldogko-2013": {
+  "w": 1600,
+  "h": 958,
+  "small": 800,
+  "hu": {
+   "alt": "Fahíd vezet egy keskeny szikla végén álló kis kilátóhoz, lent falu és szántók",
+   "cap": "2013, régi telefon. A kilátó késő délután, aranyban."
+  },
+  "pl": {
+   "alt": "Drewniany most prowadzi do małego punktu widokowego na końcu wąskiej skały, w dole wieś i pola",
+   "cap": "2013, stary telefon. Punkt widokowy późnym popołudniem, cały w złocie."
+  },
+  "en": {
+   "alt": "A wooden bridge leading to a small lookout at the end of a narrow rock, village and fields below",
+   "cap": "2013, old phone. The lookout late in the afternoon, all gold."
+  }
+ },
+ "boldogko-2025": {
+  "w": 1125,
+  "h": 2000,
+  "small": 600,
+  "hu": {
+   "alt": "Ugyanaz a kilátó egy kőből rakott boltíven át nézve, a hídon látogatók",
+   "cap": "2025, új telefon. A kilátó ugyanaz, csak a telefon lett okosabb."
+  },
+  "pl": {
+   "alt": "Ten sam punkt widokowy widziany przez kamienny łuk, na moście turyści",
+   "cap": "2025, nowy telefon. Punkt widokowy ten sam, tylko telefon zmądrzał."
+  },
+  "en": {
+   "alt": "The same lookout seen through a stone arch, visitors on the bridge",
+   "cap": "2025, new phone. Same lookout; only the phone got smarter."
+  }
+ },
+ "boldogko-hid": {
+  "w": 1600,
+  "h": 958,
+  "small": 800,
+  "hu": {
+   "alt": "A vár a kilátóból nézve, a fahíd végén, esti fényben",
+   "cap": "Visszafelé. 2013"
+  },
+  "pl": {
+   "alt": "Zamek widziany z punktu widokowego, na końcu drewnianego mostu, w wieczornym świetle",
+   "cap": "W drodze powrotnej. 2013"
+  },
+  "en": {
+   "alt": "The castle seen from the lookout at the end of the wooden bridge, in evening light",
+   "cap": "On the way back. 2013"
+  }
+ },
+ "boldogko-gyilokjaro": {
+  "w": 1600,
+  "h": 900,
+  "small": 800,
+  "hu": {
+   "alt": "Fából épült folyosó a várfal belső oldalán, háttérben síkság",
+   "cap": "A várfal belülről. A kapaszkodó nem dísz."
+  },
+  "pl": {
+   "alt": "Drewniany ganek po wewnętrznej stronie muru, w tle równina",
+   "cap": "Mur od środka. Poręcz nie jest dla ozdoby."
+  },
+  "en": {
+   "alt": "A wooden walkway along the inside of the castle wall, plains in the background",
+   "cap": "The wall from the inside. The handrail isn’t for show."
+  }
+ },
+ "boldogko-olomkatona": {
+  "w": 1600,
+  "h": 900,
+  "small": 800,
+  "hu": {
+   "alt": "Terepasztal fehér templommal, őszi fákkal és apró katonákkal az ablak előtt",
+   "cap": "Ostrom ólomból. Az ablak mögött az igazi Zemplén."
+  },
+  "pl": {
+   "alt": "Makieta z białym kościołem, jesiennymi drzewami i maleńkimi żołnierzami przed oknem",
+   "cap": "Oblężenie z ołowiu. Za oknem prawdziwe góry Zemplén."
+  },
+  "en": {
+   "alt": "A diorama with a white church, autumn trees and tiny soldiers in front of a window",
+   "cap": "A siege in tin. The real Zemplén is behind the window."
+  }
+ },
+ "boldogko-lovag": {
+  "w": 1125,
+  "h": 1878,
+  "small": 600,
+  "hu": {
+   "alt": "Páncélos lovag, bal kezén csak világos bőrkesztyű",
+   "cap": "Keressétek a hiányzó páncélkesztyűt! 2013"
+  },
+  "pl": {
+   "alt": "Rycerz w zbroi, na lewej dłoni tylko jasna skórzana rękawiczka",
+   "cap": "Szukajcie brakującej rękawicy pancernej! 2013"
+  },
+  "en": {
+   "alt": "A knight in armour with only a pale leather glove on his left hand",
+   "cap": "Find the missing armoured glove! 2013"
+  }
+ },
+ "boldogko-kacsa": {
+  "w": 1600,
+  "h": 958,
+  "small": 800,
+  "hu": {
+   "alt": "Egész sült kacsa fatálon, lila káposztával és puliszkával, a húsba szúrt késsel",
+   "cap": "Egész kacsa, lila káposzta, puliszka. A villát még nem találták fel. 2013"
+  },
+  "pl": {
+   "alt": "Cała pieczona kaczka na drewnianym półmisku z czerwoną kapustą i mamałygą, w mięso wbity nóż",
+   "cap": "Cała kaczka, czerwona kapusta, mamałyga. Widelca jeszcze nie wynaleziono. 2013"
+  },
+  "en": {
+   "alt": "A whole roast duck on a wooden platter with red cabbage and polenta, a knife stuck in the meat",
+   "cap": "A whole duck, red cabbage, polenta. The fork hadn’t been invented yet. 2013"
+  }
+ },
+ "boldogko-ketrec": {
+  "w": 1600,
+  "h": 900,
+  "small": 800,
+  "hu": {
+   "alt": "Alacsony, rácsos faketrec egy sötét teremben, mellette ismertető tábla",
+   "cap": "Szégyenketrec. Lábtér nincs, kézipoggyász felár ellenében."
+  },
+  "pl": {
+   "alt": "Niska drewniana klatka z kratami w ciemnej sali, obok tablica informacyjna",
+   "cap": "Klatka hańby. Brak miejsca na nogi, bagaż podręczny za dopłatą."
+  },
+  "en": {
+   "alt": "A low barred wooden cage in a dark room with an information board beside it",
+   "cap": "The cage of shame. No legroom, hand luggage extra."
+  }
+ },
+ "boldogko-falu": {
+  "w": 1600,
+  "h": 900,
+  "small": 800,
+  "hu": {
+   "alt": "Piros tetős falu dombok között, jobbra a várfal köve",
+   "cap": "Boldogkőváralja, ahogy a vár látja"
+  },
+  "pl": {
+   "alt": "Wieś o czerwonych dachach między wzgórzami, po prawej kamienie muru",
+   "cap": "Boldogkőváralja oczami zamku"
+  },
+  "en": {
+   "alt": "A village with red roofs among the hills, stones of the castle wall on the right",
+   "cap": "Boldogkőváralja as the castle sees it"
+  }
+ },
+ "szegilong-emu": {
+  "w": 1600,
+  "h": 900,
+  "small": 800,
+  "hu": {
+   "alt": "Két emu a drótkerítés mögött, az egyik balra néz, a másik jobbra",
+   "cap": "Útbaigazítás, helyi módra"
+  },
+  "pl": {
+   "alt": "Dwa emu za siatką, jedno patrzy w lewo, drugie w prawo",
+   "cap": "Wskazywanie drogi po miejscowemu"
+  },
+  "en": {
+   "alt": "Two emus behind a wire fence, one looking left, the other right",
+   "cap": "Asking for directions, local style"
+  }
+ },
+ "patak-torony": {
+  "w": 1600,
+  "h": 900,
+  "small": 800,
+  "hu": {
+   "alt": "Zömök kőtorony két kis őrtoronnyal a várfal mögött, balra fehér palotaszárny",
+   "cap": "A Vörös-torony. A színéről ne nyissunk vitát."
+  },
+  "pl": {
+   "alt": "Masywna kamienna wieża z dwiema wieżyczkami za murem, po lewej białe skrzydło pałacu",
+   "cap": "Czerwona Wieża. O kolorze lepiej nie dyskutujmy."
+  },
+  "en": {
+   "alt": "A stout stone tower with two turrets behind the castle wall, a white palace wing on the left",
+   "cap": "The Red Tower. Let’s not argue about the colour."
+  }
+ },
+ "patak-agyu": {
+  "w": 1600,
+  "h": 900,
+  "small": 800,
+  "hu": {
+   "alt": "Ágyú a várkastély kerek sarokerkélye előtt",
+   "cap": "Indokolatlan ágyú, 1. számú"
+  },
+  "pl": {
+   "alt": "Armata przed okrągłym wykuszem zamku",
+   "cap": "Armata bez powodu, numer 1"
+  },
+  "en": {
+   "alt": "A cannon in front of the castle’s round corner bay",
+   "cap": "Cannon for no good reason, no. 1"
+  }
+ },
+ "patak-szobor": {
+  "w": 1600,
+  "h": 900,
+  "small": 800,
+  "hu": {
+   "alt": "Bronz lovas szobor: nő ül a lovon, mellette férfi fogja a kantárt",
+   "cap": "Szent Erzsébet és a férje indulásra készen"
+  },
+  "pl": {
+   "alt": "Pomnik z brązu: kobieta na koniu, obok mężczyzna trzyma uzdę",
+   "cap": "Święta Elżbieta i jej mąż gotowi do drogi"
+  },
+  "en": {
+   "alt": "A bronze statue of a woman on horseback, a man holding the bridle beside her",
+   "cap": "Saint Elizabeth and her husband, ready to go"
+  }
+ },
+ "patak-templom": {
+  "w": 1600,
+  "h": 900,
+  "small": 800,
+  "hu": {
+   "alt": "Gótikus templom fehér toronnyal, előtte virágágyás",
+   "cap": "A vártemplom. Előtte, a bokor mögött Erzsébet lova."
+  },
+  "pl": {
+   "alt": "Gotycki kościół z białą wieżą, przed nim klomb",
+   "cap": "Kościół zamkowy. Przed nim, za krzewem, koń Elżbiety."
+  },
+  "en": {
+   "alt": "A Gothic church with a white tower and a flower bed in front",
+   "cap": "The castle church. In front, behind the bush, Elizabeth’s horse."
+  }
+ },
+ "patak-kapu": {
+  "w": 1600,
+  "h": 900,
+  "small": 800,
+  "hu": {
+   "alt": "Boltíves kőkapu, fölötte latin feliratos tábla",
+   "cap": "1541 óta latinul köszön"
+  },
+  "pl": {
+   "alt": "Kamienna brama z łukiem, nad nią tablica z łacińskim napisem",
+   "cap": "Od 1541 roku wita po łacinie"
+  },
+  "en": {
+   "alt": "An arched stone gate with a Latin inscription above it",
+   "cap": "It has been greeting people in Latin since 1541"
+  }
+ },
+ "patak-tabla": {
+  "w": 1125,
+  "h": 2000,
+  "small": 600,
+  "hu": {
+   "alt": "Kőtábla magyar és angol felirattal a falon",
+   "cap": "Keressétek a boszorkányt! Segítség: angolul van."
+  },
+  "pl": {
+   "alt": "Kamienna tablica z węgierskim i angielskim napisem na murze",
+   "cap": "Znajdźcie czarownicę! Podpowiedź: jest po angielsku."
+  },
+  "en": {
+   "alt": "A stone plaque on the wall in Hungarian and English",
+   "cap": "Find the witch! Hint: she’s in the English part."
+  }
+ },
+ "patak-pad": {
+  "w": 1600,
+  "h": 900,
+  "small": 800,
+  "hu": {
+   "alt": "Faragott fapad rózsával és felirattal",
+   "cap": "„II. Endre édes leánya, Szent Erzsébet hazaérkezett”. És itt le is ülhet."
+  },
+  "pl": {
+   "alt": "Rzeźbiona drewniana ławka z różą i napisem",
+   "cap": "Święta Elżbieta wróciła do domu. I może tu usiąść."
+  },
+  "en": {
+   "alt": "A carved wooden bench with a rose and an inscription",
+   "cap": "Saint Elizabeth has come home. And here she can sit down."
+  }
+ },
+ "patak-jatszoter": {
+  "w": 1600,
+  "h": 900,
+  "small": 800,
+  "hu": {
+   "alt": "Fából épült játszóvár hintákkal a várfal tövében",
+   "cap": "Vár a vár alatt"
+  },
+  "pl": {
+   "alt": "Drewniany zamek do zabawy z huśtawkami pod murem zamkowym",
+   "cap": "Zamek pod zamkiem"
+  },
+  "en": {
+   "alt": "A wooden play fort with swings at the foot of the castle wall",
+   "cap": "A castle below the castle"
+  }
+ },
+ "tengerszem-kapu": {
+  "w": 1600,
+  "h": 900,
+  "small": 800,
+  "hu": {
+   "alt": "Sziklakapun át látszó tó, a vízben tükröződő fák és sziklák",
+   "cap": "Bejárat a fordított világba"
+  },
+  "pl": {
+   "alt": "Jezioro widoczne między skałami, w wodzie odbijają się drzewa i skały",
+   "cap": "Wejście do świata na opak"
+  },
+  "en": {
+   "alt": "A lake seen between two walls of rock, trees and cliffs mirrored in the water",
+   "cap": "The entrance to the upside-down world"
+  }
+ },
+ "tengerszem-hasadek": {
+  "w": 1125,
+  "h": 2000,
+  "small": 600,
+  "hu": {
+   "alt": "Keskeny sziklahasadék, a végén tó és kék ég",
+   "cap": "Ezt mind kézzel fejtették"
+  },
+  "pl": {
+   "alt": "Wąska szczelina skalna, na jej końcu jezioro i błękitne niebo",
+   "cap": "To wszystko wykuto ręcznie"
+  },
+  "en": {
+   "alt": "A narrow cleft in the rock with the lake and blue sky at the end",
+   "cap": "All of this was cut by hand"
+  }
+ },
+ "tengerszem-tukor": {
+  "w": 1600,
+  "h": 900,
+  "small": 800,
+  "hu": {
+   "alt": "Mozdulatlan vízben tükröződő ég és fák a sziklák között",
+   "cap": "Lent van az ég. Nem fordítottuk meg a képet."
+  },
+  "pl": {
+   "alt": "Niebo i drzewa odbite w nieruchomej wodzie między skałami",
+   "cap": "Niebo jest na dole. Nie odwróciliśmy zdjęcia."
+  },
+  "en": {
+   "alt": "Sky and trees mirrored in still water between the rocks",
+   "cap": "The sky is at the bottom. We didn’t flip the photo."
+  }
+ },
+ "tengerszem-felulrol": {
+  "w": 1600,
+  "h": 900,
+  "small": 800,
+  "hu": {
+   "alt": "Sötét vizű tó fentről, körülötte sziklafal és őszi bokrok",
+   "cap": "Fentről fekete, közelről tükör"
+  },
+  "pl": {
+   "alt": "Ciemne jezioro z góry, wokół skalna ściana i jesienne krzewy",
+   "cap": "Z góry czarne, z bliska lustro"
+  },
+  "en": {
+   "alt": "The dark lake from above, with a rock face and autumn bushes around it",
+   "cap": "Black from above, a mirror up close"
+  }
+ },
+ "tengerszem-fal": {
+  "w": 1600,
+  "h": 900,
+  "small": 800,
+  "hu": {
+   "alt": "Magas, világos sziklafal, a tetején korlát mögött kirándulók",
+   "cap": "Fent a korlát, lent a csalán. Középen ne legyen senki."
+  },
+  "pl": {
+   "alt": "Wysoka jasna ściana skalna, na szczycie turyści za barierką",
+   "cap": "Na górze barierka, na dole pokrzywy. Pośrodku lepiej nikogo."
+  },
+  "en": {
+   "alt": "A tall, pale rock face with hikers behind a railing at the top",
+   "cap": "Railing above, nettles below. Nobody should be in between."
+  }
+ },
+ "tengerszem-ut": {
+  "w": 1600,
+  "h": 900,
+  "small": 800,
+  "hu": {
+   "alt": "Hosszú földút kukorica és szőlő között egy távoli hegy felé",
+   "cap": "Oda kell feljutni"
+  },
+  "pl": {
+   "alt": "Długa polna droga między kukurydzą a winnicą w stronę odległej góry",
+   "cap": "Tam trzeba dojść"
+  },
+  "en": {
+   "alt": "A long dirt road between maize and vines towards a distant hill",
+   "cap": "That’s where we’re going"
+  }
+ },
+ "tengerszem-vissza": {
+  "w": 1600,
+  "h": 900,
+  "small": 800,
+  "hu": {
+   "alt": "Ugyanaz az út fentről visszanézve, szőlősorok között a síkság felé",
+   "cap": "És onnan jöttünk"
+  },
+  "pl": {
+   "alt": "Ta sama droga widziana z góry, między rzędami winorośli w stronę równiny",
+   "cap": "A stamtąd przyszliśmy"
+  },
+  "en": {
+   "alt": "The same road looking back from above, between rows of vines towards the plain",
+   "cap": "And that’s where we came from"
+  }
+ },
+ "tengerszem-goldyka": {
+  "w": 1600,
+  "h": 900,
+  "small": 800,
+  "hu": {
+   "alt": "Mopszkölyök piros pórázon egy sziklán, mögötte szőlők",
+   "cap": "Goldyka, 2017. Az első terepszemlék egyike."
+  },
+  "pl": {
+   "alt": "Szczeniak mopsa na czerwonej smyczy na skale, za nim winnice",
+   "cap": "Goldyka, 2017. Jedna z pierwszych inspekcji terenu."
+  },
+  "en": {
+   "alt": "A pug puppy on a red lead on a rock, vineyards behind",
+   "cap": "Goldyka, 2017. One of her first field inspections."
+  }
+ },
+ "tengerszem-alvas": {
+  "w": 1600,
+  "h": 900,
+  "small": 800,
+  "hu": {
+   "alt": "Mopszkölyök alszik egy kabátos ember karjában",
+   "cap": "Terepszemle vége"
+  },
+  "pl": {
+   "alt": "Szczeniak mopsa śpi na rękach człowieka w kurtce",
+   "cap": "Koniec inspekcji"
+  },
+  "en": {
+   "alt": "A pug puppy asleep in the arms of someone in a jacket",
+   "cap": "End of inspection"
   }
  }
 };
