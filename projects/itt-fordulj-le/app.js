@@ -5,21 +5,21 @@ hu:{skip:"Ugrás a helyekhez",back:"← Projektek",title:"Itt fordulj le!",
   toMap:"← Térkép",listTitle:"Hova forduljunk?",soon:"A többi részre még nem fordultunk le. De közeledünk.",blank:"Ide még nem\nfordultunk le.",atlasNote:"Koppints egy táblára. A foltok nagyjából mutatják a területet. Térképadat: Natural Earth.",krakow:"Erre van Krakkó",
   stops:(n,m)=>m?`Eddig ${n} megálló, és bővül`:`${n} megálló`,open1:"Megnézem",cities:["Budapest","Győr","Pécs","Szeged","Debrecen","Miskolc","Balaton"],
   day:n=>`${n}. nap`,open:n=>n?`${n===1?"Az":"A"} ${n}. nap útvonala a Google Térképen`:"Az útvonal a Google Térképen",mapNote:"Vázlat: a sorrendet mutatja, nem a pontos utakat.",
-  big:"megnyitás nagyban",shut:"Bezárás",prev:"Előző kép",next:"Következő kép",tell:"Mesélek még",why:"Miért fordulj le itt?",go:"Útvonal ide",m3:"M3 autópálya",onMap:"Derenk a Bratanki-térképen",newtab:"új lapon nyílik",
+  big:"megnyitás nagyban",shut:"Bezárás",prev:"Előző kép",next:"Következő kép",tell:"Mesélek még",why:"Miért fordulj le itt?",go:"Útvonal ide",m3:"M3 autópálya",onMap:"Derenk a Bratanki-térképen",photo:"Fotó",mods:{small:"kicsinyítve",blur:"kicsinyítve, részben elhomályosítva"},pd:"közkincs",newtab:"új lapon nyílik",
   staff:"Helyi szerkesztőség: Goldyka (terepszemle, fűminőség), Archie (terepszemle, Goldyka ellenőrzése) és Buksi (gasztronómiai rovat, asztal alatti kóstolás).",bye:"Ha valamelyik helyre eljuttok, küldjetek egy képet. Cserébe megmutatom, hova forduljatok le legközelebb.",broken:"A helyek most nem töltenek be. Valószínűleg elírás van a places.js fájlban."},
 pl:{skip:"Przejdź do miejsc",back:"← Projekty",title:"Skręć tutaj!",
   lead:"Z autostrady Węgry są proste, płaskie i pełne ciężarówek. A potem człowiek skręca i po dziesięciu minutach stoi przed domem wykutym w skale, w którym kręcono science fiction. Mieszkam w tych stronach i właśnie te miejsca pokazałbym wam, gdybyście wsiedli do mojego auta. Nie są najsłynniejsze. Właśnie dlatego warto się zatrzymać.",
   toMap:"← Mapa",listTitle:"Gdzie skręcamy?",soon:"W inne strony jeszcze nie skręciliśmy. Ale się zbliżamy.",blank:"Tu jeszcze nie\nskręciliśmy.",atlasNote:"Dotknij tablicy. Plamy pokazują obszar w przybliżeniu. Dane mapy: Natural Earth.",krakow:"Tędy do Krakowa",
   stops:(n,m)=>m?`Na razie ${n} przystanków, będzie więcej`:n===1?"1 przystanek":`Przystanki: ${n}`,open1:"Zobacz",cities:["Budapeszt","Győr","Pecz","Segedyn","Debreczyn","Miszkolc","Balaton"],
   day:n=>`Dzień ${n}`,open:n=>n?`Trasa na dzień ${n} w Mapach Google`:"Trasa w Mapach Google",mapNote:"Szkic: pokazuje kolejność, a nie dokładne drogi.",
-  big:"powiększ",shut:"Zamknij",prev:"Poprzednie zdjęcie",next:"Następne zdjęcie",tell:"Opowiem wam więcej",why:"Dlaczego warto tu skręcić?",go:"Wyznacz trasę",m3:"autostrada M3",onMap:"Derenk na mapie bratanków",newtab:"otwiera się w nowej karcie",
+  big:"powiększ",shut:"Zamknij",prev:"Poprzednie zdjęcie",next:"Następne zdjęcie",tell:"Opowiem wam więcej",why:"Dlaczego warto tu skręcić?",go:"Wyznacz trasę",m3:"autostrada M3",onMap:"Derenk na mapie bratanków",photo:"Zdjęcie",mods:{small:"pomniejszone",blur:"pomniejszone, częściowo zamazane"},pd:"domena publiczna",newtab:"otwiera się w nowej karcie",
   staff:"Lokalna redakcja: Goldyka i Archie (inspekcja terenu) oraz Buksi (dział kulinarny, degustacja pod stołem).",bye:"Jeśli dotrzecie w któreś z tych miejsc, przyślijcie mi zdjęcie. W zamian pokażę wam, gdzie skręcić następnym razem.",broken:"Miejsca chwilowo się nie wczytują."},
 en:{skip:"Skip to the places",back:"← Projects",title:"Turn off here!",
   lead:"From the motorway, Hungary is straight, flat and full of lorries. Then you turn off, and ten minutes later you are standing in front of a cave house where they filmed science fiction. I live around here, and these are the places I would show you if you hopped into my car. They are not the most famous ones. That is exactly why they are worth a stop.",
   toMap:"← Map",listTitle:"Where shall we turn off?",soon:"We haven’t turned off anywhere else yet. But we’re getting closer.",blank:"We haven’t turned\noff here yet.",atlasNote:"Tap a sign. The patches show each area roughly. Map data: Natural Earth.",krakow:"This way to Kraków",
   stops:(n,m)=>m?`${n} stops so far, more to come`:n===1?"1 stop":`${n} stops`,open1:"Take a look",cities:["Budapest","Győr","Pécs","Szeged","Debrecen","Miskolc","Balaton"],
   day:n=>`Day ${n}`,open:n=>n?`Day ${n} route on Google Maps`:"The route on Google Maps",mapNote:"A sketch: it shows the order, not the exact roads.",
-  big:"view larger",shut:"Close",prev:"Previous photo",next:"Next photo",tell:"Tell me more",why:"Why turn off here?",go:"Directions",m3:"M3 motorway",onMap:"Derenk on the Bratanki map",newtab:"opens in a new tab",
+  big:"view larger",shut:"Close",prev:"Previous photo",next:"Next photo",tell:"Tell me more",why:"Why turn off here?",go:"Directions",m3:"M3 motorway",onMap:"Derenk on the Bratanki map",photo:"Photo",mods:{small:"resized",blur:"resized, partly blurred"},pd:"public domain",newtab:"opens in a new tab",
   staff:"Local staff: Goldyka (field inspection, grass quality), Archie (field inspection, inspecting Goldyka) and Buksi (food desk, under-the-table tasting).",bye:"If you make it to any of these places, send me a photo. In return, I’ll show you where to turn off next time.",broken:"The places can’t be loaded right now."}};
 /* a több megállós tájegységek köre: szövegek (titles, notes: napi alcím és megjegyzés), a vázlat pontjai [x, y, a felirat oldala], vonalai, és a napi Google-útvonal pontjai */
 const TOURS={
@@ -50,7 +50,21 @@ bukk:{
   at:{"ujmassa":[200,90,"b"],"hamori-to":[352,168,"r"],"lillafured":[400,215,"l"],"bukkszentkereszt":[520,350,"l"],"repashuta":[340,440,"l"],"az-ut":[290,570,"r"],"felsotarkany":[110,650,"r"],"szarvasko":[-50,545,"r"],"monosbel":[-40,415,"r"],"belapatfalva":[-30,310,"r"],"szilvasvarad":[10,200,"r"],"lazberc":[80,15,"r"]},
   lines:()=>`<path class="r1" d="M200 90Q280 120 352 168L400 215"/><path class="r1" d="M400 215Q540 230 520 350"/><path class="r1" d="M520 350Q470 430 340 440C340 510 290 500 290 570C330 640 200 600 110 650"/><path class="back2" d="M110 650Q-30 660 -50 545"/><path class="r2" d="M-50 545Q-75 480 -40 415Q-60 360 -30 310Q-30 240 10 200Q10 90 80 15"/>`,
   /* az út maga nem célpont, a Google úgyis azon visz; a Hámori-tó Lillafüred mellett van, és telefonos böngészőben legfeljebb három köztes pont lehet */
-  route:(d,s)=>s.filter(x=>!x.includes("&")&&!x.startsWith("H%C3%A1mori"))}};
+  route:(d,s)=>s.filter(x=>!x.includes("&")&&!x.startsWith("H%C3%A1mori"))},
+zemplen:{
+  hu:{tourTitle:"Zemplén és Tokaj-Hegyalja két nap alatt",soFar:"Ez a borvidék csokoládéval kezdődik, és egy fordított világban ér véget. Hét megálló, két nap, közben várak, ágyúk, egy óriási szobor és két emu.",
+    tourText:"Az első nap csoki, Krisztus és egy vár, utána vissza a borvidékre: Tarcal vagy Tokaj környékén érdemes aludni. A második nap a Bodrog mentén visz fel Sárospatakig, és egy tónál ér véget, ahol lent van az ég. Mi egy nap alatt szoktuk körbejárni. De nekünk a szerkesztőség diktálja a tempót, és ő csak a füvet nézi.",
+    titles:{1:"Csoki, Krisztus, vár",2:"Emuk, rózsa, tengerszem"},notes:{1:"🍷 Magyarországon aki vezet, egy kortyot sem ihat. A kóstolást hagyjátok estére, a szállás mellé. *Különben a sofőrnek ez nem kirándulás, hanem büntetés.*",2:"👑 Csak egy napotok van? Boldogkőváralja, Sárospatak és a tengerszem legyen a kötelező hármas."}},
+  pl:{tourTitle:"Zemplén i Tokaj-Hegyalja w dwa dni",soFar:"Ten region winiarski zaczyna się od czekolady, a kończy w świecie na opak. Siedem przystanków, dwa dni, a po drodze zamki, armaty, ogromna figura i dwa emu.",
+    tourText:"Pierwszy dzień to czekolada, Chrystus i zamek, a potem powrót do winnic: najlepiej przenocować w okolicy Tarcalu albo Tokaju. Drugi dzień prowadzi wzdłuż rzeki Bodrog do Sárospatak i kończy się nad jeziorem, w którym niebo jest na dole. My objeżdżamy to zwykle w jeden dzień. Ale u nas tempo dyktuje redakcja, a ona patrzy tylko na trawę.",
+    titles:{1:"Czekolada, Chrystus, zamek",2:"Emu, róża, morskie oko"},notes:{1:"🍷 Na Węgrzech kierowca nie może wypić ani łyka. Degustację zostawcie na wieczór, blisko noclegu. *Inaczej dla kierowcy to nie wycieczka, tylko kara.*",2:"👑 Macie tylko jeden dzień? Obowiązkowa trójka to Boldogkőváralja, Sárospatak i morskie oko."}},
+  en:{tourTitle:"Zemplén and Tokaj-Hegyalja in two days",soFar:"This wine region starts with chocolate and ends in an upside-down world. Seven stops, two days, with castles, cannons, a giant statue and two emus along the way.",
+    tourText:"Day one is chocolate, Christ and a castle, then back to the vineyards: around Tarcal or Tokaj is a good place to sleep. Day two follows the river Bodrog up to Sárospatak and ends at a lake where the sky is at the bottom. We usually do the whole loop in a day. But our pace is set by the editorial staff, and she only looks at the grass.",
+    titles:{1:"Chocolate, Christ, castle",2:"Emus, a rose, a tarn"},notes:{1:"🍷 In Hungary drivers may not drink a single drop. Save the tasting for the evening, close to where you’re staying. *Otherwise it’s not a trip for the driver, it’s a punishment.*",2:"👑 Only have one day? Make it Boldogkőváralja, Sárospatak and the tarn."}},
+  at:{"szerencs":[110,530,"l"],"tarcal":[300,620,"r"],"tallya":[150,370,"l"],"boldogkovaralja":[160,110,"r"],"szegilong":[380,410,"r"],"sarospatak":[590,190,"l"],"tengerszem":[590,40,"l"]},
+  lines:()=>`<path class="back2" d="M160 110C330 230 250 480 300 620"/><path class="r1" d="M110 530Q170 620 300 620Q210 500 150 370Q90 240 160 110"/><path class="r2" d="M300 620Q400 540 380 410Q470 260 590 190V40"/>`,
+  /* a második nap a szállástól, Tarcalról indul */
+  route:(d,s)=>d===2?["Tarcal",...s]:s}};
 const $=i=>document.getElementById(i),esc=s=>s.replace(/[&<>"']/g,c=>"&#"+c.charCodeAt(0)+";");
 const store={get(k){try{return localStorage.getItem(k)}catch{return null}},set(k,v){try{localStorage.setItem(k,v)}catch{}}};
 const here=document.body.dataset.region,BASE=here?"../":""; /* üres: a térképes nyitóoldal */
@@ -65,9 +79,11 @@ const ext=(u,html,cls="")=>`<a${cls&&` class="${cls}"`} href="${u}" target="_bla
 const md=s=>esc(s).replace(/\[([^\]]+)\]\((https?:[^)\s]+)\)/g,(_,a,u)=>ext(u,a)).replace(/\*\*(.+?)\*\*/g,"<strong>$1</strong>").replace(/\*(.+?)\*/g,"<em>$1</em>").replace(/\d\d\.\d{4,}, \d\d\.\d{4,}/g,'<span class="gps">$&</span>');
 /* a gyakorlati sorok elején lévő jel csak dísz, a felolvasó átugorja */
 const tip=s=>{const i=s.indexOf(" "),ic=s.slice(0,i);return `<li${ic.startsWith("⚠")?' class="warn"':""}><span aria-hidden="true">${ic}</span><span>${md(s.slice(i+1))}</span></li>`};
+/* más fotós képe: név, licenc, és hogy mit változtattunk rajta */
+const credit=(p,t=T[lang],c=p.credit)=>c?`<small>${t.photo}: ${ext(c.url,esc(c.by))}, ${c.lu?ext(c.lu,c.lic):t.pd}, ${t.mods[c.mod]}</small>`:"";
 function pic(n,sizes,eager,still){const p=PHOTOS[n],x=p[lang];
   const src=p.svg?`src="${BASE}img/${n}.svg"`:`src="${BASE}img/${n}-800.webp" srcset="${BASE}img/${n}-800.webp ${p.small}w,${BASE}img/${n}-1600.webp ${p.w}w" sizes="${sizes}"`;
-  return `<figure${p.h>p.w*1.15?' class="tall"':""} style="--ar:${(p.w/p.h).toFixed(3)}">${still?"":`<button type="button" class="zoom" data-k="${n}" aria-haspopup="dialog">`}<img ${src} width="${p.w}" height="${p.h}" alt="${esc(x.alt)}"${eager?"":' loading="lazy"'}>${still?"":`<span class="sr">, ${T[lang].big}</span></button>`}<figcaption>${esc(x.cap)}</figcaption></figure>`}
+  return `<figure${p.h>p.w*1.15?' class="tall"':""} style="--ar:${(p.w/p.h).toFixed(3)}">${still?"":`<button type="button" class="zoom" data-k="${n}" aria-haspopup="dialog">`}<img ${src} width="${p.w}" height="${p.h}" alt="${esc(x.alt)}"${eager?"":' loading="lazy"'}>${still?"":`<span class="sr">, ${T[lang].big}</span></button>`}<figcaption>${esc(x.cap)}${credit(p)}</figcaption></figure>`}
 /* kis képek: soronként kettő, egyforma magasan; a nagyon széles kép és a pár nélkül maradt egyedül áll */
 function rows(list){const r=[];let open=null;for(const k of list){if(PHOTOS[k].w>PHOTOS[k].h*2.2)r.push([k]);else if(open){open.push(k);open=null}else r.push(open=[k])}
   return r.map(x=>`<div class="row">${x.map(k=>pic(k,x.length>1?"(max-width:860px) 46vw, 300px":"(max-width:860px) 92vw, 540px")).join("")}</div>`).join("")}
@@ -98,7 +114,7 @@ const ARROW='<svg viewBox="0 0 48 48" aria-hidden="true"><path d="M12 42V26q0-10
 function drawAtlas(){const t=T[lang],count=r=>PLACES.filter(p=>p.region===r.id).length;
   $("shapes").innerHTML=REGIONS.map(r=>`<a href="${r.id}/index.html" tabindex="-1" data-r="${r.id}"><path d="${blob(r.shape)}"/></a>`).join("");
   $("labels").innerHTML=CITY.map((c,i)=>`<span class="${i===6?"water":"city"}${i===0?" budapest":""}" style="${pos(c)}">${t.cities[i]}</span>`).join("")+`<span class="blank" style="${pos([19.62,46.82])}">${t.blank}</span><span class="krakow" style="${pos([19.94,48.72])}"><b>↑</b> ${t.krakow}</span>`;
-  $("signs").innerHTML=REGIONS.map(r=>`<a class="post ${r.side}" style="${pos(r.at)}" href="${r.id}/index.html" data-r="${r.id}"><span class="sign">${esc(r[lang].name)}${ARROW}</span></a>`).join("");
+  $("signs").innerHTML=REGIONS.map(r=>`<a class="post ${r.side}" style="${pos(r.at)}" href="${r.id}/index.html" data-r="${r.id}"><span class="sign">${esc(r.short||r[lang].name)}${ARROW}</span></a>`).join("");
   $("regionList").innerHTML=REGIONS.map(r=>`<article>${pic(r.photo,"(max-width:860px) 92vw, 540px",0,1).replace(/<figcaption>.*?<\/figcaption>/,"").replace(/alt="[^"]*"/,'alt=""')}<h3>${esc(r[lang].name)}</h3><p>${esc(r[lang].text)}</p><p class="count">${t.stops(count(r),r.more)}</p><a class="btn main" href="${r.id}/index.html">${t.open1}<span class="sr">: ${esc(r[lang].name)}</span></a></article>`).join("");
 }
 /* a tábla és a folt együtt világít */
@@ -123,7 +139,7 @@ const slides=()=>view.scrollWidth>view.clientWidth+2; /* most oldalra húzható-
 function show(i){at=(i+set.length)%set.length;const k=set[at].dataset.k,p=PHOTOS[k],x=p[lang],top=p.svg?1600:p.big||p.w;
   img.removeAttribute("src");img.style.cssText=`--ar:${p.w/p.h};--max:${top}px`;img.alt=x.alt;img.className=p.w>p.h*2.2?"pano":"";
   img.src=`${BASE}img/${k}${p.svg?".svg":p.big?"-nagy.webp":"-1600.webp"}`;
-  q("b").textContent=set.length>1?`${at+1}/${set.length}`:"";q("p span").textContent=x.cap;fit()}
+  q("b").textContent=set.length>1?`${at+1}/${set.length}`:"";q("p span").innerHTML=esc(x.cap)+credit(p);fit()}
 /* csak az a kép kap Tab-megállót, amelyik görgethető */
 function fit(){if(slides()){view.tabIndex=0;view.setAttribute("role","group");view.setAttribute("aria-label",img.alt);view.scrollLeft=(view.scrollWidth-view.clientWidth)/2}else for(const a of ["tabindex","role","aria-label"])view.removeAttribute(a)}
 document.addEventListener("click",e=>{const b=e.target.closest(".zoom");if(!b)return;const t=T[lang];set=[...b.closest(".stop,.bye").querySelectorAll(".zoom")];

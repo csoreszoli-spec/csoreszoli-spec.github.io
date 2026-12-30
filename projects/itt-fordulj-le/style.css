@@ -34,6 +34,7 @@ a{color:inherit}button{font:inherit;color:inherit;cursor:pointer}img{display:blo
 [data-region=derenk] .stop{margin-top:20px}.solo .cover{grid-row:2/4}.solo .cover figure{position:sticky;top:24px}
 .cover .tall img{max-height:760px;object-fit:cover}
 figcaption{hyphens:auto;overflow-wrap:anywhere;color:var(--dim);font-size:15px;line-height:1.45;margin-top:7px}
+figcaption small,.box p small{display:block;font-size:13px;margin-top:3px}figcaption small a,.box p small a{color:inherit}
 .text .why{font-size:20px;line-height:1.45;font-weight:600;margin:1.3em 0}.why b{display:block;font-size:16px;font-weight:700;color:var(--teal)}
 .text :is(h2,h3){margin:0 0 8px;font-size:18px}
 .know{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
@@ -106,4 +107,5 @@ html.a11y-reading .box,html.a11y-reading .box::backdrop{background:#fff!importan
 html.a11y-high-contrast .btn.main{color:#061116!important}
 html.a11y-reading .land{fill:#e3efe6;stroke:#17212b}html.a11y-reading .h{fill:#b9d3c0}html.a11y-reading .hl{fill:#9dbfa8}html.a11y-reading #shapes path{stroke:#17212b}html.a11y-reading :is(.post .sign){background-color:#fff!important}html.a11y-reading .post::after{background:#17212b}html.a11y-reading #labels .city::before{background-color:#17212b!important}
 /* telefonon a Bükkalja táblája mellé nem férne ki Budapest neve */
-@media(max-width:700px){#labels .budapest{transform:translate(calc(-100% - 9px),-50%)}#labels .budapest::before{left:auto;right:-14px}#labels .krakow{transform:translate(-128%,-60%)}}
+@media(max-width:700px){#labels .budapest{transform:translate(calc(-100% - 9px),-50%)}#labels .budapest::before{left:auto;right:-14px}#labels .krakow{transform:translate(-128%,-60%)}
+/* a Zemplén táblája alá csúszik, hogy ne takarják egymást */.post[data-r="bukkalja"]::after{height:42px}#labels .blank{margin-top:26px}#labels .city:nth-child(5){display:none}}

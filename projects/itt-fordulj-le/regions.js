@@ -1,6 +1,7 @@
 // Az „Itt fordulj le!” térképének tájegységei. Új terület: egy új elem ide, egy új mappa az index.html másolatával
 // (a body data-region értéke az id), a megállók pedig a places.js-be, ugyanezzel a region értékkel.
 // at: [hosszúság, szélesség], ide mutat a tábla; side: a tábla a pont fölött (up), alatt (down) vagy tőle balra (left); shape: a kiszínezett folt, nagyjából;
+// short: rövidebb név a térképes táblára, ha a teljes túl hosszú.
 // more: true, ha a területhez még jönnek új megállók.
 const REGIONS = [
  {id:"bukkalja",at:[20.52,47.9],side:"down",more:true,photo:"kaptarko",
@@ -17,5 +18,10 @@ const REGIONS = [
   shape:[[20.55,48.53],[20.6,48.575],[20.7,48.57],[20.73,48.52],[20.66,48.485],[20.57,48.49]],
   hu:{name:"Derenk",text:"Lengyel falu a magyar erdő mélyén. A házak eltűntek, a nevek megmaradtak."},
   pl:{name:"Derenk",text:"Polska wieś w głębi węgierskiego lasu. Domy zniknęły, nazwiska zostały."},
-  en:{name:"Derenk",text:"A Polish village deep in a Hungarian forest. The houses are gone, the names remain."}}
+  en:{name:"Derenk",text:"A Polish village deep in a Hungarian forest. The houses are gone, the names remain."}},
+ {id:"zemplen",at:[21.55,48.25],side:"down",more:false,photo:"tengerszem-kapu",short:"Zemplén",
+  shape:[[21.15,48.13],[21.12,48.25],[21.17,48.38],[21.3,48.43],[21.5,48.42],[21.66,48.38],[21.66,48.29],[21.5,48.18],[21.4,48.08],[21.25,48.09]],
+  hu:{name:"Zemplén és Tokaj-Hegyalja",text:"Csokoládé, egy óriási Krisztus, várak, szétszórt ágyúk, két emu és egy tó, amiben lent van az ég."},
+  pl:{name:"Zemplén i Tokaj-Hegyalja",text:"Czekolada, ogromny Chrystus, zamki, rozrzucone armaty, dwa emu i jezioro, w którym niebo jest na dole."},
+  en:{name:"Zemplén and Tokaj-Hegyalja",text:"Chocolate, a giant Christ, castles, scattered cannons, two emus and a lake with the sky at the bottom."}}
 ];
