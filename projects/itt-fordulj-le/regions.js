@@ -25,3 +25,36 @@ const REGIONS = [
   pl:{name:"Zemplén i Tokaj-Hegyalja",text:"Czekolada, ogromny Chrystus, zamki, rozrzucone armaty, dwa emu i jezioro, w którym niebo jest na dole."},
   en:{name:"Zemplén and Tokaj-Hegyalja",text:"Chocolate, a giant Christ, castles, scattered cannons, two emus and a lake with the sky at the bottom."}}
 ];
+
+// Buksi étlapja a nyitóoldalon. Szabály: csak olyan hely kerülhet be, ahol tényleg ettünk vagy ittunk.
+// id: a megálló azonosítója (places.js), oda visz a link; what: az étel, where: a hely neve; a szövegben *dőlt* használható.
+const FOOD = [
+ {id:"suba-lyuk",icon:"🍖",
+  hu:{what:"Csülök",where:"Hórvölgyi Remete, Suba-lyuk",text:"Remete csülök burgonyapürével. *Csak így szerényen.*"},
+  pl:{what:"Golonka",where:"Hórvölgyi Remete, Suba-lyuk",text:"Golonka pustelnika z purée ziemniaczanym. *Ot tak, skromnie.*"},
+  en:{what:"Pork knuckle",where:"Hórvölgyi Remete, Suba-lyuk",text:"The hermit’s pork knuckle with mashed potatoes. *Just something modest.*"}},
+ {id:"boldogkovaralja",icon:"🦆",
+  hu:{what:"Egész kacsa, kézzel",where:"Castrum Boldua, Boldogkőváralja",text:"2013-ban ettünk itt. *A citromos víz nem leves.*"},
+  pl:{what:"Cała kaczka, rękami",where:"Castrum Boldua, Boldogkőváralja",text:"Jedliśmy tu w 2013 roku. *Woda z cytryną to nie zupa.*"},
+  en:{what:"A whole duck, by hand",where:"Castrum Boldua, Boldogkőváralja",text:"We ate here in 2013. *The water with lemon is not soup.*"}},
+ {id:"bogacs",icon:"🍽️",
+  hu:{what:"Resztelt borjúmáj",where:"Vadvirág étterem, Bogács",text:"De volt az asztalon csirkeszárny és baconös csirkemell is."},
+  pl:{what:"Smażona wątróbka cielęca",where:"Restauracja Vadvirág, Bogács",text:"Na stole były też skrzydełka i pierś kurczaka z bekonem."},
+  en:{what:"Sautéed calf’s liver",where:"Vadvirág restaurant, Bogács",text:"There were chicken wings and chicken breast with bacon on the table, too."}},
+ {id:"tibolddaroc",icon:"🍕",
+  hu:{what:"Pizza",where:"Royal Büfé & Bár, Tibolddaróc",text:"Ide külön a pizzáért járunk. Utána jöhet a domb. *Vagy a kanapé.*"},
+  pl:{what:"Pizza",where:"Royal Büfé & Bár, Tibolddaróc",text:"Jeździmy tu specjalnie na pizzę. Potem można wejść na wzgórze. *Albo na kanapę.*"},
+  en:{what:"Pizza",where:"Royal Büfé & Bár, Tibolddaróc",text:"We come here just for the pizza. After that there’s the hill. *Or the sofa.*"}},
+ {id:"szilvasvarad",icon:"🐟",
+  hu:{what:"Pisztráng",where:"Szilvásvárad",text:"Én utálom a halat, úgyhogy rám ne hallgassatok. A család másik két tagja viszont az ujját is megnyalta utána. *Csülökpárti vagyok, kisebbségben.*"},
+  pl:{what:"Pstrąg",where:"Szilvásvárad",text:"Ja nie znoszę ryb, więc mnie nie słuchajcie. Ale pozostała dwójka z rodziny aż palce lizała. *Jestem z partii golonki, w mniejszości.*"},
+  en:{what:"Trout",where:"Szilvásvárad",text:"I can’t stand fish, so don’t listen to me. But the other two in the family were licking their fingers. *I’m in the pork knuckle party, and in the minority.*"}},
+ {id:"lillafured",icon:"🍴",
+  hu:{what:"Amelyik a legjobb illatú",where:"Kajáldasor, Lillafüred",text:"[Itt](https://www.google.com/maps/search/?api=1&query=48.10091,20.62233) egy csomó kajálda van egymás mellett, és jót lehet enni. *Nevet ne kérdezzetek, az orrotok majd eligazít.*"},
+  pl:{what:"Tam, gdzie najładniej pachnie",where:"Rząd barów, Lillafüred",text:"[Tutaj](https://www.google.com/maps/search/?api=1&query=48.10091,20.62233) bary stoją jeden obok drugiego i można dobrze zjeść. *O nazwę nie pytajcie, nos was zaprowadzi.*"},
+  en:{what:"Whatever smells best",where:"A row of eateries, Lillafüred",text:"[Here](https://www.google.com/maps/search/?api=1&query=48.10091,20.62233) you’ll find a whole lot of eateries side by side, and the food is good. *Don’t ask me for a name; follow your nose.*"}},
+ {id:"bogacs",icon:"🍷",
+  hu:{what:"Bor",where:"Cserépi úti pincesor, Bogács",text:"Fiatalkoromban majdnem minden hétvégén itt voltunk, tudom, hogy jók a borok. Ma már többnyire én vezetek. *A sofőr nem kóstol, ő mesél.*"},
+  pl:{what:"Wino",where:"Piwniczki przy Cserépi út, Bogács",text:"W młodości byliśmy tu prawie w każdy weekend, więc wiem, że wina są dobre. Dziś zwykle to ja prowadzę. *Kierowca nie degustuje, kierowca opowiada.*"},
+  en:{what:"Wine",where:"The cellars on Cserépi út, Bogács",text:"When I was young we were here almost every weekend, so I know the wines are good. These days I’m usually the one driving. *The driver doesn’t taste; the driver tells the stories.*"}}
+];

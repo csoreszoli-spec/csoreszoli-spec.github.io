@@ -404,6 +404,7 @@ const PLACES = [
    "knowTitle": "Jó tudni",
    "know": [
     "🅿️ A pincesornál szinte bárhol meg lehet állni. A fürdőnél fizetős parkolóra számítsatok.",
+    "🍽️ Enni a [Vadvirág éttermet](https://www.vadviragbogacs.hu/) ajánljuk, Táncsics utca 6. Nálunk resztelt borjúmáj, fűszeres sült csirkeszárny és baconös csirkemell volt az asztalon, totál jó a kaja! A nyitvatartást indulás előtt nézzétek meg. *A pincesor előtt kötelező: üres gyomorral a bor rövid történet.*",
     "🍷 Magyarországon a sofőrnek **0,0 ezrelék** a határ. Nem 0,2, mint nálatok. Aki kóstol, az itt alszik.",
     "💶 A kisebb pincékhez legyen nálatok készpénz, forint."
    ]
@@ -424,6 +425,7 @@ const PLACES = [
    "knowTitle": "Warto wiedzieć",
    "know": [
     "🅿️ Przy piwniczkach można stanąć prawie wszędzie. Przy kąpielisku nastawcie się na płatny parking.",
+    "🍽️ Zjeść polecamy w restauracji [Vadvirág](https://www.vadviragbogacs.hu/), Táncsics utca 6. My mieliśmy na stole smażoną wątróbkę cielęcą, pieczone skrzydełka w przyprawach i pierś kurczaka z bekonem. Jedzenie jest świetne! Przed wyjazdem sprawdźcie godziny otwarcia. *Przed piwniczkami obowiązkowo: na pusty żołądek wino to krótka historia.*",
     "🍷 Na Węgrzech limit dla kierowcy to **0,0 promila**. Nie 0,2 jak u was. Kto degustuje, ten tu nocuje.",
     "💶 Do mniejszych piwniczek weźcie gotówkę, w forintach."
    ]
@@ -444,6 +446,7 @@ const PLACES = [
    "knowTitle": "Good to know",
    "know": [
     "🅿️ You can stop almost anywhere by the cellars. At the baths, expect paid parking.",
+    "🍽️ For food we recommend the [Vadvirág restaurant](https://www.vadviragbogacs.hu/), Táncsics utca 6. We had sautéed calf’s liver, spiced roast chicken wings and chicken breast with bacon, and it was all really good! Check the opening hours before you go. *A must before the cellars: on an empty stomach, wine is a short story.*",
     "🍷 In Hungary the alcohol limit for drivers is **zero**. Not one glass, not half a glass. If you taste, you stay the night.",
     "💶 Bring cash for the smaller cellars, in forints."
    ]
@@ -555,6 +558,7 @@ const PLACES = [
    "know": [
     "🅿️ Suba-lyuk parkoló: 47.955300, 20.530650",
     "🥾 A kőfejtő kb. 1 km a parkolótól: 47.962917, 20.530533",
+    "🍖 A Suba-lyuknál van a [Hórvölgyi Remete étterem](https://hoorvolgyi-remete.hu/). Én remete csülköt ettem burgonyapürével, *csak így szerényen.* A gyerek csirkemellmániás, ő csirkés tortillatekercset kért sajtmártással, kapros öntettel és sült burgonyával. A nyitvatartást indulás előtt nézzétek meg. *A neandervölgyinek a vacsoráért még futnia kellett.*",
     "⚠️ A barlang 45 méterrel a völgy fölött nyílik. A feljáró meredek, omlás- és csúszásveszély van, csak saját felelősségre látogatható. Babakocsival nem járható.",
     "🦇 Denevérek élnek benne: ne zavarjátok őket, és ne gyújtsatok tüzet.",
     "🔦 Éjszakára vigyetek fejlámpát és meleg ruhát, és maradjatok távol a sziklafaltól.",
@@ -578,6 +582,7 @@ const PLACES = [
    "know": [
     "🅿️ Parking Suba-lyuk: 47.955300, 20.530650",
     "🥾 Kamieniołom leży ok. 1 km od parkingu: 47.962917, 20.530533",
+    "🍖 Przy Suba-lyuk jest restauracja [Hórvölgyi Remete](https://hoorvolgyi-remete.hu/), czyli „Pustelnik z doliny Hór”. Ja zjadłem golonkę pustelnika z purée ziemniaczanym, *ot tak, skromnie.* Dziecko ma bzika na punkcie piersi z kurczaka, więc wzięło tortillę z kurczakiem, sosem serowym, sosem koperkowym i smażonymi ziemniakami. Przed wyjazdem sprawdźcie godziny otwarcia. *Neandertalczyk musiał za swoją kolacją jeszcze pobiegać.*",
     "⚠️ Wejście do jaskini jest 45 metrów nad dnem doliny. Podejście jest strome, grożą osuwające się kamienie i poślizgnięcie, zwiedzanie tylko na własną odpowiedzialność. Nie dla wózków.",
     "🦇 Mieszkają tu nietoperze: nie przeszkadzajcie im i nie rozpalajcie ognia.",
     "🔦 Na noc weźcie czołówkę i ciepłe ubranie i trzymajcie się z dala od skalnej ściany.",
@@ -601,6 +606,7 @@ const PLACES = [
    "know": [
     "🅿️ Suba-lyuk car park: 47.955300, 20.530650",
     "🥾 The quarry is about 1 km from the car park: 47.962917, 20.530533",
+    "🍖 By Suba-lyuk there’s the [Hórvölgyi Remete](https://hoorvolgyi-remete.hu/) restaurant, the “Hermit of the Hór Valley”. I had the hermit’s pork knuckle with mashed potatoes, *just something modest.* The kid is mad about chicken breast and had a chicken tortilla wrap with cheese sauce, dill dressing and fried potatoes. Check the opening hours before you go. *The Neanderthals still had to run for their dinner.*",
     "⚠️ The cave opens 45 metres above the valley floor. The path up is steep, with a danger of falling rocks and slipping, and you visit at your own risk. Not suitable for pushchairs.",
     "🦇 Bats live here: don't disturb them and don't light a fire.",
     "🔦 For the night, bring a head torch and warm clothes, and keep away from the rock face.",
@@ -1120,6 +1126,7 @@ const PLACES = [
    "knowTitle": "Jó tudni",
    "know": [
     "🅿️ Lillafüreden szinte mindenhol fizetni kell. Van néhány kialakított nagyobb parkoló, például [ez](https://www.google.com/maps/search/?api=1&query=48.10037,20.62202). Az élelmesebbek ott hagyják az autót, ahol tudják, de ti ne kövessétek őket: *a bírság rosszabb szuvenír, mint a hűtőmágnes.*",
+    "🍴 Éhesen se essetek kétségbe: [itt](https://www.google.com/maps/search/?api=1&query=48.10091,20.62233) egy csomó kajálda van egymás mellett, és jót lehet enni. *Nevet ne kérdezzetek, az orrotok majd eligazít.*",
     "🚂 Az erdei kisvasút Miskolcról jön fel ide. Ha van időtök, a vonat ablakából is szép az erdő."
    ]
   },
@@ -1136,6 +1143,7 @@ const PLACES = [
    "knowTitle": "Warto wiedzieć",
    "know": [
     "🅿️ W Lillafüred prawie wszędzie trzeba płacić za parkowanie. Jest kilka większych parkingów, na przykład [ten](https://www.google.com/maps/search/?api=1&query=48.10037,20.62202). Sprytniejsi zostawiają auto, gdzie się da, ale nie bierzcie z nich przykładu: *mandat to gorsza pamiątka niż magnes na lodówkę.*",
+    "🍴 Głodni nie wpadajcie w rozpacz: [tutaj](https://www.google.com/maps/search/?api=1&query=48.10091,20.62233) bary stoją jeden obok drugiego i można dobrze zjeść. *O nazwę nie pytajcie, nos was zaprowadzi.*",
     "🚂 Przyjeżdża tu leśna kolejka z Miszkolca. Jeśli macie czas, las jest piękny także z okna wagonika."
    ]
   },
@@ -1152,6 +1160,7 @@ const PLACES = [
    "knowTitle": "Good to know",
    "know": [
     "🅿️ You have to pay for parking almost everywhere in Lillafüred. There are a few larger car parks, for example [this one](https://www.google.com/maps/search/?api=1&query=48.10037,20.62202). The crafty ones leave their car wherever they can, but don’t copy them: *a fine is a worse souvenir than a fridge magnet.*",
+    "🍴 No need to despair if you’re hungry: [here](https://www.google.com/maps/search/?api=1&query=48.10091,20.62233) you’ll find a whole lot of eateries side by side, and the food is good. *Don’t ask me for a name; follow your nose.*",
     "🚂 The forest railway comes up here from Miskolc. If you have time, the forest looks lovely from the train window, too."
    ]
   }
