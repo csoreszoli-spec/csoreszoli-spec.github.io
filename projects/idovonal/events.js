@@ -7,7 +7,7 @@
    FONTOS: a szövegen belül sima " jel nem lehet. Magyarul és lengyelül „ilyen”, angolul “ilyen” idézőjelet használj. */
 const EVENTS = [
   {
-    id: "nulladik", dot: "986", era: "kozep", map: "",
+    id: "nulladik", dot: "986", era: "kozep", map: "legenda-imre",
     hu: {
       year: "986 körül",
       title: "A nulladik sztori: egy válás",
@@ -134,7 +134,7 @@ const EVENTS = [
     ]
   },
   {
-    id: "1490", dot: "1490", era: "kozep", map: "",
+    id: "1490", dot: "1490", era: "kozep", map: "ulaszlo",
     hu: {
       year: "1490",
       title: "A király, aki nem tudott nemet mondani",
