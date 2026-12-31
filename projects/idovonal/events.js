@@ -133,6 +133,32 @@ const EVENTS = [
     ]
   },
   {
+    id: "1533", dot: "1533", era: "torok", map: "",
+    hu: {
+      year: "1533",
+      title: "Az első magyar könyv, Krakkóból",
+      story: "Mohács után hét évvel végre megjelenik az első könyv, amely elejétől a végéig magyarul szól: Szent Pál levelei, Komjáti Benedek fordításában. Csak éppen nem Budán, hanem Krakkóban, Hieronymus Vietor műhelyében. Akkoriban onnan jött a magyar könyvek java. Mi írtuk, ők nyomták.",
+      today: "Az Akadémia könyvtárának oldaláról ma is letöltheted. 360 megabájt, úgyhogy Szent Pál wifit ajánl."
+    },
+    pl: {
+      year: "1533",
+      title: "Pierwsza węgierska książka? Z Krakowa!",
+      story: "Siedem lat po Mohaczu ukazuje się wreszcie pierwsza książka w całości po węgiersku: listy świętego Pawła w przekładzie Benedeka Komjátiego. Tyle że nie w Budzie, lecz w Krakowie, w drukarni Hieronima Wietora. To stamtąd pochodziła wtedy większość węgierskich książek. My pisaliśmy, Polacy drukowali.",
+      today: "Można ją dziś pobrać ze strony biblioteki Węgierskiej Akademii Nauk. Ma 360 megabajtów, więc święty Paweł poleca wi-fi."
+    },
+    en: {
+      year: "1533",
+      title: "The First Hungarian Book, Made in Kraków",
+      story: "Seven years after Mohács, the first book entirely in Hungarian finally appears: the letters of Saint Paul, translated by Benedek Komjáti. Only it comes not from Buda but from Kraków, from the workshop of Hieronymus Vietor. Most Hungarian books came from there at the time. We wrote them, the Poles printed them.",
+      today: "You can still download it from the library of the Hungarian Academy of Sciences. It’s 360 megabytes, so Saint Paul recommends Wi-Fi."
+    },
+    sources: [
+      ["HU", "https://mnl.gov.hu/print/1855"],
+      ["HU", "https://real-r.mtak.hu/660"],
+      ["PL", "https://iti.abtk.hu/lendulet-humanista/bartok-honlap/bartok2013a.pdf"]
+    ]
+  },
+  {
     id: "1683", dot: "1683", era: "torok", map: "parkany",
     hu: {
       year: "1683",
@@ -184,6 +210,32 @@ const EVENTS = [
     ]
   },
   {
+    id: "1771", dot: "1771", era: "torok", map: "",
+    hu: {
+      year: "1771",
+      title: "A rab, aki hajóval lépett le",
+      story: "Benyovszky Móric a Magyar Királyságban született, és a lengyelek oldalán harcolt a bari konföderációban. Az oroszok elfogták, és Kamcsatkáig száműzték. Ott fellázította a többi rabot, és 1771 májusában vagy hetvenen elhajóztak. Öt évvel később, legalábbis a saját emlékiratai szerint, Madagaszkáron uralkodónak kiáltották ki. Szerényebb önéletrajzot is láttunk már.",
+      today: "Lengyelül a sakkban a fojtott mattot Beniowski-mattnak is hívják. Magyar, lengyel és szlovák is a magáénak vallja."
+    },
+    pl: {
+      year: "1771",
+      title: "Zesłaniec, który odpłynął",
+      story: "Maurycy Beniowski urodził się w Królestwie Węgier, a walczył po stronie polskiej, w konfederacji barskiej. Rosjanie schwytali go i zesłali aż na Kamczatkę. Tam podburzył współwięźniów i w maju 1771 roku około siedemdziesięciu ludzi odpłynęło statkiem. Pięć lat później, przynajmniej według jego własnych pamiętników, obwołano go władcą na Madagaskarze. Widywaliśmy skromniejsze życiorysy.",
+      today: "Mata zduszonego nazywa się po polsku także matem Beniowskiego. Za swojego uważają go Węgrzy, Polacy i Słowacy."
+    },
+    en: {
+      year: "1771",
+      title: "The Prisoner Who Sailed Away",
+      story: "Maurice Benyovszky was born in the Kingdom of Hungary and fought on the Polish side in the Bar Confederation. The Russians captured him and exiled him all the way to Kamchatka. There he stirred up the other prisoners, and in May 1771 some seventy of them sailed away. Five years later, at least according to his own memoirs, he was proclaimed ruler in Madagascar. We’ve seen humbler CVs.",
+      today: "In Polish chess, the smothered mate is also called the Beniowski mate. Hungarians, Poles and Slovaks all claim him."
+    },
+    sources: [
+      ["HU", "https://mek.oszk.hu/02600/02665/02665.htm"],
+      ["PL", "https://www.national-geographic.pl/historia/maurycy-beniowski-polski-cesarz-madagaskaru/"],
+      ["EN", "https://culture.pl/en/article/maurycy-august-beniowski-king-of-madagascar"]
+    ]
+  },
+  {
     id: "1831", dot: "1831", era: "szabad", map: "legio",
     hu: {
       year: "1831",
@@ -231,6 +283,33 @@ const EVENTS = [
     sources: [
       ["HU", "https://library.hungaricana.hu/hu/view/VaroshazaKiado_0077/?pg=24"],
       ["HU · PL · EN", "https://plbp.omeka.net/items/show/143"]
+    ]
+  },
+  {
+    id: "1897", dot: "1897", era: "szabad", map: "tarnow",
+    hu: {
+      year: "1897",
+      title: "A kép, amit darabokra vágtak",
+      story: "A magyarok óriásfestményt rendelnek a szabadságharc 50. évfordulójára: Bem beveszi Nagyszebent. Lengyel, magyar és német festők készítik Lembergben, 120 méter hosszan. Petőfi is rákerül, pedig abban a csatában ott se volt. A közönség imádja, a megrendelők viszont nem fizetik ki. A festő, Jan Styka hazaviszi a képet, a végén pedig darabokra vágják, és apránként eladják.",
+      today: "Tarnów múzeuma máig vadássza a darabokat. Már több mint húsz megvan, a város pályaudvarán láthatod őket."
+    },
+    pl: {
+      year: "1897",
+      title: "Obraz pocięty na kawałki",
+      story: "Węgrzy zamawiają gigantyczny obraz na 50. rocznicę swojej walki o wolność: Bem zdobywa Sybin. Malują go we Lwowie Polacy, Węgrzy i Niemiec, ma 120 metrów długości. Jest na nim nawet Petőfi, choć w tej bitwie nie brał udziału. Publiczność jest zachwycona, ale zamawiający nie płacą. Jan Styka zabiera obraz do domu, a w końcu płótno zostaje pocięte i sprzedane po kawałku.",
+      today: "Muzeum w Tarnowie do dziś poluje na fragmenty. Ma ich już ponad dwadzieścia, można je zobaczyć na tarnowskim dworcu."
+    },
+    en: {
+      year: "1897",
+      title: "The Painting That Got Cut to Pieces",
+      story: "The Hungarians order a gigantic painting for the 50th anniversary of their war of independence: Bem captures Nagyszeben. Polish, Hungarian and German painters create it in Lwów, 120 metres long. Even Petőfi is on it, although he wasn’t at that battle. The public loves it, but the clients don’t pay. The painter, Jan Styka, takes it home, and in the end it is cut up and sold piece by piece.",
+      today: "The museum in Tarnów is still hunting for the pieces. It has more than twenty, on display at the city’s railway station."
+    },
+    sources: [
+      ["HU", "https://kiskoros.hu/erdelyi-korkep"],
+      ["HU", "https://archiwum.kurier.plus/hu/node/584"],
+      ["PL", "https://dzieje.pl/node/26690"],
+      ["PL", "https://www.radiokrakow.pl/aktualnosci/tarnow/szkic-do-panoramy-to-kolejny-nabytek-tarnowskiego-muzeum-okregowego-zwiazany-z-panorama-siedmiogrodzka"]
     ]
   },
   {
@@ -285,6 +364,30 @@ const EVENTS = [
     ]
   },
   {
+    id: "kezisek", dot: "1956", era: "szazad", map: "bem-ter",
+    hu: {
+      year: "1956",
+      title: "Meccsre jöttek, forradalom lett belőle",
+      story: "Október 23-án éjjel húsz kézilabdás lány indul Katowicéből magyarországi meccsekre. Két nap múlva a kihalt Nyugatinál szállnak le, a városban lőnek. A vasutasok adnak nekik szobát, két ágyra hárman jutnak. A közeli péknél négyszázan állnak sorban, de öt kenyeret ők is kapnak. Végül egy dunai hajó viszi el őket lengyel zászló alatt, a partról pedig megéljenzik őket.",
+      today: "November 1-jén hajnalban mindannyian épségben hazaértek. Az edzőjük naplóját még abban a hónapban kinyomtatta egy katowicei hetilap."
+    },
+    pl: {
+      year: "1956",
+      title: "Jechały na mecz, trafiły na rewolucję",
+      story: "W nocy 23 października dwadzieścia szczypiornistek wyrusza z Katowic na mecze na Węgrzech. Dwa dni później wysiadają na opustoszałym dworcu Nyugati, a w mieście strzelają. Kolejarze dają im pokoje, na dwa łóżka przypadają trzy osoby. W pobliskiej piekarni w kolejce stoi czterysta osób, ale pięć chlebów trafia też do nich. W końcu zabiera je statek na Dunaju, pod polską flagą, a ludzie na brzegu wiwatują.",
+      today: "1 listopada nad ranem wszystkie wróciły do domu całe i zdrowe. Zapiski ich trenera jeszcze w tym samym miesiącu wydrukował katowicki tygodnik."
+    },
+    en: {
+      year: "1956",
+      title: "They Came for a Match and Got a Revolution",
+      story: "On the night of 23 October, twenty handball girls set off from Katowice to play matches in Hungary. Two days later they get off at a deserted Nyugati station, with shooting in the city. Railwaymen give them rooms, three people to two beds. Four hundred people are queuing at the nearby bakery, yet five loaves go to them too. In the end a Danube boat takes them away under a Polish flag, cheered from the banks.",
+      today: "In the early hours of 1 November they all got home safe and sound. A Katowice weekly printed their coach’s diary that same month."
+    },
+    sources: [
+      ["PL", "https://przystanekhistoria.pl/pa2/tematy/wegry/75575,Katowicki-Zryw-w-walczacym-Budapeszcie.html"]
+    ]
+  },
+  {
     id: "omega", dot: "1970", era: "szazad", map: "",
     hu: {
       year: "1970",
@@ -332,6 +435,32 @@ const EVENTS = [
     sources: [
       ["HU", "https://www.melano.hu/printpdf/274"],
       ["PL", "https://superbiz.se.pl/wiadomosci/turystyka-handlowa-prl-spoleczno-gospodarczy-fenomen-epoki-gierka-aa-7non-dEcd-dEFE.html"]
+    ]
+  },
+  {
+    id: "kispolszki", dot: "1973", era: "szazad", map: "",
+    hu: {
+      year: "1973-tól",
+      title: "Kispolszki: kicsi, de a miénk is",
+      story: "Olasz terv, lengyel gyár, magyar becenév. 1973-ban gurul ki az első Polski Fiat 126p, a lengyeleknek Maluch, vagyis kicsi, nekünk Kispolszki. 24 lóerő, százra 47 másodperc alatt, ha lejt az út. Vitték vele a családot nyaralni, a hátsó ülésen meg a cementet a házhoz. Remélhetőleg nem egyszerre.",
+      today: "2000-ben állt le a gyártás. Az utolsó sorozat neve: Happy End."
+    },
+    pl: {
+      year: "Od 1973",
+      title: "Kispolszki, czyli węgierski Maluch",
+      story: "Włoski projekt, polska fabryka, węgierskie przezwisko. W 1973 roku wyjeżdża pierwszy Polski Fiat 126p: dla Polaków Maluch, dla Węgrów „Kispolszki”, czyli mały Polski. 24 konie, setka w 47 sekund, o ile jest z górki. Na Węgrzech woził rodziny na wakacje, a na tylnym siedzeniu cement na budowę domu. Miejmy nadzieję, że nie naraz.",
+      today: "Produkcja skończyła się w 2000 roku. Ostatnia seria nazywała się Happy End."
+    },
+    en: {
+      year: "From 1973",
+      title: "The Kispolszki: Small, but Ours Too",
+      story: "Italian design, Polish factory, Hungarian nickname. In 1973 the first Polski Fiat 126p rolls out: the Poles call it Maluch, the little one, the Hungarians Kispolszki, the little Polski. 24 horsepower, 0 to 100 in 47 seconds, provided it’s downhill. It took families on holiday, and carried cement for the new house on the back seat. Hopefully not at the same time.",
+      today: "Production ended in 2000. The last series was called Happy End."
+    },
+    sources: [
+      ["HU", "https://telex.hu/techtud/2024/05/10/fiat-kispolszki-auto-lengyelorszag-veteranauto-fiat-126p"],
+      ["PL", "https://www.auto-swiat.pl/klasyki/youngtimer/polski-fiat-126p/37zgmp2"],
+      ["PL", "https://www.auto-swiat.pl/klasyki/youngtimer/lezka-sie-w-oku-kreci-10-lat-bez-malucha/bk16mqg"]
     ]
   },
   {
