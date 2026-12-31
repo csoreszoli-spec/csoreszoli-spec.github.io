@@ -364,6 +364,30 @@ const EVENTS = [
     ]
   },
   {
+    id: "kezisek", dot: "1956", era: "szazad", map: "bem-ter",
+    hu: {
+      year: "1956",
+      title: "Meccsre jöttek, forradalom lett belőle",
+      story: "Október 23-án éjjel húsz kézilabdás lány indul Katowicéből magyarországi meccsekre. Két nap múlva a kihalt Nyugatinál szállnak le, a városban lőnek. A vasutasok adnak nekik szobát, két ágyra hárman jutnak. A közeli péknél négyszázan állnak sorban, de öt kenyeret ők is kapnak. Végül egy dunai hajó viszi el őket lengyel zászló alatt, a partról pedig megéljenzik őket.",
+      today: "November 1-jén hajnalban mindannyian épségben hazaértek. Az edzőjük naplóját még abban a hónapban kinyomtatta egy katowicei hetilap."
+    },
+    pl: {
+      year: "1956",
+      title: "Jechały na mecz, trafiły na rewolucję",
+      story: "W nocy 23 października dwadzieścia szczypiornistek wyrusza z Katowic na mecze na Węgrzech. Dwa dni później wysiadają na opustoszałym dworcu Nyugati, a w mieście strzelają. Kolejarze dają im pokoje, na dwa łóżka przypadają trzy osoby. W pobliskiej piekarni w kolejce stoi czterysta osób, ale pięć chlebów trafia też do nich. W końcu zabiera je statek na Dunaju, pod polską flagą, a ludzie na brzegu wiwatują.",
+      today: "1 listopada nad ranem wszystkie wróciły do domu całe i zdrowe. Zapiski ich trenera jeszcze w tym samym miesiącu wydrukował katowicki tygodnik."
+    },
+    en: {
+      year: "1956",
+      title: "They Came for a Match and Got a Revolution",
+      story: "On the night of 23 October, twenty handball girls set off from Katowice to play matches in Hungary. Two days later they get off at a deserted Nyugati station, with shooting in the city. Railwaymen give them rooms, three people to two beds. Four hundred people are queuing at the nearby bakery, yet five loaves go to them too. In the end a Danube boat takes them away under a Polish flag, cheered from the banks.",
+      today: "In the early hours of 1 November they all got home safe and sound. A Katowice weekly printed their coach’s diary that same month."
+    },
+    sources: [
+      ["PL", "https://przystanekhistoria.pl/pa2/tematy/wegry/75575,Katowicki-Zryw-w-walczacym-Budapeszcie.html"]
+    ]
+  },
+  {
     id: "omega", dot: "1970", era: "szazad", map: "",
     hu: {
       year: "1970",
