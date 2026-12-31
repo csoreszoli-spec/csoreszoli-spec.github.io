@@ -7,6 +7,32 @@
    FONTOS: a szövegen belül sima " jel nem lehet. Magyarul és lengyelül „ilyen”, angolul “ilyen” idézőjelet használj. */
 const EVENTS = [
   {
+    id: "nulladik", dot: "986", era: "kozep", map: "",
+    hu: {
+      year: "986 körül",
+      title: "A nulladik sztori: egy válás",
+      story: "Az első közös sztorink rögtön családi dráma. A leendő lengyel király, Vitéz Boleszláv magyar feleséget választ. Megszületik a fiuk, Bezprym, aztán Boleszláv hazaküldi az asszonyt, és mást vesz el. Merseburgi Thietmar püspök mindezt feljegyezte, csak az asszony nevét felejtette ki. A hagyomány szerint Juditnak hívták, és Géza fejedelem lánya volt. Azóta jobban kijövünk.",
+      today: "Egyes történészek szerint Veszprém városa Bezprymről kapta a nevét. Mások szerint csak dimbes-dombos."
+    },
+    pl: {
+      year: "Około 986",
+      title: "Historia zerowa: rozwód",
+      story: "Nasza pierwsza wspólna historia to od razu dramat rodzinny. Przyszły król Polski, Bolesław Chrobry, bierze sobie żonę z Węgier. Rodzi się im syn Bezprym, po czym Bolesław odsyła żonę i żeni się z inną. Biskup Thietmar z Merseburga wszystko to zapisał, zapomniał tylko o imieniu kobiety. Według tradycji nazywała się Judyta i była córką księcia Gejzy. Od tamtej pory dogadujemy się lepiej.",
+      today: "Zdaniem części historyków węgierskie miasto Veszprém wzięło nazwę od Bezpryma. Inni mówią, że jest po prostu pagórkowate."
+    },
+    en: {
+      year: "Around 986",
+      title: "Story Zero: A Divorce",
+      story: "Our very first shared story is a family drama. The future king of Poland, Bolesław the Brave, takes a wife from Hungary. Their son Bezprym is born, then Bolesław sends her away and marries someone else. Bishop Thietmar of Merseburg wrote it all down, but left out the woman’s name. Tradition says she was called Judith, daughter of Grand Prince Géza. We’ve got along better since.",
+      today: "Some historians say the Hungarian city of Veszprém was named after Bezprym. Others say it’s just hilly."
+    },
+    sources: [
+      ["HU", "http://ujkor.hu/content/vajk-nevenek-lejegyzoje-thietmar-az-ezredfordulo-kronikasa-es-magyarok"],
+      ["HU", "https://hu.wikipedia.org/wiki/Veszpr%C3%A9m_t%C3%B6rt%C3%A9nete"],
+      ["PL", "https://bazhum.muzhp.pl/media/files/Historia_Slavorum_Occidentis/Historia_Slavorum_Occidentis-r2015-t2(9)/Historia_Slavorum_Occidentis-r2015-t2(9)-s250-268/Historia_Slavorum_Occidentis-r2015-t2(9)-s250-268.pdf"]
+    ]
+  },
+  {
     id: "1241", dot: "1241", era: "kozep", map: "kinga",
     hu: {
       year: "1241",
