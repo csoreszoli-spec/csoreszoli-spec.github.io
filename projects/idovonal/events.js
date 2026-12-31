@@ -33,6 +33,57 @@ const EVENTS = [
     ]
   },
   {
+    id: "parbaj", dot: "1034", era: "kozep", map: "laszlo",
+    hu: {
+      year: "1034 körül",
+      title: "Párbaj egy feleségért",
+      story: "Béla herceg menekült Lengyelországban, miután itthon megvakították az apját, Vazult. A pomeránok épp nem akarnak adót fizetni, legyen hát párbaj! A lengyel fejedelem és fiai nem kapkodnak, Béla viszont jelentkezik. Lándzsával kiemeli a nyeregből a pomerán vezért, és viszi a lengyel hercegnő kezét. Legalábbis a magyar krónika így meséli. A lengyel történészek szerint kicsit nagyon jól sikerült mese.",
+      today: "A fiukból lett Szent László, a magyarországi lengyelek védőszentje."
+    },
+    pl: {
+      year: "Około 1034",
+      title: "Pojedynek o żonę",
+      story: "Książę Béla ukrywa się w Polsce, bo na Węgrzech oślepiono jego ojca, Vazula. Pomorzanie akurat nie chcą płacić daniny, niech więc rozstrzygnie pojedynek! Polski książę i jego synowie jakoś się nie spieszą, za to zgłasza się Béla. Kopią wysadza pomorskiego wodza z siodła i zdobywa rękę polskiej księżniczki. Tak przynajmniej opowiada węgierska kronika. Zdaniem polskich historyków to trochę zbyt udana bajka.",
+      today: "Ich synem był święty Władysław, patron Polaków na Węgrzech."
+    },
+    en: {
+      year: "Around 1034",
+      title: "A Duel for a Wife",
+      story: "Prince Béla is a refugee in Poland, because back in Hungary his father Vazul has been blinded. The Pomeranians don’t feel like paying their tribute, so let a duel decide! The Polish ruler and his sons are in no hurry, but Béla volunteers. He knocks the Pomeranian leader out of the saddle with his lance and wins the hand of the Polish princess. At least that’s how the Hungarian chronicle tells it. Polish historians find the tale a little too good.",
+      today: "Their son became Saint Ladislaus, patron of the Poles in Hungary."
+    },
+    sources: [
+      ["HU", "https://mki.gov.hu/hu/hirek-hu/evfordulok-hu/tronomlas-domoson-halal-a-patak-partjan-960-eve-hunyt-el-i-bela-kiraly"],
+      ["PL", "https://histmag.org/Bela-I-na-wygnaniu-w-Polsce-Pojedynki-intrygi-tajemnice-14921"],
+      ["PL", "https://journals.us.edu.pl/index.php/SPP/article/download/15107/12848/70993"]
+    ]
+  },
+  {
+    id: "1079", dot: "1079", era: "kozep", map: "laszlo",
+    hu: {
+      year: "1079",
+      title: "A vendég, aki nem szállt le a lóról",
+      story: "Merész Boleszláv lengyel király kivégezteti a krakkói püspököt, és menekülnie kell. Kihez? Szent Lászlóhoz, aki Lengyelországban nevelkedett. László leszáll a lováról, és gyalog várja a vendéget. Boleszláv fent marad: ezt a fiút én neveltem fel, én ültettem trónra, majd nyeregből adok neki puszit. A magyarok megjegyezték. László viszont testvérként fogadta.",
+      today: "Lászlóból szent lett, a kivégzett püspökből is. Aki a lovon maradt, az kimaradt."
+    },
+    pl: {
+      year: "1079",
+      title: "Gość, który nie zsiadł z konia",
+      story: "Bolesław Śmiały skazuje na śmierć biskupa krakowskiego i musi uciekać. Do kogo? Do świętego Władysława, króla Węgier, który wychował się w Polsce. Władysław zsiada z konia i czeka na gościa pieszo. Bolesław zostaje w siodle: tego chłopca ja wychowałem, ja go posadziłem na tronie, więc całusa dostanie z konia. Węgrzy to zapamiętali. Władysław i tak przyjął go jak brata.",
+      today: "Władysław został świętym, stracony biskup także. Ten, który został na koniu, jakoś nie."
+    },
+    en: {
+      year: "1079",
+      title: "The Guest Who Wouldn’t Get Off His Horse",
+      story: "The Polish king Bolesław the Bold has the bishop of Kraków executed and has to flee. To whom? To Saint Ladislaus, King of Hungary, who was brought up in Poland. Ladislaus gets off his horse and waits for his guest on foot. Bolesław stays up there: I raised this boy, I put him on the throne, so he can have his kiss from the saddle. The Hungarians remembered. Ladislaus still received him like a brother.",
+      today: "Ladislaus became a saint, and so did the executed bishop. The one who stayed on his horse did not."
+    },
+    sources: [
+      ["HU", "https://ujkor.hu/content/ismertek-e-kozepkori-lengyel-kronikasok-szent-laszlot-es-magyar-kiralysagat"],
+      ["PL", "https://wolnelektury.pl/katalog/lektura/gall-anonim-kronika-polska.html"]
+    ]
+  },
+  {
     id: "1241", dot: "1241", era: "kozep", map: "kinga",
     hu: {
       year: "1241",
