@@ -3,6 +3,58 @@
   "description": "Központi fejlesztési napló-adattár. Új bejegyzéseknél a dátum ISO 8601 formátumú (YYYY-MM-DD). A korábbi, dátum nélküli bejegyzések eredeti formájukban maradnak a projektoldalakon.",
   "entries": [
     {
+      "id": "idovonal-2026-12-31-v1-1",
+      "project": "idovonal",
+      "date": "2026-12-31",
+      "kind": "DEVELOPMENT",
+      "version": "v1.1",
+      "title": "Kerestem egy találkozást. Egy válást találtam.",
+      "summary": "A Híradó a múltból hat új sztorit kapott, és már 986-tól indul. Van benne egy krakkói könyv, egy kamcsatkai szökés, egy feldarabolt festmény, húsz kézilabdás lány és egy Kispolszki. A nulladik közös sztorink pedig egy válás.",
+      "body": "Szilveszter délután van. Más pezsgőt hűt, én új sztorikat kerestem az idővonalra. 15-ből 21 lett, és közben háromszor is kijavított a történelem.\n\n📺 Az új megállók\n\n- 1533: az első végig magyar nyelvű könyv Krakkóban készült. Mi írtuk, ők nyomták.\n- 1771: Benyovszky Móric Kamcsatkáról hajózott el, aztán Madagaszkár uralkodójának mondta magát. Én az önéletrajzomba a haladó Excelt se merem beírni.\n- 1897: a magyarok rendeltek egy 120 méteres festményt Bemről, csak kifizetni felejtették el. Darabokra vágták. Tarnów máig keresi a részeit.\n- 1956: húsz katowicei kézilabdás lány meccsre indult, és a forradalomba érkezett.\n- 1973: a Kispolszki. Kommentár nélkül is hangos.\n\n💔 A nulladik\n\nKellett egy nulladik is: mikor találkoztunk először? Utánanéztem, és szép hosszú anyagot találtam királyokról meg krónikákról. Kiderült, hogy a legkorábbi biztos nyom egy házasság 986 körül. Vitéz Boleszláv elvett egy magyar asszonyt, született egy fiuk, aztán elküldte.\n\n- Az anyagom szerint ő volt az első feleség. A második volt. Az elsőt is elküldte.\n- A fiuk születési éve 968 volt nálam, 986 helyett. Két számjegy cserélt helyet, és a gyerek máris megelőzte a szülei esküvőjét.\n- Géza fejedelem lánya volt? A hagyomány szerint igen. A püspök, aki az egészet leírta, a nevét se tudta.\n\nEzeréves barátság, és válással kezdtük. Innen szép volt nyerni.\n\n🔎 Egy kivétel\n\nEddig minden sztorihoz kellett magyar és lengyel forrás is. A kézis lányokhoz csak lengyelt találtam. Mégis bent vannak: egy budapesti péknél négyszázan álltak sorban, és öt kenyeret így is kaptak. Ezt nem volt szívem kihagyni.",
+      "testing": "",
+      "next": "Ha ismersz magyar forrást a katowicei lányokról, írj X-en! Lehet, hogy a nagymamád volt a sorban a négyszázegyedik.\n\nBoldog új évet! A 2027-es megállót még írjuk. :D",
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/journal/idovonal-986.webp",
+          "alt": {
+            "hu": "Az idővonal a 986-os megállónál, alatta a kártya: „A nulladik sztori: egy válás”, a sztori szövegével.",
+            "pl": "Oś czasu na roku 986 w węgierskiej wersji, a pod nią karta z historią zerową o rozwodzie.",
+            "en": "The timeline stopped at 986 in Hungarian, with the card about story zero, a divorce, below it."
+          },
+          "caption": {
+            "hu": "Ezeréves barátság, első fejezet.",
+            "pl": "Tysiąc lat przyjaźni, rozdział pierwszy.",
+            "en": "A thousand years of friendship, chapter one."
+          },
+          "placement": "after-first-paragraph"
+        }
+      ],
+      "i18n": {
+        "hu": {
+          "title": "Kerestem egy találkozást. Egy válást találtam.",
+          "summary": "A Híradó a múltból hat új sztorit kapott, és már 986-tól indul. Van benne egy krakkói könyv, egy kamcsatkai szökés, egy feldarabolt festmény, húsz kézilabdás lány és egy Kispolszki. A nulladik közös sztorink pedig egy válás.",
+          "body": "Szilveszter délután van. Más pezsgőt hűt, én új sztorikat kerestem az idővonalra. 15-ből 21 lett, és közben háromszor is kijavított a történelem.\n\n📺 Az új megállók\n\n- 1533: az első végig magyar nyelvű könyv Krakkóban készült. Mi írtuk, ők nyomták.\n- 1771: Benyovszky Móric Kamcsatkáról hajózott el, aztán Madagaszkár uralkodójának mondta magát. Én az önéletrajzomba a haladó Excelt se merem beírni.\n- 1897: a magyarok rendeltek egy 120 méteres festményt Bemről, csak kifizetni felejtették el. Darabokra vágták. Tarnów máig keresi a részeit.\n- 1956: húsz katowicei kézilabdás lány meccsre indult, és a forradalomba érkezett.\n- 1973: a Kispolszki. Kommentár nélkül is hangos.\n\n💔 A nulladik\n\nKellett egy nulladik is: mikor találkoztunk először? Utánanéztem, és szép hosszú anyagot találtam királyokról meg krónikákról. Kiderült, hogy a legkorábbi biztos nyom egy házasság 986 körül. Vitéz Boleszláv elvett egy magyar asszonyt, született egy fiuk, aztán elküldte.\n\n- Az anyagom szerint ő volt az első feleség. A második volt. Az elsőt is elküldte.\n- A fiuk születési éve 968 volt nálam, 986 helyett. Két számjegy cserélt helyet, és a gyerek máris megelőzte a szülei esküvőjét.\n- Géza fejedelem lánya volt? A hagyomány szerint igen. A püspök, aki az egészet leírta, a nevét se tudta.\n\nEzeréves barátság, és válással kezdtük. Innen szép volt nyerni.\n\n🔎 Egy kivétel\n\nEddig minden sztorihoz kellett magyar és lengyel forrás is. A kézis lányokhoz csak lengyelt találtam. Mégis bent vannak: egy budapesti péknél négyszázan álltak sorban, és öt kenyeret így is kaptak. Ezt nem volt szívem kihagyni.",
+          "testing": "",
+          "next": "Ha ismersz magyar forrást a katowicei lányokról, írj X-en! Lehet, hogy a nagymamád volt a sorban a négyszázegyedik.\n\nBoldog új évet! A 2027-es megállót még írjuk. :D"
+        },
+        "pl": {
+          "title": "Szukałem spotkania. Znalazłem rozwód.",
+          "summary": "„Wiadomości z przeszłości” mają sześć nowych historii i zaczynają się już od 986 roku. Jest książka z Krakowa, ucieczka z Kamczatki, pocięty obraz, dwadzieścia szczypiornistek i Maluch. A nasza wspólna historia zerowa to rozwód.",
+          "body": "Sylwester, popołudnie. Inni chłodzą szampana, ja szukałem nowych historii na oś czasu. Z 15 zrobiło się 21, a historia zdążyła mnie po drodze trzy razy poprawić.\n\n📺 Nowe przystanki\n\n- 1533: pierwsza książka w całości po węgiersku powstała w Krakowie. My pisaliśmy, Polacy drukowali.\n- 1771: Maurycy Beniowski odpłynął z Kamczatki, a potem ogłaszał się władcą Madagaskaru. Ja w CV boję się wpisać nawet zaawansowanego Excela.\n- 1897: Węgrzy zamówili 120-metrowy obraz o Bemie, tylko zapomnieli zapłacić. Pocięto go na kawałki. Tarnów szuka ich do dziś.\n- 1956: dwadzieścia szczypiornistek z Katowic pojechało na mecz i trafiło na rewolucję.\n- 1973: Maluch, u nas Kispolszki. Głośny nawet bez komentarza.\n\n💔 Historia zerowa\n\nPotrzebna była też historia zerowa: kiedy spotkaliśmy się po raz pierwszy? Sprawdziłem i znalazłem piękny, długi materiał o królach i kronikach. Okazało się, że najwcześniejszy pewny ślad to małżeństwo z około 986 roku. Bolesław Chrobry ożenił się z Węgierką, urodził im się syn, a potem ją odesłał.\n\n- Według mojego materiału była pierwszą żoną. Była drugą. Pierwszą też odesłał.\n- Ich syn urodził się u mnie w 968 roku zamiast w 986. Dwie cyfry zamieniły się miejscami i dziecko wyprzedziło ślub rodziców.\n- Córka księcia Gejzy? Według tradycji tak. Biskup, który to wszystko zapisał, nie znał nawet jej imienia.\n\nTysiąc lat przyjaźni, a zaczęliśmy od rozwodu. Dalej mogło być już tylko lepiej.\n\n🔎 Jeden wyjątek\n\nDotąd każda historia musiała mieć źródło węgierskie i polskie. O szczypiornistkach znalazłem tylko polskie. A jednak zostały: w kolejce do budapeszteńskiej piekarni stało czterysta osób, a one i tak dostały pięć chlebów. Nie miałem serca tego pominąć.",
+          "testing": "",
+          "next": "Znasz węgierskie źródło o dziewczynach z Katowic? A może to Twoja babcia grała w tej drużynie? Napisz do mnie na X!\n\nSzczęśliwego Nowego Roku! Przystanek 2027 dopiero piszemy. :D"
+        },
+        "en": {
+          "title": "I was looking for a first meeting. I found a divorce.",
+          "summary": "News from the Past has six new stories and now starts in 986. There’s a book from Kraków, an escape from Kamchatka, a painting cut to pieces, twenty handball girls and a tiny Polski Fiat. And our story zero is a divorce.",
+          "body": "It’s New Year’s Eve, afternoon. Others are chilling the champagne, I was looking for new stories for the timeline. 15 became 21, and history corrected me three times along the way.\n\n📺 The new stops\n\n- 1533: the first book entirely in Hungarian was made in Kraków. We wrote it, they printed it.\n- 1771: Maurice Benyovszky sailed away from Kamchatka, then called himself ruler of Madagascar. I don’t even dare to put advanced Excel on my CV.\n- 1897: the Hungarians ordered a 120-metre painting of General Bem and forgot to pay for it. It was cut to pieces. Tarnów is still looking for them.\n- 1956: twenty handball girls from Katowice set off for a match and arrived in a revolution.\n- 1973: the Kispolszki, our little Polski Fiat. Loud even without commentary.\n\n💔 Story zero\n\nWe needed a story zero too: when did we first meet? I looked it up and found a lovely long text about kings and chronicles. It turned out that the earliest solid trace is a marriage around 986. Bolesław the Brave married a Hungarian woman, they had a son, then he sent her away.\n\n- According to my material she was the first wife. She was the second. He sent the first one away as well.\n- Their son was born in 968 in my version, instead of 986. Two digits swapped places, and the child beat his parents to their own wedding.\n- Was she Grand Prince Géza’s daughter? Tradition says yes. The bishop who wrote it all down didn’t even know her name.\n\nA thousand years of friendship, and we started with a divorce. It could only get better from there.\n\n🔎 One exception\n\nUntil now every story needed both a Hungarian and a Polish source. For the handball girls I only found a Polish one. They stayed anyway: four hundred people were queuing at a Budapest bakery, and they still got five loaves. I didn’t have the heart to leave that out.",
+          "testing": "",
+          "next": "If you know a Hungarian source about the Katowice girls, message me on X! Your grandma may have been number four hundred and one in that queue.\n\nHappy New Year! We’re still writing the 2027 stop. :D"
+        }
+      }
+    },
+    {
       "id": "szinkronhid-2026-12-28-v1-7-1",
       "project": "szinkronhid",
       "date": "2026-12-28",
