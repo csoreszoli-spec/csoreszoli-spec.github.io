@@ -88,7 +88,10 @@ function renderPublishedJournal(){
         const figure=document.createElement("figure");figure.className="journal-media";
         const img=document.createElement("img");img.src=`../../${media.src}`;img.alt=(media.alt&&media.alt[lang])||"";
         img.loading="lazy";img.style.maxWidth="100%";img.style.height="auto";
-        figure.appendChild(img);content.appendChild(figure);
+        figure.appendChild(img);
+        const text=media.caption&&(media.caption[lang]||media.caption.hu);
+        if(text){const cap=document.createElement("figcaption");cap.textContent=text;figure.appendChild(cap);}
+        content.appendChild(figure);
       });
     };
     const addSection=(headingText,value)=>{

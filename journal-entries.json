@@ -3,6 +3,73 @@
   "description": "Központi fejlesztési napló-adattár. Új bejegyzéseknél a dátum ISO 8601 formátumú (YYYY-MM-DD). A korábbi, dátum nélküli bejegyzések eredeti formájukban maradnak a projektoldalakon.",
   "entries": [
     {
+      "id": "szinkronhid-2027-01-01-v2-0",
+      "project": "szinkronhid",
+      "date": "2027-01-01",
+      "kind": "DEVELOPMENT",
+      "version": "v2.0",
+      "title": "A szakértőm a szakállát tette fel. Az álla esett le.",
+      "summary": "Újévkor mindenki pihen. Én délben évfordulót kerestem, délutánra pedig lett egy tévéhíradóm 1467-ből: komoly bemondónővel, hóviharban álló tudósítóval és egy szakértővel, aki túl biztos volt a dolgában.",
+      "body": "Öreg Zsigmond lengyel király 1467. január 1-jén született, pont 560 éve. Ez eredetileg egy poszt lett volna. Aztán jött a kérdés: mi lenne, ha élőben közvetítenénk?\n\n📺 Rendkívüli adás\n\n- A bemondónő olyan komoly, hogy neki a tizenhárom éves háborút is elhiszem.\n- A tudósító hóviharban áll, gyapjúból van a mikrofonja, és a stúdió hangja három napja indult el hozzá.\n- A szakértő szerint az ötödik fiúból sosem lesz király. Erre tette fel a szakállát. Zsigmond 1506-ban király lett.\n- A kincstárnok ládájában egy arany van és egy moly. Az aranyat eltakarja a névtábla, úgyhogy marad a moly.\n\n🤖 A képeket a ChatGPT készítette, a hangokat az ElevenLabs adta, a kódot a Claude írta. Én voltam a csatornaigazgató. Az is nehéz munka, valakinek nevetnie kell.\n\n👄 Szájsebészet kezdőknek\n\nAz első adás állóképekből állt. Aztán azt akartam, hogy beszéljenek is.\n\n- Az első próbánál két alsó ajkuk lett.\n- A másodiknál akkora fehér fogsoruk, hogy világított.\n- A szakértőt papírfigurának szántuk, fehér szegéllyel az álla körül, mintha ollóval vágták volna ki. Papíron vicces volt.\n\nMost a száj a hangerőre nyílik, a szakáll vele mozog, és senki sem világít.\n\n🎬 És most?\n\nA SzinkronHíd kapott egy Híradó fület. Beírom egy fájlba a dátumot, a híreket és a mondatokat, mellé teszem a képeket, és kijön a kész adás, hírcsíkkal, szignállal és hóeséssel. Magyarul vagy lengyelül.\n\n1467 az idővonalra is felkerült, a nulladik sztori pedig pontosabb lett. Ezt egy lengyel hozzászólónak köszönhetem, aki többet tud a magyar hercegnőkről, mint én.",
+      "testing": "",
+      "next": "A következő adás témája is megvan: királyi esküvő Krakkóban, 1512. február 8-án, magyar menyasszonnyal. Ha ismersz valakit, aki ott volt, szólj neki, hogy keressük!\n\nA szakértő szakálláról később jelentkezünk. :D",
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/journal/szinkronhid-v2-0-hirado.webp",
+          "alt": {
+            "hu": "Középkori tévéhíradó lengyelül: a kétségbeesett kincstárnok üres ládát mutat, mellette az időjós egy faliszőnyegen magyarázza a havazást. Alul névtábla, felirat és futó hírcsík.",
+            "pl": "Średniowieczne wiadomości telewizyjne: zrozpaczony podskarbi pokazuje pustą skrzynię, obok pogodynek objaśnia śnieżycę na gobelinie. Na dole podpis, napisy i pasek informacyjny.",
+            "en": "A medieval TV news show in Polish: a desperate treasurer shows an empty chest while the weatherman explains the snow on a tapestry. Below them are a name tag, a subtitle and a news ticker."
+          },
+          "caption": {
+            "hu": "Gazdaság és időjárás: a kincstár üres, a molynak jó napja van.",
+            "pl": "Gospodarka i pogoda: skarbiec pusty, a ćma ma dobry dzień.",
+            "en": "Business and weather: the treasury is empty, the moth is having a good day."
+          },
+          "placement": "after-first-paragraph"
+        },
+        {
+          "type": "image",
+          "src": "assets/journal/szinkronhid-v2-0-szakerto.webp",
+          "alt": {
+            "hu": "A szakállas szakértő kétszer. Balra fehér körvonal látszik az álla körül, jobbra a javított változat, ahol a szája természetesen nyílik.",
+            "pl": "Brodaty ekspert w dwóch wersjach. Po lewej wokół szczęki widać białą obwódkę, po prawej wersja poprawiona, w której usta otwierają się naturalnie.",
+            "en": "The bearded expert, twice. On the left there is a white outline around his jaw. On the right is the fixed version, where his mouth opens naturally."
+          },
+          "caption": {
+            "hu": "Balra: az ollós megoldás. Jobbra: amikor már nem félek tőle.",
+            "pl": "Po lewej: wersja z nożyczkami. Po prawej: już się go nie boję.",
+            "en": "Left: the scissors version. Right: I’m no longer afraid of him."
+          },
+          "placement": "after-content"
+        }
+      ],
+      "i18n": {
+        "hu": {
+          "title": "A szakértőm a szakállát tette fel. Az álla esett le.",
+          "summary": "Újévkor mindenki pihen. Én délben évfordulót kerestem, délutánra pedig lett egy tévéhíradóm 1467-ből: komoly bemondónővel, hóviharban álló tudósítóval és egy szakértővel, aki túl biztos volt a dolgában.",
+          "body": "Öreg Zsigmond lengyel király 1467. január 1-jén született, pont 560 éve. Ez eredetileg egy poszt lett volna. Aztán jött a kérdés: mi lenne, ha élőben közvetítenénk?\n\n📺 Rendkívüli adás\n\n- A bemondónő olyan komoly, hogy neki a tizenhárom éves háborút is elhiszem.\n- A tudósító hóviharban áll, gyapjúból van a mikrofonja, és a stúdió hangja három napja indult el hozzá.\n- A szakértő szerint az ötödik fiúból sosem lesz király. Erre tette fel a szakállát. Zsigmond 1506-ban király lett.\n- A kincstárnok ládájában egy arany van és egy moly. Az aranyat eltakarja a névtábla, úgyhogy marad a moly.\n\n🤖 A képeket a ChatGPT készítette, a hangokat az ElevenLabs adta, a kódot a Claude írta. Én voltam a csatornaigazgató. Az is nehéz munka, valakinek nevetnie kell.\n\n👄 Szájsebészet kezdőknek\n\nAz első adás állóképekből állt. Aztán azt akartam, hogy beszéljenek is.\n\n- Az első próbánál két alsó ajkuk lett.\n- A másodiknál akkora fehér fogsoruk, hogy világított.\n- A szakértőt papírfigurának szántuk, fehér szegéllyel az álla körül, mintha ollóval vágták volna ki. Papíron vicces volt.\n\nMost a száj a hangerőre nyílik, a szakáll vele mozog, és senki sem világít.\n\n🎬 És most?\n\nA SzinkronHíd kapott egy Híradó fület. Beírom egy fájlba a dátumot, a híreket és a mondatokat, mellé teszem a képeket, és kijön a kész adás, hírcsíkkal, szignállal és hóeséssel. Magyarul vagy lengyelül.\n\n1467 az idővonalra is felkerült, a nulladik sztori pedig pontosabb lett. Ezt egy lengyel hozzászólónak köszönhetem, aki többet tud a magyar hercegnőkről, mint én.",
+          "testing": "",
+          "next": "A következő adás témája is megvan: királyi esküvő Krakkóban, 1512. február 8-án, magyar menyasszonnyal. Ha ismersz valakit, aki ott volt, szólj neki, hogy keressük!\n\nA szakértő szakálláról később jelentkezünk. :D"
+        },
+        "pl": {
+          "title": "Mój ekspert postawił na to własną brodę. Opadła mu szczęka.",
+          "summary": "W Nowy Rok wszyscy odpoczywają. Ja w południe szukałem rocznicy, a po południu miałem już wiadomości telewizyjne z 1467 roku: z poważną prezenterką, reporterem w śnieżycy i ekspertem, który był zbyt pewny siebie.",
+          "body": "Król Zygmunt Stary urodził się 1 stycznia 1467 roku, dokładnie 560 lat temu. Miał z tego być jeden post. A potem padło pytanie: co by było, gdybyśmy to transmitowali na żywo?\n\n📺 Wydanie specjalne\n\n- Prezenterka jest tak poważna, że uwierzę jej nawet w wojnę trzynastoletnią.\n- Reporter stoi w śnieżycy, mikrofon ma z wełny, a głos ze studia wyruszył do niego trzy dni temu.\n- Ekspert twierdzi, że z piątego syna nigdy nie będzie króla. Postawił na to własną brodę. W 1506 roku Zygmunt został królem.\n- Podskarbi ma w skrzyni jedną monetę i jedną ćmę. Monetę zasłania podpis na ekranie, więc zostaje ćma.\n\n🤖 Obrazy zrobił ChatGPT, głosy dał ElevenLabs, a kod napisał Claude. Ja byłem dyrektorem stacji. To też ciężka praca, ktoś musi się śmiać.\n\n👄 Chirurgia ust dla początkujących\n\nPierwsze wydanie składało się z nieruchomych obrazów. Potem zachciało mi się, żeby jeszcze mówili.\n\n- Przy pierwszej próbie wyrosły im po dwie dolne wargi.\n- Przy drugiej mieli zęby tak białe, że aż świeciły.\n- Ekspert miał wyglądać jak figurka z papieru, z białą obwódką wokół szczęki, jakby ktoś wyciął go nożyczkami. Na papierze to było śmieszne.\n\nTeraz usta otwierają się w rytm głosu, broda rusza się razem z nimi i nikt już nie świeci.\n\n🎬 A teraz?\n\nSzinkronHíd dostał zakładkę z wiadomościami. Wpisuję do pliku datę, newsy i zdania, dokładam obrazy i wychodzi gotowe wydanie: z paskiem informacyjnym, sygnałem i padającym śniegiem. Po węgiersku albo po polsku.\n\nRok 1467 trafił też na oś czasu, a historia zerowa stała się dokładniejsza. Zawdzięczam to komentarzowi z Polski: ktoś wie o węgierskich księżniczkach więcej niż ja.",
+          "testing": "",
+          "next": "Temat następnego wydania już jest: królewski ślub w Krakowie, 8 lutego 1512 roku, z węgierską panną młodą. Jeśli znasz kogoś, kto tam był, daj mu znać, że go szukamy!\n\nO brodzie eksperta poinformujemy później. :D"
+        },
+        "en": {
+          "title": "My Expert Bet His Beard. His Jaw Dropped.",
+          "summary": "On New Year’s Day everyone rests. At noon I was looking for an anniversary, and by the afternoon I had a TV news show from 1467: a serious anchorwoman, a reporter in a snowstorm, and an expert who was far too sure of himself.",
+          "body": "King Sigismund the Old of Poland was born on 1 January 1467, exactly 560 years ago. It was supposed to be a single post. Then came the question: what if we covered it live?\n\n📺 Breaking news\n\n- The anchorwoman is so serious that I’d even believe her about the Thirteen Years’ War.\n- The reporter stands in a snowstorm with a microphone made of wool, and the studio’s voice set off towards him three days ago.\n- The expert says a fifth son will never be king. He bet his beard on it. Sigismund became king in 1506.\n- The treasurer’s chest holds one gold coin and one moth. The name tag covers the coin, so that leaves the moth.\n\n🤖 ChatGPT made the pictures, ElevenLabs provided the voices, and Claude wrote the code. I was the head of the channel. That’s hard work too: somebody has to laugh.\n\n👄 Oral surgery for beginners\n\nThe first broadcast was all still pictures. Then I wanted them to talk as well.\n\n- On the first try, they grew two lower lips each.\n- On the second, their teeth were so white that they glowed.\n- The expert was meant to look like a paper puppet, with a white edge around his jaw, as if cut out with scissors. It was funny on paper.\n\nNow the mouths open with the volume of the voice, the beard moves along, and nobody glows.\n\n🎬 And now?\n\nSzinkronHíd has a News tab. I type the date, the headlines and the lines into a file, add the pictures, and out comes a finished show with a news ticker, a jingle and falling snow. In Hungarian or Polish.\n\n1467 is on the timeline too, and story zero is more accurate. I owe that to a commenter from Poland who knows more about Hungarian princesses than I do.",
+          "testing": "",
+          "next": "The next show already has its story: a royal wedding in Kraków on 8 February 1512, with a Hungarian bride. If you know anyone who was there, tell them we’re looking for them!\n\nMore on the expert’s beard later. :D"
+        }
+      }
+    },
+    {
       "id": "idovonal-2026-12-31-v1-1",
       "project": "idovonal",
       "date": "2026-12-31",
