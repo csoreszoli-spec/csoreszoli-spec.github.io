@@ -11,25 +11,27 @@ const EVENTS = [
     hu: {
       year: "986 körül",
       title: "A nulladik sztori: egy válás",
-      story: "Az első közös sztorink rögtön családi dráma. A leendő lengyel király, Vitéz Boleszláv magyar feleséget választ. Megszületik a fiuk, Bezprym, aztán Boleszláv hazaküldi az asszonyt, és mást vesz el. Merseburgi Thietmar püspök mindezt feljegyezte, csak az asszony nevét felejtette ki. A hagyomány szerint Juditnak hívták, és Géza fejedelem lánya volt. Azóta jobban kijövünk.",
+      story: "Az első közös sztorink rögtön családi dráma. A leendő lengyel király, Vitéz Boleszláv magyar feleséget választ. Megszületik a fiuk, Bezprym, aztán Boleszláv hazaküldi az asszonyt, és mást vesz el. Thietmar püspök feljegyezte, csak az asszony nevét felejtette ki. Közel ötszáz évvel később Jan Długosz kisegítette: legyen Judit, Géza lánya. Ma többen inkább az erdélyi Gyula lányára gyanakszanak. Azóta jobban kijövünk.",
       today: "Egyes történészek szerint Veszprém városa Bezprymről kapta a nevét. Mások szerint csak dimbes-dombos."
     },
     pl: {
       year: "Około 986",
       title: "Historia zerowa: rozwód",
-      story: "Nasza pierwsza wspólna historia to od razu dramat rodzinny. Przyszły król Polski, Bolesław Chrobry, bierze sobie żonę z Węgier. Rodzi się im syn Bezprym, po czym Bolesław odsyła żonę i żeni się z inną. Biskup Thietmar z Merseburga wszystko to zapisał, zapomniał tylko o imieniu kobiety. Według tradycji nazywała się Judyta i była córką księcia Gejzy. Od tamtej pory dogadujemy się lepiej.",
+      story: "Nasza pierwsza wspólna historia to od razu dramat rodzinny. Przyszły król Polski, Bolesław Chrobry, bierze sobie żonę z Węgier. Rodzi się im syn Bezprym, po czym Bolesław odsyła żonę i żeni się z inną. Biskup Thietmar to zapisał, zapomniał tylko o imieniu kobiety. Prawie pięćset lat później wyręczył go Jan Długosz: niech będzie Judyta, córka Gejzy. Dziś wielu stawia raczej na córkę Gyuli z Siedmiogrodu. Od tamtej pory dogadujemy się lepiej.",
       today: "Zdaniem części historyków węgierskie miasto Veszprém wzięło nazwę od Bezpryma. Inni mówią, że jest po prostu pagórkowate."
     },
     en: {
       year: "Around 986",
       title: "Story Zero: A Divorce",
-      story: "Our very first shared story is a family drama. The future king of Poland, Bolesław the Brave, takes a wife from Hungary. Their son Bezprym is born, then Bolesław sends her away and marries someone else. Bishop Thietmar of Merseburg wrote it all down, but left out the woman’s name. Tradition says she was called Judith, daughter of Grand Prince Géza. We’ve got along better since.",
+      story: "Our very first shared story is a family drama. The future king of Poland, Bolesław the Brave, takes a wife from Hungary. Their son Bezprym is born, then Bolesław sends her away and marries someone else. Bishop Thietmar wrote it down, but left out her name. Almost five hundred years later, Jan Długosz helped him out: let’s say Judith, daughter of Géza. Today many would rather bet on a daughter of Gyula of Transylvania. We’ve got along better since.",
       today: "Some historians say the Hungarian city of Veszprém was named after Bezprym. Others say it’s just hilly."
     },
     sources: [
       ["HU", "http://ujkor.hu/content/vajk-nevenek-lejegyzoje-thietmar-az-ezredfordulo-kronikasa-es-magyarok"],
       ["HU", "https://hu.wikipedia.org/wiki/Veszpr%C3%A9m_t%C3%B6rt%C3%A9nete"],
-      ["PL", "https://bazhum.muzhp.pl/media/files/Historia_Slavorum_Occidentis/Historia_Slavorum_Occidentis-r2015-t2(9)/Historia_Slavorum_Occidentis-r2015-t2(9)-s250-268/Historia_Slavorum_Occidentis-r2015-t2(9)-s250-268.pdf"]
+      ["PL", "https://bazhum.muzhp.pl/media/files/Historia_Slavorum_Occidentis/Historia_Slavorum_Occidentis-r2015-t2(9)/Historia_Slavorum_Occidentis-r2015-t2(9)-s250-268/Historia_Slavorum_Occidentis-r2015-t2(9)-s250-268.pdf"],
+      ["PL", "https://historia.rp.pl/historia-polski/art41010771-bezprym-syn-boleslawa-chrobrego-zapomniany-wladca-polski"],
+      ["PL", "https://przezwieki.pl/bezprym-biografia"]
     ]
   },
   {
@@ -131,6 +133,33 @@ const EVENTS = [
     sources: [
       ["HU", "https://real.mtak.hu/178826/1/VT2023_2Skorka.pdf"],
       ["PL", "https://zpe.gov.pl/a/polityka-zagraniczna-kazimierza-wielkiego/DTjDpPDKB"]
+    ]
+  },
+  {
+    id: "1467", dot: "1467", era: "kozep", map: "izabella",
+    hu: {
+      year: "1467",
+      title: "Ötödik fiú, szinte nulla esély",
+      story: "Újév napján megszületik Zsigmond, Kázmér lengyel király ötödik fia. Négy bátyja van, trónra tehát nem nagyon számíthat. Fiatalon jobb híján a bátyja, Ulászló udvarában él, aki közben cseh és magyar király lett. Aztán 1506-ban mégis Zsigmondé a lengyel korona. 1512-ben pedig megnősül: magyar lányt vesz el, Szapolyai Borbálát.",
+      today: "Ő öntette a Wawel híres harangját, a Zsigmondot. Ma is megszólal a nagy napokon."
+    },
+    pl: {
+      year: "1467",
+      title: "Piąty syn, szanse prawie żadne",
+      story: "W Nowy Rok rodzi się Zygmunt, piąty syn króla Kazimierza Jagiellończyka. Ma czterech starszych braci, więc na tron raczej nie ma co liczyć. W młodości z braku lepszych zajęć mieszka na dworze brata Władysława, który zdążył zostać królem Czech i Węgier. A jednak w 1506 roku korona Polski trafia do Zygmunta. W 1512 roku król się żeni: z Węgierką, Barbarą Zápolyą.",
+      today: "To on ufundował słynny dzwon na Wawelu, Zygmunta. Do dziś bije w najważniejsze dni."
+    },
+    en: {
+      year: "1467",
+      title: "Fifth Son, Next to No Chance",
+      story: "On New Year’s Day, Sigismund is born, the fifth son of King Casimir IV of Poland. He has four older brothers, so the throne is hardly worth dreaming about. As a young man with nothing better to do, he lives at the court of his brother Vladislaus, who has become King of Bohemia and Hungary. Yet in 1506 the Polish crown is his. In 1512 he marries, and the bride is Hungarian: Barbara Zápolya.",
+      today: "He commissioned the famous bell at Wawel, the Sigismund. It still rings on the biggest days."
+    },
+    sources: [
+      ["PL", "https://dzieje.pl/postacie/zygmunt-i-stary"],
+      ["PL", "https://www.national-geographic.pl/ludzie/zygmunt-stary-wiodl-zycie-bogatego-kawalera-nie-spodziewal-sie-objecia-tronu/"],
+      ["PL", "https://www.termedia.pl/Zycie-malzenskie-krola-Zygmunta-I-Starego-1467-8211-1548-,5,9123,0,1.html"],
+      ["PL", "https://dzieje.pl/node/64540"]
     ]
   },
   {
