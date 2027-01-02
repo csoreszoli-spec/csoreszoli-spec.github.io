@@ -3,6 +3,73 @@
   "description": "Központi fejlesztési napló-adattár. Új bejegyzéseknél a dátum ISO 8601 formátumú (YYYY-MM-DD). A korábbi, dátum nélküli bejegyzések eredeti formájukban maradnak a projektoldalakon.",
   "entries": [
     {
+      "id": "szinkronhid-2027-01-02-v2-1-0",
+      "project": "szinkronhid",
+      "date": "2027-01-02",
+      "kind": "DEVELOPMENT",
+      "version": "v2.1.0",
+      "title": "A ló gondolkodási időt kért. Megadtam neki.",
+      "summary": "Újévkor még annak is örültem, hogy a szereplőim kinyitják a szájukat. Mára pislognak, lélegeznek, és látszik a leheletük. Útközben volt egy kisebb földrengés is, de arról később.",
+      "body": "Január 2. két évforduló és egyetlen ember: Stefan Czarniecki. 1657-ben ezekben a napokban ütöttek rajta éjjel a svédek Chojnicénél, 1665-ben pedig ezen a napon lett mezei hetman. Hat hétig élvezhette. A lengyel himnuszban viszont ma is ott van.\n\n📺 Az adásból\n\n- Chojnicénél mindkét fél kihirdette a győzelmét. Mindkettőnek gratuláltunk.\n- II. Rákóczi György nem nyilatkozik. Ő csak erre járt.\n- A ló gondolkodási időt kért, mielőtt átúszott volna egy dán szigetre. Végül átkelt. A tengeri pótlékról még tárgyalunk.\n- A szakértő szakálla odavan: egy tálban fekszik előtte, mellette a borotva. Most a kalapjára fogadott. Nem tanul.\n\n🔥 Megrendítő adás\n\nAzt kértem, hogy lobogjanak a gyertyák. Lobogtak is. Csakhogy a program túl nagyvonalúan húzta meg a láng határát, úgyhogy vele lobogott a fél berendezés is. Megrendítő volt, szó szerint. Most már csak a láng mozog, a stúdió visszanyerte a lelki egyensúlyát.\n\n👁️ Anatómia haladóknak\n\nÚjévkor a száj volt a baj, most a szemhéj. A program a környező bőrből festi ki a csukott szemet, csakhogy a tudósítóm havas volt. Most már tudja, hogy a dér nem bőrszín.\n\n🔊 Zajt csinálok\n\nSzól a szél, a tenger, a tűz és az ünneplő sereg. Egyik sem felvétel, mindet a program számolja ki. A lovat is. Van tehát egy matematikai képletem a horkantásra, és ezt büszkén írom le.",
+      "testing": "",
+      "next": "A krakkói királyi esküvő, 1512. február 8. A szakértő már nézi, mit tehetne fel legközelebb. A kalapját még nem láttuk tányéron. :D",
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/journal/szinkronhid-v2-1-lo.webp",
+          "alt": {
+            "hu": "Középkori tévéhíradó lengyelül: a havas bundájú tudósító szőrmés mikrofonnal áll a viharos tengerparton, mögötte egy bizalmatlanul néző ló. Fent sárga ténykártya.",
+            "pl": "Historyczne wiadomości telewizyjne: reporter w ośnieżonym futrze stoi z włochatym mikrofonem nad wzburzonym morzem, za nim nieufnie patrzący koń. U góry żółta karta z faktem.",
+            "en": "A historical TV news show in Polish: a reporter in a snowy fur coat stands by a stormy sea with a furry microphone, a distrustful horse behind him. A yellow fact card at the top."
+          },
+          "caption": {
+            "hu": "Ő az, aki a pótlékot kéri. A bal oldali csak tudósít.",
+            "pl": "To on żąda dodatku. Ten po lewej tylko relacjonuje.",
+            "en": "He’s the one asking for the allowance. The one on the left is just reporting."
+          },
+          "placement": "after-first-paragraph"
+        },
+        {
+          "type": "image",
+          "src": "assets/journal/szinkronhid-v2-1-szakall.webp",
+          "alt": {
+            "hu": "A frissen borotvált szakértő nagy tollas kalapját fogja. Előtte az asztalon egy tál levágott szakáll és egy borotva.",
+            "pl": "Świeżo ogolony ekspert trzyma rondo wielkiego kapelusza z piórem. Przed nim na stole miska z obciętą brodą i brzytwa.",
+            "en": "The freshly shaven expert holds the brim of his large feathered hat. On the table in front of him are a bowl of cut-off beard and a razor."
+          },
+          "caption": {
+            "hu": "Az adásban eltakarta a felirat, pedig ez a bizonyíték.",
+            "pl": "W programie zasłonił to napis, a to przecież dowód.",
+            "en": "The subtitle covered it on air, but this is the evidence."
+          },
+          "placement": "after-content"
+        }
+      ],
+      "i18n": {
+        "hu": {
+          "title": "A ló gondolkodási időt kért. Megadtam neki.",
+          "summary": "Újévkor még annak is örültem, hogy a szereplőim kinyitják a szájukat. Mára pislognak, lélegeznek, és látszik a leheletük. Útközben volt egy kisebb földrengés is, de arról később.",
+          "body": "Január 2. két évforduló és egyetlen ember: Stefan Czarniecki. 1657-ben ezekben a napokban ütöttek rajta éjjel a svédek Chojnicénél, 1665-ben pedig ezen a napon lett mezei hetman. Hat hétig élvezhette. A lengyel himnuszban viszont ma is ott van.\n\n📺 Az adásból\n\n- Chojnicénél mindkét fél kihirdette a győzelmét. Mindkettőnek gratuláltunk.\n- II. Rákóczi György nem nyilatkozik. Ő csak erre járt.\n- A ló gondolkodási időt kért, mielőtt átúszott volna egy dán szigetre. Végül átkelt. A tengeri pótlékról még tárgyalunk.\n- A szakértő szakálla odavan: egy tálban fekszik előtte, mellette a borotva. Most a kalapjára fogadott. Nem tanul.\n\n🔥 Megrendítő adás\n\nAzt kértem, hogy lobogjanak a gyertyák. Lobogtak is. Csakhogy a program túl nagyvonalúan húzta meg a láng határát, úgyhogy vele lobogott a fél berendezés is. Megrendítő volt, szó szerint. Most már csak a láng mozog, a stúdió visszanyerte a lelki egyensúlyát.\n\n👁️ Anatómia haladóknak\n\nÚjévkor a száj volt a baj, most a szemhéj. A program a környező bőrből festi ki a csukott szemet, csakhogy a tudósítóm havas volt. Most már tudja, hogy a dér nem bőrszín.\n\n🔊 Zajt csinálok\n\nSzól a szél, a tenger, a tűz és az ünneplő sereg. Egyik sem felvétel, mindet a program számolja ki. A lovat is. Van tehát egy matematikai képletem a horkantásra, és ezt büszkén írom le.",
+          "next": "A krakkói királyi esküvő, 1512. február 8. A szakértő már nézi, mit tehetne fel legközelebb. A kalapját még nem láttuk tányéron. :D",
+          "testing": ""
+        },
+        "pl": {
+          "title": "Koń poprosił o czas do namysłu. Dostał.",
+          "summary": "W Nowy Rok cieszyłem się już z tego, że moje postacie otwierają usta. Dziś mrugają, oddychają i widać im parę z ust. Po drodze było też małe trzęsienie ziemi, ale o tym później.",
+          "body": "2 stycznia to dwie rocznice i jeden człowiek: Stefan Czarniecki. W 1657 roku właśnie w tych dniach Szwedzi uderzyli na niego nocą pod Chojnicami, a w 1665 tego dnia został hetmanem polnym. Cieszył się tym przez sześć tygodni. Za to w hymnie Polski jest do dziś.\n\n📺 Z programu\n\n- Pod Chojnicami obie strony ogłosiły zwycięstwo. Pogratulowaliśmy obu.\n- Jerzy II Rakoczy odmawia komentarza. On tu tylko przejeżdżał.\n- Koń poprosił o czas do namysłu, zanim popłynął na duńską wyspę. W końcu się przeprawił. O dodatku morskim jeszcze rozmawiamy.\n- Ekspert stracił brodę: leży przed nim w misce, a obok brzytwa. Teraz postawił na kapelusz. Nie uczy się na błędach.\n\n🔥 Wstrząsające wydanie\n\nPoprosiłem, żeby świece migotały. I migotały. Tyle że program zbyt hojnie wyznaczył granicę płomienia, więc razem z nim falowało pół wyposażenia studia. Było to wstrząsające, dosłownie. Teraz rusza się już tylko płomień, a studio odzyskało równowagę ducha.\n\n👁️ Anatomia dla zaawansowanych\n\nW Nowy Rok kłopot był z ustami, teraz z powiekami. Program maluje zamknięte oko kolorem skóry wokół niego, tyle że mój reporter był cały w śniegu. Teraz już wie, że szron to nie kolor skóry.\n\n🔊 Robię hałas\n\nSłychać wiatr, morze, ogień i świętujące wojsko. Nic z tego nie jest nagraniem, wszystko oblicza program. Konia też. Mam więc matematyczny wzór na parsknięcie i piszę o tym z dumą.",
+          "next": "Królewski ślub w Krakowie, 8 lutego 1512 roku. Ekspert już się zastanawia, co postawić następnym razem. Kapelusza na talerzu jeszcze nie widzieliśmy. :D",
+          "testing": ""
+        },
+        "en": {
+          "title": "The Horse Asked for Time to Think. I Gave It Some.",
+          "summary": "On New Year’s Day I was happy just to see my characters open their mouths. Now they blink, they breathe, and you can see their breath. There was a small earthquake along the way too, but more on that later.",
+          "body": "2 January is two anniversaries and one man: Stefan Czarniecki. Around this date in 1657 the Swedes attacked him by night at Chojnice, and on this day in 1665 he became field hetman. He got to enjoy it for six weeks. He is still in the Polish anthem, though.\n\n📺 From the broadcast\n\n- At Chojnice both sides declared victory. We congratulated both.\n- George II Rákóczi declined to comment. He was only passing through.\n- The horse asked for time to think before swimming to a Danish island. It crossed in the end. We are still negotiating the sea allowance.\n- The expert has lost his beard: it is lying in a bowl in front of him, next to the razor. Now he has bet his hat. He never learns.\n\n🔥 An earth-shaking broadcast\n\nI asked for the candles to flicker. And they did. But the program was far too generous about where the flame ended, so half the furniture flickered with it. It was earth-shaking, literally. Now only the flame moves, and the studio has regained its composure.\n\n👁️ Advanced anatomy\n\nOn New Year’s Day the trouble was mouths, now it was eyelids. The program paints a closed eye from the skin around it, except that my reporter was covered in snow. Now it knows that frost is not a skin tone.\n\n🔊 Making some noise\n\nYou can hear the wind, the sea, the fire and a cheering army. None of it is recorded, the program calculates all of it. The horse too. So I now own a mathematical formula for a snort, and I say that with pride.",
+          "next": "The royal wedding in Kraków, 8 February 1512. The expert is already wondering what to bet next time. We have yet to see his hat on a plate. :D",
+          "testing": ""
+        }
+      }
+    },
+    {
       "id": "szinkronhid-2027-01-01-v2-0",
       "project": "szinkronhid",
       "date": "2027-01-01",
